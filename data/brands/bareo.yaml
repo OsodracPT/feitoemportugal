@@ -1,0 +1,64 @@
+slug: bareo
+status: published
+name: Bareo
+alt_names: [Bareo Shoes]
+description:
+  pt: >-
+    Marca de calçado barefoot criada em 2025 e fabricada na Benedita, em Alcobaça,
+    pela fábrica familiar Jomarpi. Faz pantufas, sapatilhas, botas e sandálias de
+    sola fina e flexível, sem salto e com biqueira larga, com palmilha anatómica de
+    pele, vendidas apenas na loja online.
+  en: >-
+    Barefoot footwear brand started in 2025 and made in Benedita, Alcobaça, by the
+    family factory Jomarpi. It makes slippers, sneakers, boots and sandals with a
+    thin, flexible sole, no heel and a roomy toe box, with an anatomical leather
+    insole, sold only through its own online shop.
+website: https://bareoshoes.com
+category: calcado
+subcategory: sapatilhas
+tags: [barefoot, pele, empresa-familiar]
+products: [pantufas, sapatilhas, botas, sandalias]
+founded: 2025
+production:
+  scope: total
+  notes:
+    pt: >-
+      A marca pertence ao mesmo grupo da Jomarpi, a fábrica que a produz, e a
+      distribuição é feita pela Walking; segundo a imprensa regional, a totalidade
+      da produção está nas instalações da família na Benedita.
+    en: >-
+      The brand belongs to the same group as Jomarpi, the factory that builds it,
+      with distribution through Walking; regional press reports the whole of
+      production happening in the family's premises in Benedita.
+location:
+  district: leiria
+  municipality: alcobaca
+price_range: 2
+typical_price:
+  product: sapatilhas
+  eur: 69.5
+  checked: 2026-11-27
+where_to_buy:
+  online_store: https://bareoshoes.com
+social:
+  instagram: bareoshoes
+  facebook: bareoshoes
+media:
+  logo: logo.png
+verification:
+  verified: false
+  sources:
+    # Independentes da marca: imprensa regional + registo comercial. O fabricante
+    # (Jomarpi, NIPC 500574642) está no mesmo endereço da entidade da loja.
+    # Nota de leitura: marca com cerca de um ano e descontos permanentes; os preços
+    # registados são os preços pagos, não os riscados.
+    - url: https://gazetadascaldas.pt/economia/bareo-a-marca-da-benedita-que-aposta-no-calcado-barefoot/
+      publisher: Gazeta das Caldas
+      date: 2026-04-09
+    - url: https://www.racius.com/walking-import-export-unipessoal-lda/
+      publisher: Racius (registo comercial, NIPC 504857622)
+      date: null
+meta:
+  added: 2026-11-27
+  updated: 2026-11-27
+  source: maintainer
