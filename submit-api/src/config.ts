@@ -75,6 +75,11 @@ export function loadConfig(env: NodeJS.ProcessEnv = process.env): Config {
       ? { token: env.GITHUB_TOKEN, repo: env.GITHUB_REPO, base: env.GITHUB_BASE ?? 'main' }
       : null;
 
+  // An empty or default key lets anyone sign Altcha challenges and unsalts the IP hashes.
+  if (env.NODE_ENV === 'production' && (env.SECRET_KEY ?? '').length < 32) {
+    throw new Error('SECRET_KEY must be set to at least 32 characters in production (openssl rand -hex 32)');
+  }
+
   return {
     port: num(env.PORT, 8787),
     dbPath: env.DB_PATH ?? './data/submissions.db',

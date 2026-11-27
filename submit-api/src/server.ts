@@ -145,10 +145,16 @@ export async function createApp(config: Config, overrides: Overrides = {}): Prom
     }
 
     if (req.method === 'POST') {
-      if (path === '/api/submit/contact') return void handleSimple('contact', validateContact, req, res);
-      if (path === '/api/submit/correction') return void handleSimple('correction', validateCorrection, req, res);
-      if (path === '/api/submit/verification') return void handleSimple('verification', validateVerification, req, res);
-      if (path === '/api/submit/brand') return void handleBrand(req, res);
+      // An uncaught rejection would stop the whole process, so every handler answers 500 instead.
+      const guard = (work: Promise<void>): void =>
+        void work.catch((error) => {
+          console.error('submission failed', error);
+          if (!res.headersSent) sendJson(res, 500, { ok: false, errors: ['Erro interno. / Internal error.'] });
+        });
+      if (path === '/api/submit/contact') return guard(handleSimple('contact', validateContact, req, res));
+      if (path === '/api/submit/correction') return guard(handleSimple('correction', validateCorrection, req, res));
+      if (path === '/api/submit/verification') return guard(handleSimple('verification', validateVerification, req, res));
+      if (path === '/api/submit/brand') return guard(handleBrand(req, res));
     }
     sendJson(res, 404, { ok: false, errors: ['Não encontrado. / Not found.'] });
   };

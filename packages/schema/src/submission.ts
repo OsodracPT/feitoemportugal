@@ -303,3 +303,48 @@ export function brandToYaml(brand: BrandInput): string {
   }
   return doc.toString({ lineWidth: 88, minContentWidth: 40 });
 }
+
+/** Opening of docs/leads/evidence-community.md, written when the file does not exist yet. */
+export const EVIDENCE_HEADER = [
+  '# Community submissions: evidence',
+  '',
+  'One row per brand suggested through the site form or the "Sugerir uma marca" issue',
+  "form. The quote is the sentence the submitter copied from the brand's own site; a",
+  'maintainer checks it against the page before merging. Quotes live here, never in the',
+  'brand file.',
+  '',
+  "| Slug | Issue | Page | Quote from the brand's own site | Submitted by |",
+  '|---|---|---|---|---|',
+  '',
+].join('\n');
+
+/** Keeps a quote or URL on one line and from breaking the evidence table. */
+export const tableCell = (value: string): string => value.replace(/\s+/g, ' ').trim().replace(/\|/g, '\\|');
+
+/**
+ * The draft-brand PR body, shared by the issue workflow and the web form so both
+ * show the maintainer the same checklist. `footer` lines go after the notes.
+ */
+export function draftPrBody(intro: string, submission: Submission, slug: string, footer: string[] = []): string {
+  const { evidence, fromBrand, notes } = submission;
+  return [
+    intro,
+    '',
+    `- File: \`data/brands/${slug}.yaml\` (\`status: draft\`)`,
+    `- Evidence: ${evidence.url}`,
+    `- Quote: "${evidence.quote.replace(/\s+/g, ' ').trim()}"`,
+    fromBrand ? '- Submitted by someone who works for or owns the brand.' : '',
+    '',
+    '### Before merging',
+    '',
+    '- [ ] The quote is on the page, and it says the products are made in Portugal (not only designed).',
+    '- [ ] The description is original text, in both languages.',
+    '- [ ] Subcategory, tags and products added.',
+    '- [ ] Logo added, if the brand has a usable one (`scripts/fetch-logos.ts`, then `scripts/apply-media.ts`).',
+    '- [ ] `status: published`. A draft merges fine but stays off the site; leave it only to hold the brand back on purpose.',
+    ...(notes.length > 0 ? ['', '### Notes from the conversion', '', ...notes.map((note) => `- ${note}`)] : []),
+    ...(footer.length > 0 ? ['', ...footer] : []),
+  ]
+    .filter((text, i, all) => text !== '' || all[i - 1] !== '')
+    .join('\n');
+}

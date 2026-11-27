@@ -43,4 +43,10 @@ describe('altcha', () => {
     const challenge = createChallenge(SECRET, 5000, -1);
     expect(verifySolution(solve(challenge), SECRET)).toBe(false);
   });
+
+  it('rejects a payload that decodes to something other than an object', () => {
+    for (const junk of ['null', '42', '"text"']) {
+      expect(verifySolution(Buffer.from(junk).toString('base64'), SECRET)).toBe(false);
+    }
+  });
 });

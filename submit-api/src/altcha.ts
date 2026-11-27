@@ -56,6 +56,7 @@ export function verifySolution(payload: string | undefined, secret: string): boo
   } catch {
     return false;
   }
+  if (!solution || typeof solution !== 'object') return false;
   if (solution.algorithm !== ALGORITHM) return false;
   if (typeof solution.salt !== 'string' || typeof solution.number !== 'number') return false;
   if (typeof solution.challenge !== 'string' || typeof solution.signature !== 'string') return false;

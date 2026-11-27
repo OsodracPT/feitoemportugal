@@ -5,6 +5,7 @@
  * evidence row, then open the PR and label it. Every call is best-effort at the
  * caller — a failure falls back to email so a submission is never lost.
  */
+import { EVIDENCE_HEADER } from '@fep/schema';
 import type { GithubConfig } from './config.ts';
 
 const API = 'https://api.github.com';
@@ -84,30 +85,18 @@ export interface BrandPrResult {
 }
 
 const EVIDENCE_PATH = 'docs/leads/evidence-community.md';
-const EVIDENCE_HEADER = [
-  '# Community submissions: evidence',
-  '',
-  'One row per brand suggested through the site form or the "Sugerir uma marca" issue',
-  "form. The quote is the sentence the submitter copied from the brand's own site; a",
-  'maintainer checks it against the page before merging. Quotes live here, never in the',
-  'brand file.',
-  '',
-  "| Slug | Issue | Page | Quote from the brand's own site | Submitted by |",
-  '|---|---|---|---|---|',
-  '',
-].join('\n');
 
 /** Opens the draft-brand PR. Throws if the slug already has a file or any step fails. */
 export async function openBrandPr(config: GithubConfig, input: BrandPrInput): Promise<BrandPrResult> {
   const short = globalThis.crypto.randomUUID().slice(0, 8);
   const branch = `sugestao/web-${short}`;
   const baseSha = await refSha(config, config.base);
-  await createBranch(config, branch, baseSha);
-
+  // Check before branching: a draft brand is not in the public API, and a branch made first would be left behind.
   const yamlPath = `data/brands/${input.slug}.yaml`;
-  if (await getFile(config, yamlPath, branch)) {
+  if (await getFile(config, yamlPath, baseSha)) {
     throw new Error(`a file for ${input.slug} already exists`);
   }
+  await createBranch(config, branch, baseSha);
   await putFile(config, yamlPath, input.yaml, `feat(data): suggest ${input.slug} (web form)`, branch);
 
   const evidence = await getFile(config, EVIDENCE_PATH, branch);

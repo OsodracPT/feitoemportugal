@@ -16,12 +16,15 @@ import { tmpdir } from 'node:os';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import {
+  EVIDENCE_HEADER,
   brandToYaml,
+  draftPrBody,
   formLabels,
   loadBrands,
   loadTaxonomy,
   parseIssueFormFile,
   submissionFromIssue,
+  tableCell as cell,
 } from '@fep/schema';
 
 const repoRoot = join(dirname(fileURLToPath(import.meta.url)), '..');
@@ -45,10 +48,6 @@ const output = (values: Record<string, string>) => {
   else console.log(lines.join('\n'));
 };
 
-/** Quotes and URLs come from the issue; keep them from breaking the table. */
-const line = (value: string) => value.replace(/\s+/g, ' ').trim();
-const cell = (value: string) => line(value).replace(/\|/g, '\\|');
-
 if (!result.ok) {
   writeFileSync(
     messageFile,
@@ -66,22 +65,7 @@ if (!result.ok) {
   const { brand, evidence, fromBrand, notes } = result.submission;
   writeFileSync(join(dataDir, 'brands', `${brand.slug}.yaml`), brandToYaml(brand));
 
-  if (!existsSync(evidenceFile)) {
-    writeFileSync(
-      evidenceFile,
-      [
-        '# Community submissions: evidence',
-        '',
-        'One row per brand suggested through the "Sugerir uma marca" issue form. The quote is',
-        'the sentence the submitter copied from the brand\'s own site; a maintainer checks it',
-        'against the page before merging. Quotes live here, never in the brand file.',
-        '',
-        '| Slug | Issue | Page | Quote from the brand\'s own site | Submitted by |',
-        '|---|---|---|---|---|',
-        '',
-      ].join('\n'),
-    );
-  }
+  if (!existsSync(evidenceFile)) writeFileSync(evidenceFile, EVIDENCE_HEADER);
   appendFileSync(
     evidenceFile,
     `| \`${brand.slug}\` | [#${number}](${cell(issueUrl)}) | ${cell(evidence.url)} | "${cell(evidence.quote)}" | ${
@@ -91,27 +75,9 @@ if (!result.ok) {
 
   writeFileSync(
     messageFile,
-    [
-      `Draft brand from #${number}, created when the issue was approved.`,
-      '',
-      `- File: \`data/brands/${brand.slug}.yaml\` (\`status: draft\`)`,
-      `- Evidence: ${evidence.url}`,
-      `- Quote: "${line(evidence.quote)}"`,
-      fromBrand ? '- Submitted by someone who works for or owns the brand.' : '',
-      '',
-      '### Before merging',
-      '',
-      '- [ ] The quote is on the page, and it says the products are made in Portugal (not only designed).',
-      '- [ ] The description is original text, in both languages.',
-      '- [ ] Subcategory, tags and products added.',
-      '- [ ] Logo added, if the brand has a usable one (`scripts/fetch-logos.ts`, then `scripts/apply-media.ts`).',
-      '- [ ] `status: published`. A draft merges fine but stays off the site; leave it only to hold the brand back on purpose.',
-      ...(notes.length > 0 ? ['', '### Notes from the conversion', '', ...notes.map((note) => `- ${note}`)] : []),
-      '',
+    draftPrBody(`Draft brand from #${number}, created when the issue was approved.`, result.submission, brand.slug, [
       `Closes #${number}`,
-    ]
-      .filter((text, i, all) => text !== '' || all[i - 1] !== '')
-      .join('\n') + '\n',
+    ]) + '\n',
   );
   output({ ok: 'true', slug: brand.slug, message: messageFile });
 }

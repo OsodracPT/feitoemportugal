@@ -11,7 +11,7 @@
  * where the YAML can be turned into a PR by hand.
  */
 import { randomUUID } from 'node:crypto';
-import { brandToYaml, submissionFromForm } from '@fep/schema';
+import { brandToYaml, draftPrBody, submissionFromForm, tableCell as cell } from '@fep/schema';
 import type { Config } from './config.ts';
 import type { Store } from './db.ts';
 import type { Mailer } from './mailer.ts';
@@ -47,8 +47,6 @@ const FIELD_IDS = [
   'description_pt',
   'description_en',
 ] as const;
-
-const cell = (value: string): string => value.replace(/\s+/g, ' ').trim().replace(/\|/g, '\\|');
 
 function toFieldMap(fields: Record<string, string>): Map<string, string> {
   const map = new Map<string, string>();
@@ -105,7 +103,7 @@ export async function processBrand(fields: Record<string, string>, deps: BrandDe
         yaml,
         evidenceRow,
         title: `Nova marca: ${brand.slug}`,
-        body: prBody(brand.slug, evidence, fromBrand, notes),
+        body: draftPrBody('Draft brand suggested through the site form.', result.submission, brand.slug),
       });
       prLine = `PR aberto: ${pr.url}`;
     } catch (error) {
@@ -133,26 +131,4 @@ export async function processBrand(fields: Record<string, string>, deps: BrandDe
   }
 
   return { status: 200, ok: true };
-}
-
-function prBody(slug: string, evidence: { url: string; quote: string }, fromBrand: boolean, notes: string[]): string {
-  return [
-    'Draft brand suggested through the site form.',
-    '',
-    `- File: \`data/brands/${slug}.yaml\` (\`status: draft\`)`,
-    `- Evidence: ${evidence.url}`,
-    `- Quote: "${evidence.quote.replace(/\s+/g, ' ').trim()}"`,
-    fromBrand ? '- Submitted by someone who works for or owns the brand.' : '',
-    '',
-    '### Before merging',
-    '',
-    '- [ ] The quote is on the page, and it says the products are made in Portugal (not only designed).',
-    '- [ ] The description is original text, in both languages.',
-    '- [ ] Subcategory, tags and products added.',
-    '- [ ] Logo added, if the brand has a usable one (`scripts/fetch-logos.ts`, then `scripts/apply-media.ts`).',
-    '- [ ] `status: published`. A draft merges fine but stays off the site.',
-    ...(notes.length > 0 ? ['', '### Notes from the conversion', '', ...notes.map((note) => `- ${note}`)] : []),
-  ]
-    .filter((text, i, all) => text !== '' || all[i - 1] !== '')
-    .join('\n');
 }

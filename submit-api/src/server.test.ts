@@ -202,6 +202,12 @@ describe('submit-api server', () => {
       srv.close();
     }
   });
+
+  it('survives a malformed Altcha payload and keeps serving', async () => {
+    const res = await postJson('/api/submit/contact', { message: 'hello there', altcha: Buffer.from('null').toString('base64') });
+    expect(res.status).toBe(200);
+    expect((await fetch(`${base}/api/submit/health`)).status).toBe(200);
+  });
 });
 
 /** Brute-forces an Altcha challenge the way the browser widget does. */
