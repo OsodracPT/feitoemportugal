@@ -300,3 +300,15 @@ a.pill:hover {
 .is-locked {
   overflow: hidden;
 }
+
+/* Tile and trust art picked by attribute, so no markup needs an inline style
+   (the CSP's style-src is 'self' only). Values: card-art.ts TILES and TrustLevel. */
+[data-tile='alimentacao'] { --tile: var(--fep-tile-alimentacao); }
+[data-tile='calcado'] { --tile: var(--fep-tile-calcado); }
+[data-tile='casa'] { --tile: var(--fep-tile-casa); }
+[data-tile='ceramica'] { --tile: var(--fep-tile-ceramica); }
+[data-tile='cosmetica'] { --tile: var(--fep-tile-cosmetica); }
+[data-tile='vestuario'] { --tile: var(--fep-tile-vestuario); }
+[data-trust='1'] { --trust: var(--fep-trust-1); }
+[data-trust='2'] { --trust: var(--fep-trust-2); }
+[data-trust='3'] { --trust: var(--fep-trust-3); }

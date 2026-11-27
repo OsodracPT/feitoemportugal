@@ -35,7 +35,7 @@ const partial = brand.production.scope === 'parcial';
   data-added={brand.meta.added}
   data-facets={serializeFacets(brandFacets(brand))}
 >
-  <div class="brand-card__tile" style={`--tile: var(--fep-tile-${categoryTile(brand.category)})`}>
+  <div class="brand-card__tile" data-tile={categoryTile(brand.category)}>
     {
       logo ? (
         <span class="brand-card__medallion brand-card__medallion--logo">
@@ -69,7 +69,7 @@ const partial = brand.production.scope === 'parcial';
           </span>
         )
       }
-      <span class="brand-card__trust" style={`--trust: var(--fep-trust-${trust})`}>
+      <span class="brand-card__trust" data-trust={trust}>
         {t(lang, `card.trust${trust}`)}
       </span>
       {partial && <span class="brand-card__partial">{t(lang, 'card.partial')}</span>}

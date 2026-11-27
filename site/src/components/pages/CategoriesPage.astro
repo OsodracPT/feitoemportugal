@@ -37,7 +37,7 @@ const entries = categories.map((category) => ({
         entries.map(({ category, count }) => (
           <li
             class:list={['entry', { 'entry--quiet': !hasLandingPage(category) }]}
-            style={`--tile: var(--fep-tile-${categoryTile(category.id)})`}
+            data-tile={categoryTile(category.id)}
           >
             <span class="entry__tile" aria-hidden="true" />
             <h2 class="entry__name">

@@ -25,6 +25,8 @@ export default defineConfig({
     format: 'directory',
     // Hashed asset file names, so Caddy can cache them for a long time.
     assets: '_assets',
+    // Never inline a stylesheet: the CSP's style-src is 'self' only (deploy/security-headers.conf).
+    inlineStylesheets: 'never',
   },
   i18n: {
     defaultLocale: 'pt',

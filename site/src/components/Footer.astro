@@ -17,7 +17,7 @@ const contributeUrl = `${SITE.repo}/blob/main/CONTRIBUTING.md`;
     <div class="container footer__inner">
       <div class="footer__intro">
         <p class="footer__brand">
-          <Shield size={26} />
+          <Shield />
           <span>{t(lang, 'site.name')}</span>
         </p>
         <p class="footer__note">{t(lang, 'footer.noTracking')}</p>
@@ -68,6 +68,7 @@ const contributeUrl = `${SITE.repo}/blob/main/CONTRIBUTING.md`;
   }
 
   .footer__brand {
+    --shield-h: 26px;
     display: flex;
     align-items: center;
     gap: var(--fep-space-2);

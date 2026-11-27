@@ -157,7 +157,7 @@ const locationLabel = [municipality?.name, region && !sameAsDistrict ? localized
   ]}
 >
   <!-- The category tile, as a band; the medallion below overlaps its lower edge. -->
-  <div class="hero" style={`--tile: var(--fep-tile-${tile})`} aria-hidden="true"></div>
+  <div class="hero" data-tile={tile} aria-hidden="true"></div>
 
   <div class="container brand">
     <div class="brand__top">
@@ -193,7 +193,7 @@ const locationLabel = [municipality?.name, region && !sameAsDistrict ? localized
             }
           </p>
           <ul class="brand__pills">
-            <li class="trust-pill" style={`--trust: var(--fep-trust-${trust})`}>
+            <li class="trust-pill" data-trust={trust}>
               {t(lang, 'brand.trustStep', { label: t(lang, `card.trust${trust}`), level: trust })}
             </li>
             {partial && <li class="partial-pill">{t(lang, 'card.partial')}</li>}
@@ -290,7 +290,7 @@ const locationLabel = [municipality?.name, region && !sameAsDistrict ? localized
         <section class="origin" aria-labelledby="origin-title">
           <div class="origin__intro">
             <div class="origin__head">
-              <span class="origin__shield" style={`--trust: var(--fep-trust-${trust})`} aria-hidden="true"></span>
+              <span class="origin__shield" data-trust={trust} aria-hidden="true"></span>
               <div>
                 <p class="eyebrow origin__eyebrow">{t(lang, 'brand.originCard')}</p>
                 <h2 id="origin-title">{t(lang, 'brand.howWeKnowShort')}</h2>

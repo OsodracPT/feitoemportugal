@@ -105,7 +105,7 @@ const byName = [...withBrands].sort((a, b) =>
               <a
                 class="tile"
                 href={paths.category(lang, category.slug[lang])}
-                style={`--tile: var(--fep-tile-${categoryTile(category.id)})`}
+                data-tile={categoryTile(category.id)}
               >
                 <span class="tile__plate">{localized(category.label, lang)}</span>
               </a>
@@ -184,7 +184,7 @@ const byName = [...withBrands].sort((a, b) =>
       <ol class="trust__steps">
         {
           ([1, 2, 3] as const).map((level) => (
-            <li style={`--trust: var(--fep-trust-${level})`}>
+            <li data-trust={level}>
               <span class="trust__shield" aria-hidden="true"></span>
               <span class="trust__text">
                 <strong>{t(lang, `card.trust${level}`)}</strong>

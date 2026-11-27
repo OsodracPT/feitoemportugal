@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { existsSync } from 'node:fs';
+import { existsSync, readFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import type { Brand } from '@fep/schema';
 import { CATEGORY_TILES, MIN_SOURCES_FOR_LEVEL2, TILES, categoryTile, trustLevel } from './card-art.ts';
@@ -26,6 +26,13 @@ describe('card art', () => {
       for (const tile of TILES) expect(existsSync(`${publicDir}assets/tiles/tile-${tile}-${theme}.svg`)).toBe(true);
       for (const level of [1, 2, 3]) expect(existsSync(`${publicDir}assets/trust/trust-${level}-${theme}.svg`)).toBe(true);
     }
+  });
+
+  it('has a [data-tile] and [data-trust] rule for every value', () => {
+    // The markup selects art by attribute (no inline style under the CSP); a missing rule shows no art.
+    const css = readFileSync(fileURLToPath(new URL('../styles/base.css', import.meta.url)), 'utf8');
+    for (const tile of TILES) expect(css, tile).toContain(`[data-tile='${tile}'] { --tile: var(--fep-tile-${tile}); }`);
+    for (const level of [1, 2, 3]) expect(css).toContain(`[data-trust='${level}'] { --trust: var(--fep-trust-${level}); }`);
   });
 
   it('gives level 3 only to verified brands', () => {

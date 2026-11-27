@@ -33,7 +33,7 @@ const hasMap = Astro.slots.has('map');
 
 {
   category ? (
-    <div class="band band--tile" style={`--tile: var(--fep-tile-${categoryTile(category)})`} aria-hidden="true" />
+    <div class="band band--tile" data-tile={categoryTile(category)} aria-hidden="true" />
   ) : (
     <div class="band" aria-hidden="true" />
   )

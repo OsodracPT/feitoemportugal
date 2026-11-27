@@ -6,15 +6,14 @@
  * next to the wordmark.
  */
 interface Props {
-  /** Rendered height in px; the shield is 6:7. Without it, the parent sets --shield-h. */
-  size?: number;
   class?: string;
 }
 
-const { size, class: className } = Astro.props;
+// Height comes from --shield-h on a parent (the shield is 6:7): an inline style would break the CSP.
+const { class: className } = Astro.props;
 ---
 
-<span class:list={['shield', className]} style={size ? `--shield-h: ${size}px` : undefined} aria-hidden="true"></span>
+<span class:list={['shield', className]} aria-hidden="true"></span>
 
 <style>
   .shield {
