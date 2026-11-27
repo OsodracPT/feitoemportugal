@@ -35,7 +35,12 @@ media:
 sustainability:
   practices: [reparacao]
 verification:
-  verified: false
+  verified: true
+  date: 2026-11-27
+  method: O responsável do projecto falou directamente com os donos da marca, por
+    telefone, em Novembro de 2026.
+  evidence_notes: Confirmação directa dos produtores de que a marca é fabricada pela
+    fábrica familiar na Benedita. Fontes independentes listadas em sources.
   sources:
     - url: https://www.portugueseshoes.pt/en/news/trofal-breathes-new-life-into-the-elite-brand/
       publisher: APICCAPS (Portuguese Shoes)
@@ -44,5 +49,5 @@ verification:
       publisher: Racius
 meta:
   added: 2026-10-11
-  updated: 2026-10-13
+  updated: 2026-11-27
   source: web-form

@@ -33,3 +33,8 @@ against the page before merging. Quotes live here, never in the brand file.
   262 925 300. Both set as `verification.sources` by the maintainer (level 2).
   `founded` left out: the 1990 French launch appears only in
   brand-sourced text. Earlier held in `sources-2026-10.csv` for lack of a place.
+
+- `elite`, 2026-11-27: raised to level 3 (`verification.verified: true`) by the
+  maintainer after speaking directly with the owners of the brand in November
+  2026. No new documentary source came out of the conversation; the two existing
+  sources above stay as the written record.
