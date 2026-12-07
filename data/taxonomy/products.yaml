@@ -662,6 +662,16 @@
   synonyms:
     pt: [champô, shampoo, condicionador, champô sólido, champôs sólidos]
     en: [shampoo, conditioner, solid shampoo, shampoo bar]
+- id: cuidado-automovel
+  category: cosmetica-e-higiene
+  label: { pt: Cuidado automóvel, en: Car care }
+  slug: { pt: cuidado-automovel, en: car-care }
+  price_bands:
+    item: { pt: "um limpa-jantes de 500 ml", en: "a 500 ml wheel cleaner" }
+    max: [8, 20, 45]
+  synonyms:
+    pt: [produtos para o carro, limpeza automóvel, cera automóvel, limpa-jantes, detalhe automóvel]
+    en: [car care, car cleaning, wheel cleaner, car wax, auto chemicals, detailing]
 
 # --- Bebé e criança ---
 - id: roupa-de-crianca
