@@ -11,9 +11,14 @@ against the page before merging. Quotes live here, never in the brand file.
 | `copperworks` | own site, read 2026-12-07 | https://copperworks.pt/ | "ALAMBIQUES TRADICIONAIS — Fabricados artesanalmente em Portugal"; title of the page: "Alambiques de Cobre Premium \| Fabricante em Portugal" | the brand |
 | `copperworks` | own site (EN), read 2026-12-07 | https://copperworks.pt/en/ | "Made in Portugal — Handcrafted in our own facilities, combining tradition, experience and precision in every piece of equipment." | the brand |
 | `elite` | web form | https://eliteshoes.pt/pages/a-marca | "A marca Elite foi criada em França em 1990. Em 1991 começou a ser fabricada em Portugal e, no ano 2000, houve uma reestruturação na administração e a empresa que ficou com a marca foi aquela que inicialmente a começou a produzir, quando foi criada." | a member of the public |
+
 | `redex` | web form | https://plurifil.pt/ | "Car care products" | the brand |
 | `redex` | own site, read 2026-12-07 | https://plurifil.pt/pages/quem-somos | "Em Portugal, a Redex é nossa: por parceria com o grupo Holt Lloyd, todo o desenvolvimento, o fabrico e a distribuição da marca são feitos pela Plurifil, em Sintra. Tudo o que leva o nome Redex cá é formulado e enchido na nossa fábrica." | the brand |
 | `redex` | own site, read 2026-12-07 | https://plurifil.pt/pages/produtos-detailing-feitos-em-portugal | "O que fabricamos. E o que não fabricamos. Fabricado por nós — Em Rio de Mouro, Sintra: Shampoos, Limpa jantes, Brilho de pneus, Detailers, Limpa vidros, Limpa estofos. Não fabricado por nós: Aerossóis, Acessórios Max, Ambientadores Little Joe, Produtos Holts." | the brand |
+
+| `delicious-diamonds` | web form | https://deliciousdiamonds.pt/ | "© MMXXVI · Feito à mão em Portugal" | the brand |
+| `delicious-diamonds` | own site, read 2026-12-07 | https://deliciousdiamonds.pt/boutique | "Os bombons são feitos à mão? Sim. Cada peça é feita à mão no nosso atelier em Leiria, em pequenos lotes." | the brand |
+| `delicious-diamonds` | own site, read 2026-12-07 | https://deliciousdiamonds.pt/termos | "A Delicious Diamonds é uma casa de chocolataria sediada em Leiria, Portugal, fundada em 2018." | the brand |
 
 ### Notes from the maintainer review
 
