@@ -38,3 +38,4 @@ against the page before merging. Quotes live here, never in the brand file.
   maintainer after speaking directly with the owners of the brand in November
   2026. No new documentary source came out of the conversation; the two existing
   sources above stay as the written record.
+| `seajure` | web form | https://www.seajure.com/pt/pages/conceito | "Inspirada pelo mar e movida pela paixão pelo saber-fazer artesanal, a Seajure é uma marca portuguesa que cria sapatos de vela premium e acessórios náuticos, produzidos artesanalmente em Portugal." | the brand |
