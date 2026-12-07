@@ -7,6 +7,8 @@ against the page before merging. Quotes live here, never in the brand file.
 | Slug | Issue | Page | Quote from the brand's own site | Submitted by |
 |---|---|---|---|---|
 | `vibae` | [#1](https://github.com/OsodracPT/feitoemportugal/issues/1) | https://vibae.com/en-be | "VIBAe shoes are designed in Finland and hand crafted with love in Portugal." | a member of the public |
+| `smthng` | web form | https://smthng.store/ | "ESTÚDIO INDEPENDENTE DE AROMAS — PORTO" | the brand |
+| `smthng` | web form, second reading 2026-12-07 | https://smthng.store/ (section "FEITO NO PORTO") | "Cada vela é produzida artesanalmente no Porto, com cera de soja, pavio de algodão e uma lata metálica reutilizável." | the brand |
 | `elite` | web form | https://eliteshoes.pt/pages/a-marca | "A marca Elite foi criada em França em 1990. Em 1991 começou a ser fabricada em Portugal e, no ano 2000, houve uma reestruturação na administração e a empresa que ficou com a marca foi aquela que inicialmente a começou a produzir, quando foi criada." | a member of the public |
 
 ### Notes from the maintainer review
@@ -38,4 +40,3 @@ against the page before merging. Quotes live here, never in the brand file.
   maintainer after speaking directly with the owners of the brand in November
   2026. No new documentary source came out of the conversation; the two existing
   sources above stay as the written record.
-| `smthng` | web form | https://smthng.store/ | "ESTÚDIO INDEPENDENTE DE AROMAS — PORTO" | the brand |

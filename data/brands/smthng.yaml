@@ -3,16 +3,26 @@ status: draft
 name: SMTHNG
 description:
   pt: >-
-    A SMTHNG é uma marca de velas aromáticas que combina design minimalista, fragrâncias
-    cuidadosamente selecionadas e produção artesanal em Portugal. Inspirada na natureza,
-    na arquitetura e nos pequenos rituais do quotidiano, cria experiências sensoriais
-    que transformam a atmosfera de qualquer espaço.
+    Velas aromáticas vertidas à mão em pequenos lotes, em lata metálica reutilizável,
+    com cera de soja e pavio de algodão. Não vendem online: trabalham por consignação e
+    revenda com lojas independentes.
+  en: >-
+    Scented candles poured by hand in small batches in a reusable metal tin, with soy wax
+    and a cotton wick. They sell nothing online, working on consignment and wholesale
+    with independent shops.
 website: https://smthng.store/
 category: casa-e-decoracao
+subcategory: velas-e-aromas
+tags: [feito-a-mao, pequena-serie]
+products: [velas]
+# scope e location são a declaração de quem submeteu, nada os confirma.
+# A marca escreve "produzida artesanalmente no Porto"; o formulário indicou
+# aveiro/Esmoriz (Esmoriz é do concelho de Ovar). Ver docs/leads/research-2026-12-07b.md
+# antes de publicar — falta nome legal, NIPC e uma fonte independente.
 production:
   scope: total
 location:
-  district: aveiro
+  district: porto
 verification:
   verified: false
 meta:
