@@ -1,0 +1,34 @@
+slug: copperworks
+status: draft
+name: Copperworks
+description:
+  pt: >-
+    A CopperWorks é uma marca portuguesa especializada no fabrico de alambiques de
+    cobre, equipamentos de destilação artesanal e profissional, sistemas para produção
+    de óleos essenciais, utensílios de cozinha e artigos de mesa em cobre. Com mais de
+    50 anos de experiência, alia o saber-fazer artesanal português à inovação
+    tecnológica, utilizando cobre de elevada pureza (99,9%). Os seus produtos de fabrico
+    próprio são produzidos em Castelo de Paiva, Portugal, e comercializados em todo o
+    mundo.
+  en: >-
+    CopperWorks is a Portuguese brand specialising in the manufacture of copper stills,
+    artisanal and professional distillation equipment, essential oil production systems,
+    copper cookware and tableware. With over 50 years of experience, CopperWorks
+    combines traditional Portuguese craftsmanship with technological innovation, using
+    high-purity copper (99.9%). Its products are manufactured in-house in Castelo de
+    Paiva, Portugal, and marketed worldwide.
+website: https://copperworks.pt
+category: casa-e-decoracao
+production:
+  scope: total
+location:
+  district: aveiro
+  municipality: castelo-de-paiva
+social:
+  instagram: copperworks.pt
+verification:
+  verified: false
+meta:
+  added: 2026-12-07
+  updated: 2026-12-07
+  source: web-form
