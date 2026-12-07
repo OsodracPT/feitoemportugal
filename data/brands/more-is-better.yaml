@@ -1,0 +1,44 @@
+slug: more-is-better
+status: draft
+name: More Is Better
+description:
+  pt: >-
+    Malas de pele feitas à mão por pequenas oficinas familiares portuguesas, com peles
+    de fornecedores do Porto e de Milão. Design contemporâneo em séries limitadas,
+    com alguns modelos feitos por encomenda; venda online e em concept stores em Lisboa.
+  en: >-
+    Leather bags handmade by small family workshops in Portugal, cut from hides bought
+    from suppliers in Porto and Milan. Contemporary designs in limited batches, with a
+    made-to-order line; sold online and in Lisbon concept stores.
+website: https://moreisbetter.pt
+category: acessorios
+subcategory: malas-e-mochilas
+tags: [pele, feito-a-mao, pequena-serie, contemporaneo]
+products: [malas]
+founded: 2015
+production:
+  scope: total
+  notes:
+    pt: >-
+      A marca declara que cada peça é feita à mão em Portugal, em pequenas oficinas;
+      a imprensa situa a produção na região Centro e a empresa é dona do design e da
+      venda (CAE 47722, retalho de marroquinaria), não de uma fábrica própria.
+    en: >-
+      The brand states every piece is handmade in Portugal by small workshops; press
+      reporting places production in the Centro region, and the company itself holds
+      design and retail (CAE 47722, leather-goods retail) rather than its own factory.
+price_range: 3
+typical_price:
+  product: malas
+  eur: 235
+  checked: 2026-12-07
+where_to_buy:
+  online_store: https://moreisbetter.pt/
+social:
+  instagram: moreisbetter
+verification:
+  verified: false
+meta:
+  added: 2026-12-07
+  updated: 2026-12-07
+  source: maintainer
