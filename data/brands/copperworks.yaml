@@ -1,29 +1,41 @@
 slug: copperworks
 status: draft
-name: Copperworks
+name: CopperWorks
+alt_names: [Copper Works, Asalco Copperworks]
 description:
   pt: >-
-    A CopperWorks é uma marca portuguesa especializada no fabrico de alambiques de
-    cobre, equipamentos de destilação artesanal e profissional, sistemas para produção
-    de óleos essenciais, utensílios de cozinha e artigos de mesa em cobre. Com mais de
-    50 anos de experiência, alia o saber-fazer artesanal português à inovação
-    tecnológica, utilizando cobre de elevada pureza (99,9%). Os seus produtos de fabrico
-    próprio são produzidos em Castelo de Paiva, Portugal, e comercializados em todo o
-    mundo.
+    Alambiques de cobre e equipamento de destilação, do alambique doméstico de poucos
+    litros à destilaria profissional, e ainda tachos, cataplanas, canecas e candeeiros no
+    mesmo metal. O fabrico é feito pela própria empresa em São Martinho de Sardoura,
+    Castelo de Paiva, terra onde se trabalha o cobre desde a década de 1950.
   en: >-
-    CopperWorks is a Portuguese brand specialising in the manufacture of copper stills,
-    artisanal and professional distillation equipment, essential oil production systems,
-    copper cookware and tableware. With over 50 years of experience, CopperWorks
-    combines traditional Portuguese craftsmanship with technological innovation, using
-    high-purity copper (99.9%). Its products are manufactured in-house in Castelo de
-    Paiva, Portugal, and marketed worldwide.
+    Copper stills and distilling equipment, from a few-litre home still up to a working
+    distillery, plus copper pots, cataplanas, mugs and lamps. Everything is made by the
+    company itself in São Martinho de Sardoura, Castelo de Paiva, where copper has been
+    worked since the 1950s.
 website: https://copperworks.pt
 category: casa-e-decoracao
+subcategory: destilacao-e-alambiques
+tags: [metal, feito-a-mao, tradicional, personalizavel]
+products: [alambiques-e-destilacao, panelas, utensilios-de-cozinha, candeeiros]
+# Quem fabrica: Asalco - Copper Works, Lda, NIPC 514998130, CAE principal 25992
+# (fabricação de outros produtos metálicos) na mesma morada da loja física e do site.
+# `founded` fica de fora de propósito: a empresa foi constituída em 2018-09-05 e o
+# "50+ anos" da marca é a idade do ofício na freguesia, não da sociedade.
+# Origem, preços e as fontes candidatas para `verification.sources` estão em
+# docs/leads/research-2026-12-07c.md.
 production:
   scope: total
 location:
   district: aveiro
   municipality: castelo-de-paiva
+price_range: 2
+typical_price:
+  product: alambiques-e-destilacao
+  eur: 270.06
+  checked: 2026-12-07
+where_to_buy:
+  online_store: https://copperworks.pt
 social:
   instagram: copperworks.pt
 verification:
