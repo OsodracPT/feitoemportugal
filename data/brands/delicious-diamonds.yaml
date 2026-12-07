@@ -1,0 +1,21 @@
+slug: delicious-diamonds
+status: draft
+name: Delicious Diamonds
+description:
+  pt: >-
+    Bombons feitos à mão e personalizados a partir de Leiria, Portugal
+website: https://deliciousdiamonds.pt
+category: alimentacao
+production:
+  scope: total
+location:
+  district: leiria
+  municipality: leiria
+social:
+  instagram: dd_chocolates
+verification:
+  verified: false
+meta:
+  added: 2026-12-07
+  updated: 2026-12-07
+  source: web-form
