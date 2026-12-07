@@ -52,3 +52,4 @@ against the page before merging. Quotes live here, never in the brand file.
   maintainer after speaking directly with the owners of the brand in November
   2026. No new documentary source came out of the conversation; the two existing
   sources above stay as the written record.
+| `estelita-mendonca` | web form | https://estelitamendonca.com/about | "Every Estelita Mendonça piece is designed and entirely manufactured in Portugal, bringing together local craftsmanship, an intimate knowledge of materials and meticulous attention to detail. Our Portuguese roots are an essential part of our identity, while our creative language speaks to a global audience." | a member of the public |
