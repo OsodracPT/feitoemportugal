@@ -8,6 +8,9 @@ against the page before merging. Quotes live here, never in the brand file.
 |---|---|---|---|---|
 | `vibae` | [#1](https://github.com/OsodracPT/feitoemportugal/issues/1) | https://vibae.com/en-be | "VIBAe shoes are designed in Finland and hand crafted with love in Portugal." | a member of the public |
 | `elite` | web form | https://eliteshoes.pt/pages/a-marca | "A marca Elite foi criada em França em 1990. Em 1991 começou a ser fabricada em Portugal e, no ano 2000, houve uma reestruturação na administração e a empresa que ficou com a marca foi aquela que inicialmente a começou a produzir, quando foi criada." | a member of the public |
+| `delicious-diamonds` | web form | https://deliciousdiamonds.pt/ | "© MMXXVI · Feito à mão em Portugal" | the brand |
+| `delicious-diamonds` | own site, read 2026-12-07 | https://deliciousdiamonds.pt/boutique | "Os bombons são feitos à mão? Sim. Cada peça é feita à mão no nosso atelier em Leiria, em pequenos lotes." | the brand |
+| `delicious-diamonds` | own site, read 2026-12-07 | https://deliciousdiamonds.pt/termos | "A Delicious Diamonds é uma casa de chocolataria sediada em Leiria, Portugal, fundada em 2018." | the brand |
 
 ### Notes from the maintainer review
 
@@ -38,4 +41,3 @@ against the page before merging. Quotes live here, never in the brand file.
   maintainer after speaking directly with the owners of the brand in November
   2026. No new documentary source came out of the conversation; the two existing
   sources above stay as the written record.
-| `delicious-diamonds` | web form | https://deliciousdiamonds.pt/ | "© MMXXVI · Feito à mão em Portugal" | the brand |

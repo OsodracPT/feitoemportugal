@@ -1,16 +1,40 @@
 slug: delicious-diamonds
 status: draft
 name: Delicious Diamonds
+alt_names: [DD Chocolates]
 description:
   pt: >-
-    Bombons feitos à mão e personalizados a partir de Leiria, Portugal
+    Bombons e tabletes de chocolate montados como peças de joalharia: cascas recheadas,
+    coberturas pintadas à mão, cores por estação e caixas-presente de dezasseis peças. A
+    casa é da chocolatiere Joana Marinho e tudo se faz à mão no atelier de Leiria, em
+    pequenos lotes, com uma carta mensal e bombons por medida.
+  en: >-
+    Bonbons and tablets assembled like jewellery: filled shells, hand-painted coatings,
+    colours by season and gift boxes of sixteen. The house belongs to chocolatier Joana
+    Marinho and everything is made by hand in the Leiria atelier, in small batches, with
+    a monthly letter and made-to-order bonbons.
 website: https://deliciousdiamonds.pt
 category: alimentacao
+subcategory: doces-e-chocolate
+tags: [feito-a-mao, pintado-a-mao, pequena-serie, presente]
+products: [chocolate]
+# Quem fabrica: a própria marca, pessoa singular — "Titular · Chef Joana Marinho", com o
+# NIF publicado em https://deliciousdiamonds.pt/termos (não copiámos o número para o
+# repositório por ser um NIF pessoal). Origem, preços e fontes em
+# docs/leads/research-2026-12-07e.md.
 production:
   scope: total
 location:
   district: leiria
   municipality: leiria
+founded: 2018
+price_range: 4
+typical_price:
+  product: chocolate
+  eur: 27.4
+  checked: 2026-12-07
+where_to_buy:
+  online_store: https://deliciousdiamonds.pt
 social:
   instagram: dd_chocolates
 verification:
