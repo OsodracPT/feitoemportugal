@@ -1,16 +1,53 @@
 slug: colorful-standard
 status: draft
 name: Colorful Standard
+alt_names: [CS, RTG Textiles]
 description:
   pt: >-
-    Roupas de Algodão biológico
-website: https://colorfulstandard.com/
+    Básicos de algodão orgânico em mais de trinta cores — t-shirts, camisolas de
+    malha, calças de fato de treino, roupa interior e gorros, todos tingidos em peça e
+    sem logótipos. A marca dinamarquesa montou a própria fábrica em Manhente, Barcelos,
+    e diz controlar tudo "do ponto à expedição", com fornecedores locais num raio de
+    cinquenta quilómetros.
+  en: >-
+    Organic cotton basics in more than thirty colours — tees, knitted sweaters,
+    sweatpants, underwear and beanies, all garment-dyed and logo-free. The Danish brand
+    set up its own factory in Manhente, Barcelos, and says it controls everything "from
+    stitch to shipment", with local suppliers inside a fifty kilometre radius.
+website: https://colorfulstandard.com
 category: moda-e-vestuario
+# Sem subcategoria: as opções dividem-se por mulher/homem e a linha é unissexo.
+# O grupo é dinamarquês e o design faz-se em Copenhaga; o fabrico é em Barcelos, que é o
+# que este campo regista (§3.1 — marca estrangeira com fábrica em Portugal conta).
+tags: [algodao, unissexo, contemporaneo]
+products: [t-shirts, camisolas, calcas, cuecas]
+# Meias, gorros e outros acessórios existem na loja mas não confirmámos produção própria,
+# por isso ficam de fora até haver nota da marca.
 production:
   scope: total
+  notes:
+    pt: >-
+      Malha, costura e tingueria na fábrica do grupo em Manhente, Barcelos (RTG Textiles /
+      TERTG, Unipessoal Lda), a menos de 50 km dos fornecedores de fio e acessórios. O
+      grupo conta no seu site que combina produção própria com subcontratação na região,
+      sem dizer quais as oficinas nem o que passam para fora.
+    en: >-
+      Knitting, sewing and dyeing at the group's factory in Manhente, Barcelos (RTG
+      Textiles / TERTG, Unipessoal Lda), within 50 km of its yarn and trims suppliers. The
+      group's own site says it mixes in-house production with subcontracting in the
+      region, without naming the workshops or what is passed on.
 location:
   district: braga
   municipality: barcelos
+price_range: 2
+typical_price:
+  product: t-shirts
+  eur: 35
+  checked: 2026-12-07
+where_to_buy:
+  online_store: https://colorfulstandard.com
+# As lojas físicas da marca são Londres, Paris, Copenhaga, Zurique e Antuérpia — nenhuma
+# em Portugal, por isso não entram aqui.
 verification:
   verified: false
 meta:

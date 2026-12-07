@@ -8,6 +8,10 @@ against the page before merging. Quotes live here, never in the brand file.
 |---|---|---|---|---|
 | `vibae` | [#1](https://github.com/OsodracPT/feitoemportugal/issues/1) | https://vibae.com/en-be | "VIBAe shoes are designed in Finland and hand crafted with love in Portugal." | a member of the public |
 | `elite` | web form | https://eliteshoes.pt/pages/a-marca | "A marca Elite foi criada em França em 1990. Em 1991 começou a ser fabricada em Portugal e, no ano 2000, houve uma reestruturação na administração e a empresa que ficou com a marca foi aquela que inicialmente a começou a produzir, quando foi criada." | a member of the public |
+| `colorful-standard` | web form | https://colorfulstandard.com/pages/factory | "Explica onde é feito e porque é feito em Portugal" (descrição do submetedor, não citação do site) | a member of the public |
+| `colorful-standard` | own site, read 2026-12-07 | https://colorfulstandard.com/pages/factory | "we decided to grab the bull by the horns and set up our very own factory in Portugal … we control everything from stitch to shipment … All our suppliers are within a stone's throw (or a 50km radius) of our factory." | the brand |
+| `colorful-standard` | own site, read 2026-12-07 | https://colorfulstandard.com/products/classic-organic-tee-faded-mud-male | "100% GOTS certified Organic Cotton · Coloring: Garment dye · Country of Origin / Made in: Portugal" | the brand |
+| `colorful-standard` | group site, read 2026-12-07 | https://rtgtextiles.pt/ | "A fábrica está localizada na região Norte de Portugal, mais precisamente em Barcelos, apenas a 30 minutos do aeroporto." | the brand |
 
 ### Notes from the maintainer review
 
@@ -38,4 +42,3 @@ against the page before merging. Quotes live here, never in the brand file.
   maintainer after speaking directly with the owners of the brand in November
   2026. No new documentary source came out of the conversation; the two existing
   sources above stay as the written record.
-| `colorful-standard` | web form | https://colorfulstandard.com/pages/factory?_su_rec=O3_9eJ69-uVofkeKBI632Lc-DIsPN79tuwmHj3xKGz-jky8N3sDX2FMB8oHI2x-hiFfKc0aKdZ5d_Zm1fwuUb3og39IWk0Bo9Bi5AnUA3O8x6NRkyM4HcS4bT17Drrpl-HuFrboGMTVK9XxBh5iCkHgKMqnaTgXKVvviYd3MFIwqZHxb9kft1DVKXQ8Xe3YQMVQFuouE1axmD3UQxmcnduPFxKzUIlwz8BreCZbEmDvDXVfBZDAJIHoCSXSf1pJJuLaUd8WrbuqOc2uCpNHkW5q1NxLQD-8eLSGTmdw380h1H_fiX-Is1bt7GN0sAo3pP75APzfI7tD03nN2EkMOnS8lqUvAeattO-8&_su_rec_id=f3c40891-ecc4-47cc-822c-f24098f2d51c-1796672115 | "Explica onde é feito e porque é feito em Portugal" | a member of the public |
