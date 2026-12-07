@@ -8,6 +8,9 @@ against the page before merging. Quotes live here, never in the brand file.
 |---|---|---|---|---|
 | `vibae` | [#1](https://github.com/OsodracPT/feitoemportugal/issues/1) | https://vibae.com/en-be | "VIBAe shoes are designed in Finland and hand crafted with love in Portugal." | a member of the public |
 | `elite` | web form | https://eliteshoes.pt/pages/a-marca | "A marca Elite foi criada em França em 1990. Em 1991 começou a ser fabricada em Portugal e, no ano 2000, houve uma reestruturação na administração e a empresa que ficou com a marca foi aquela que inicialmente a começou a produzir, quando foi criada." | a member of the public |
+| `seajure` | web form | https://www.seajure.com/pt/pages/conceito | "Inspirada pelo mar e movida pela paixão pelo saber-fazer artesanal, a Seajure é uma marca portuguesa que cria sapatos de vela premium e acessórios náuticos, produzidos artesanalmente em Portugal." | the brand |
+| `seajure` | own site, read 2026-12-07 | https://www.seajure.com/pages/concept | "All Seajure products are handmade in Portugal by skilled artisans, using premium leather, nubuck, natural hemp, and thoughtful vegan alternatives." | the brand |
+| `seajure` | own site, read 2026-12-07 | https://www.seajure.com/collections/boat-shoes | "Premium Boat Shoes Handcrafted in Portugal … Lovingly handmade in Portugal." | the brand |
 
 ### Notes from the maintainer review
 
@@ -38,4 +41,3 @@ against the page before merging. Quotes live here, never in the brand file.
   maintainer after speaking directly with the owners of the brand in November
   2026. No new documentary source came out of the conversation; the two existing
   sources above stay as the written record.
-| `seajure` | web form | https://www.seajure.com/pt/pages/conceito | "Inspirada pelo mar e movida pela paixão pelo saber-fazer artesanal, a Seajure é uma marca portuguesa que cria sapatos de vela premium e acessórios náuticos, produzidos artesanalmente em Portugal." | the brand |

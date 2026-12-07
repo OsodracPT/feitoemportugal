@@ -3,27 +3,45 @@ status: draft
 name: Seajure
 description:
   pt: >-
-    A Seajure é uma marca portuguesa independente especializada em calçado náutico
-    premium para homem e mulher, produzido artesanalmente em Portugal. As suas coleções
-    incluem sapatos náuticos em pele, nobuck e materiais de origem vegetal, bem como
-    acessórios inspirados no mar e no estilo de vida náutico. A marca combina a tradição
-    artesanal portuguesa com design intemporal, qualidade, conforto, durabilidade e uma
-    preocupação com a sustentabilidade.
+    Sapatos de vela — pele nobuck, cânhamo e versões veganas, com forros de cortiça e
+    palmilhas removíveis. Todos os modelos são de unissexo, numeração 35 a 46, e a marca
+    diz que são feitos à mão em Portugal; até agora não nomeia oficina nem região.
   en: >-
-    Seajure is an independent Portuguese brand specializing in premium nautical footwear
-    for men and women, handcrafted in Portugal. Its collections include leather, nubuck
-    and plant-based boat shoes, as well as accessories inspired by the ocean and the
-    nautical lifestyle. The brand combines traditional Portuguese craftsmanship with
-    timeless design, quality, comfort, durability and a commitment to sustainability.
+    Boat shoes — leather, nubuck, hemp and vegan versions, with cork linings and
+    removable insoles. Every model is unisex, sized 35 to 46, and the brand says they are
+    handmade in Portugal; so far it names no workshop and no region.
 website: https://www.seajure.com/
 category: calcado
+# Sem subcategoria: os modelos são todos declarados unissexo, e as subcategorias de
+# calçado dividem-se por homem/mulher/criança.
+# Veredicto e o que falta provar: docs/leads/research-2026-12-07f.md
+tags: [vegano, unissexo]
+products: [sapatos]
+# "Acessórios náuticos" (cintos e carteiras) aparecem na descrição da marca, mas não
+# confirmámos modelos nem origem, por isso não estão na lista de produtos.
+# A única entidade pública por trás do site é uma sociedade comercial (STYLISH ARGUMENT,
+# UNIPESSOAL LDA, NIPC 516513265, sede em Lordelo, Guimarães), cujo objecto é comércio e
+# não fabrico — por isso `location` fica vazio: §3.5 pede o local de produção, e a morada
+# que existe é a sede.
 production:
   scope: total
-location:
-  district: braga
-  municipality: guimaraes
-social:
-  instagram: seajureofficial
+  notes:
+    pt: >-
+      claim da marca: "All Seajure products are handmade in Portugal by skilled
+      artisans", repetido em todas as páginas de colecção. Nenhum relatório independente
+      identifica a oficina; a sociedade dona do site tem por objecto o comércio de
+      calçado, não a fabricação.
+    en: >-
+      Brand claim: "All Seajure products are handmade in Portugal by skilled artisans",
+      repeated on every collection page. No independent report identifies the workshop;
+      the company behind the site is registered for trading footwear, not manufacturing.
+price_range: 2
+typical_price:
+  product: sapatos
+  eur: 119
+  checked: 2026-12-07
+where_to_buy:
+  online_store: https://www.seajure.com/
 verification:
   verified: false
 meta:
