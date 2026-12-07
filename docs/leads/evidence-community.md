@@ -8,6 +8,7 @@ against the page before merging. Quotes live here, never in the brand file.
 |---|---|---|---|---|
 | `vibae` | [#1](https://github.com/OsodracPT/feitoemportugal/issues/1) | https://vibae.com/en-be | "VIBAe shoes are designed in Finland and hand crafted with love in Portugal." | a member of the public |
 | `elite` | web form | https://eliteshoes.pt/pages/a-marca | "A marca Elite foi criada em França em 1990. Em 1991 começou a ser fabricada em Portugal e, no ano 2000, houve uma reestruturação na administração e a empresa que ficou com a marca foi aquela que inicialmente a começou a produzir, quando foi criada." | a member of the public |
+| `bananasplit` | web form | https://bananasplit.net/ | "BananaSplit is made in Portugal" (frase que não encontrámos no site; o JSON-LD só declara `addressCountry: PT`) | the brand |
 
 ### Notes from the maintainer review
 
@@ -38,3 +39,10 @@ against the page before merging. Quotes live here, never in the brand file.
   maintainer after speaking directly with the owners of the brand in November
   2026. No new documentary source came out of the conversation; the two existing
   sources above stay as the written record.
+- `bananasplit`, 2026-12-07: **fora de âmbito, rejeitado**. É uma app de dividir
+  despesas (iPhone/Android/web), não um artigo fabricado; não há tipo de produto para
+  software na taxonomia. A frase citada não aparece no site (homepage, about, story,
+  why, team, terms, contact e 25 entradas do sitemap lidas a 2026-12-07) e o
+  `district: braga` do formulário não tem suporte — a campanha do blog foi em Paredes de
+  Coura, Viana do Castelo. O YAML criado pelo formulário foi removido no ramo
+  `sugestao/web-7d1291ac`. Ver `research-2026-12-07h.md`.
