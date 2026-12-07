@@ -1,0 +1,57 @@
+slug: redex
+status: draft
+name: Redex
+alt_names: [Redex Detail Series, Plurifil]
+description:
+  pt: >-
+    Química de limpeza e cuidado automóvel: shampoos, limpa-jantes, ceras, brilhante de
+    pneus, limpa-vidros e produtos de interior, mais uma linha de detailing lançada em
+    2026. A marca é da Plurifil, fábrica familiar de três gerações em Rio de Mouro,
+    Sintra, que formula e enche os líquidos e sopra em casa as embalagens de plástico.
+  en: >-
+    Car cleaning and care chemistry: shampoos, wheel cleaners, waxes, tyre dressings,
+    glass and interior products, plus a detailing line launched in 2026. The brand
+    belongs to Plurifil, a three-generation family factory in Rio de Mouro, Sintra,
+    which formulates and fills the liquids and blow-moulds its own plastic bottles.
+website: https://plurifil.pt
+category: cosmetica-e-higiene
+# Sem subcategoria: as existentes (sabonetes, rosto, corpo, cabelo, perfumes, barba)
+# são todas de cuidado pessoal. Ver nota de taxonomia no relatório de pesquisa.
+tags: [empresa-familiar]
+products: [cuidado-automovel]
+# Quem fabrica: Plurifil - Produtos Químicos, Lda, NIPC 500691320, CAE principal 20595
+# "Fabricação de outros produtos químicos diversos, n.e.", Parque Industrial de Cabra
+# Figa, Rio de Mouro, Sintra. `founded` fica de fora: o site diz 1976 em três línguas,
+# um agregador de registos dá a sociedade como constituída em 1977-07-21. Origem,
+# preços e fontes candidatas estão em docs/leads/research-2026-12-07d.md.
+production:
+  scope: parcial
+  notes:
+    pt: >-
+      A Plurifil formula, enche e rotula os líquidos Redex na fábrica de Rio de Mouro,
+      Sintra, e faz as próprias embalagens em PET. A própria marca diz que não fabrica
+      os aerossóis, os acessórios (panos, luvas, esponjas, escovas), os ambientadores
+      Little Joe nem os produtos Holts, que também estão na loja.
+    en: >-
+      Plurifil formulates, fills and labels the Redex liquids at its Rio de Mouro
+      factory in Sintra and blow-moulds its own PET bottles. The brand itself says it
+      does not make the aerosols, the accessories (cloths, mitts, sponges, brushes),
+      the Little Joe air fresheners or the Holts products also sold in the shop.
+location:
+  district: lisboa
+  municipality: sintra
+price_range: 1
+typical_price:
+  product: cuidado-automovel
+  eur: 3.99
+  checked: 2026-12-07
+where_to_buy:
+  online_store: https://plurifil.pt
+social:
+  instagram: Plurifil
+verification:
+  verified: false
+meta:
+  added: 2026-12-07
+  updated: 2026-12-07
+  source: web-form
