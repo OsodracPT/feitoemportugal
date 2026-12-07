@@ -1,19 +1,48 @@
 slug: lacatoni
 status: draft
 name: Lacatoni
+alt_names: [Lacatoni Desportos]
 description:
   pt: >-
-    Marca portuguesa com maioria da produção em Portugal de vestuário para clubes de
-    futebol e clubes de outros desportos.
+    Equipamento desportivo para clubes, academias e federações: camisolas, calções,
+    linha de treino e merchandising de adepto. A empresa nasceu em Braga em 1988 e
+    trabalha sobretudo por encomenda, da maquete à personalização, tendo equipado
+    clubes portugueses, seleções africanas e árbitros da Federação Portuguesa de
+    Futebol.
+  en: >-
+    Teamwear for clubs, academies and federations: jerseys, shorts, training ranges
+    and fan merchandise. The company started in Braga in 1988 and works mostly to
+    order, from the design mock-up through to the personalisation, and has equipped
+    Portuguese clubs, African national teams and referees of the Portuguese Football
+    Federation.
 website: https://www.lacatoni.com
-category: moda-e-vestuario
+category: desporto-e-outdoor
+subcategory: vestuario-desportivo
+tags: [personalizavel, producao-por-encomenda, crianca]
+products: [equipamentos-desportivos, t-shirts, polos, casacos, calcas, meias, sapatilhas]
+founded: 1988
 production:
   scope: parcial
   notes:
     pt: >-
-      Most of the garments (90%)
+      A própria marca declara a produção nacional nas páginas de produto: as linhas de
+      treino Warper e Torre SC dizem-se «produzidas em Portugal» e o calçado Perseu,
+      Heracles e Hera «produzidas em Portugal», «fabricadas artesanalmente em
+      Portugal». Quem submeteu a marca, da própria empresa, indica cerca de 90% das
+      peças feitas no país. Onde são feitas as restantes não é público, e nenhuma
+      fonte nomeia a fábrica para além de Braga.
+    en: >-
+      The brand states national production on its product pages: the Warper and Torre
+      SC training lines are «produzidas em Portugal» and the Perseu, Heracles and Hera
+      footwear «produzidas em Portugal», «fabricadas artesanalmente em Portugal». The
+      submission, made from the company itself, puts about 90% of the garments as made
+      in the country. Where the rest is made is not public, and no source names a
+      factory beyond Braga.
 location:
   district: braga
+  municipality: braga
+where_to_buy:
+  online_store: https://lacatoni.com/loja/
 social:
   instagram: Lacatoni.sports
 verification:
