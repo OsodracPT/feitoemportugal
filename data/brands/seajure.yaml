@@ -1,0 +1,32 @@
+slug: seajure
+status: draft
+name: Seajure
+description:
+  pt: >-
+    A Seajure é uma marca portuguesa independente especializada em calçado náutico
+    premium para homem e mulher, produzido artesanalmente em Portugal. As suas coleções
+    incluem sapatos náuticos em pele, nobuck e materiais de origem vegetal, bem como
+    acessórios inspirados no mar e no estilo de vida náutico. A marca combina a tradição
+    artesanal portuguesa com design intemporal, qualidade, conforto, durabilidade e uma
+    preocupação com a sustentabilidade.
+  en: >-
+    Seajure is an independent Portuguese brand specializing in premium nautical footwear
+    for men and women, handcrafted in Portugal. Its collections include leather, nubuck
+    and plant-based boat shoes, as well as accessories inspired by the ocean and the
+    nautical lifestyle. The brand combines traditional Portuguese craftsmanship with
+    timeless design, quality, comfort, durability and a commitment to sustainability.
+website: https://www.seajure.com/
+category: calcado
+production:
+  scope: total
+location:
+  district: braga
+  municipality: guimaraes
+social:
+  instagram: seajureofficial
+verification:
+  verified: false
+meta:
+  added: 2026-12-07
+  updated: 2026-12-07
+  source: web-form
