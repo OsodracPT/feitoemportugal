@@ -1,0 +1,24 @@
+slug: lacatoni
+status: draft
+name: Lacatoni
+description:
+  pt: >-
+    Marca portuguesa com maioria da produção em Portugal de vestuário para clubes de
+    futebol e clubes de outros desportos.
+website: https://www.lacatoni.com
+category: moda-e-vestuario
+production:
+  scope: parcial
+  notes:
+    pt: >-
+      Most of the garments (90%)
+location:
+  district: braga
+social:
+  instagram: Lacatoni.sports
+verification:
+  verified: false
+meta:
+  added: 2026-12-07
+  updated: 2026-12-07
+  source: web-form
