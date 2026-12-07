@@ -694,6 +694,16 @@
     en: [onesie, sleepsuit, bodysuit]
 
 # --- Desporto ---
+- id: equipamentos-desportivos
+  category: desporto-e-outdoor
+  label: { pt: Equipamentos desportivos, en: Sports kits }
+  slug: { pt: equipamentos-desportivos, en: sports-kits }
+  price_bands:
+    item: { pt: "uma camisola de clube", en: "a club jersey" }
+    max: [40, 70, 120]
+  synonyms:
+    pt: [equipamento de futebol, equipamento de clube, camisola de clube, kit de clube, equipamento desportivo]
+    en: [football kit, team kit, club jersey, soccer jersey, sportswear kit]
 - id: polares
   category: desporto-e-outdoor
   label: { pt: Polares, en: Fleeces }

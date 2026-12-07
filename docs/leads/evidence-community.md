@@ -38,3 +38,4 @@ against the page before merging. Quotes live here, never in the brand file.
   maintainer after speaking directly with the owners of the brand in November
   2026. No new documentary source came out of the conversation; the two existing
   sources above stay as the written record.
+| `lacatoni` | web form | https://www.about.lacatoni.com | "A Lacatoni™ é uma marca portuguesa de vestuário desportivo que cresceu lado a lado com clubes, academias e federações." | the brand |
