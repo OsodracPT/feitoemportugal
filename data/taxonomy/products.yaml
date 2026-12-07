@@ -405,6 +405,16 @@
   synonyms:
     pt: [artigos de cozinha]
     en: [kitchenware, kitchen tools]
+- id: alambiques-e-destilacao
+  category: casa-e-decoracao
+  label: { pt: Alambiques e destilação, en: Stills and distilling equipment }
+  slug: { pt: alambiques-e-destilacao, en: stills-and-distilling-equipment }
+  price_bands:
+    item: { pt: "um alambique doméstico", en: "a home still" }
+    max: [150, 400, 1200]
+  synonyms:
+    pt: [alambique, alambiques, alquitara, alquitarras, destilaria, destilador]
+    en: [still, stills, alembic, alembics, distillery, whiskey still, gin still]
 - id: velas
   category: casa-e-decoracao
   label: { pt: Velas e difusores, en: Candles and diffusers }

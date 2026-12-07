@@ -291,6 +291,12 @@
     - id: decoracao
       label: { pt: Peças decorativas, en: Decorative objects }
       slug: { pt: pecas-decorativas, en: decorative-objects }
+    - id: destilacao-e-alambiques
+      label: { pt: Destilação e alambiques, en: Distilling and stills }
+      slug: { pt: destilacao-e-alambiques, en: distilling-and-stills }
+      synonyms:
+        pt: [alambique, alambiques, alquitara, destilaria]
+        en: [still, stills, alembic, distilling]
 
 - id: texteis-lar
   label: { pt: Têxteis-lar, en: Home textiles }

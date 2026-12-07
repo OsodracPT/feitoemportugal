@@ -7,6 +7,9 @@ against the page before merging. Quotes live here, never in the brand file.
 | Slug | Issue | Page | Quote from the brand's own site | Submitted by |
 |---|---|---|---|---|
 | `vibae` | [#1](https://github.com/OsodracPT/feitoemportugal/issues/1) | https://vibae.com/en-be | "VIBAe shoes are designed in Finland and hand crafted with love in Portugal." | a member of the public |
+| `copperworks` | web form | https://copperworks.pt/quemsomos/ | "A CopperWorks é um fabricante português especializado em alambiques de cobre, equipamentos de destilação artesanal e profissional, sistemas para produção de óleos essenciais e artigos de cozinha em cobre." | the brand |
+| `copperworks` | own site, read 2026-12-07 | https://copperworks.pt/ | "ALAMBIQUES TRADICIONAIS — Fabricados artesanalmente em Portugal"; title of the page: "Alambiques de Cobre Premium \| Fabricante em Portugal" | the brand |
+| `copperworks` | own site (EN), read 2026-12-07 | https://copperworks.pt/en/ | "Made in Portugal — Handcrafted in our own facilities, combining tradition, experience and precision in every piece of equipment." | the brand |
 | `elite` | web form | https://eliteshoes.pt/pages/a-marca | "A marca Elite foi criada em França em 1990. Em 1991 começou a ser fabricada em Portugal e, no ano 2000, houve uma reestruturação na administração e a empresa que ficou com a marca foi aquela que inicialmente a começou a produzir, quando foi criada." | a member of the public |
 
 ### Notes from the maintainer review
