@@ -1,0 +1,19 @@
+slug: colorful-standard
+status: draft
+name: Colorful Standard
+description:
+  pt: >-
+    Roupas de Algodão biológico
+website: https://colorfulstandard.com/
+category: moda-e-vestuario
+production:
+  scope: total
+location:
+  district: braga
+  municipality: barcelos
+verification:
+  verified: false
+meta:
+  added: 2026-12-07
+  updated: 2026-12-07
+  source: web-form
