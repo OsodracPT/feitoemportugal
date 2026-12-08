@@ -52,3 +52,4 @@ against the page before merging. Quotes live here, never in the brand file.
   maintainer after speaking directly with the owners of the brand in November
   2026. No new documentary source came out of the conversation; the two existing
   sources above stay as the written record.
+| `alfabrent` | web form | https://alfabrent.pt/sobrenos | "Fundada em 2018, em Guimarães, a Alfabrent® atua na gestão de postos de abastecimento e na distribuição de combustíveis a granel, servindo clientes empresariais (B2B), particulares (B2C) e entidades públicas (B2G). Com presença consolidada no Norte e Alentejo, a empresa tem vindo a afirmar-se como um operador relevante no setor energético, sustentado por uma estratégia de crescimento consistente e pela diversificação de serviços" | the brand |
