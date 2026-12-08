@@ -232,7 +232,9 @@ async function applyPhoto(slug: string, input: string, source: string, kind: str
     if (!response.ok) fail(`HTTP ${response.status} for ${input}`);
     bytes = new Uint8Array(await response.arrayBuffer());
     const type = response.headers.get('content-type') ?? '';
-    if (!extname(name)) name += /png/.test(type) ? '.png' : /webp/.test(type) ? '.webp' : '.jpg';
+    // image proxies (img.php?id=…) carry no usable extension: trust the content type
+    if (!(MEDIA_EXTENSIONS as readonly string[]).includes(extname(name).toLowerCase()))
+      name = basename(name, extname(name)) + (/png/.test(type) ? '.png' : /webp/.test(type) ? '.webp' : '.jpg');
   } else {
     bytes = readFileSync(input);
   }
