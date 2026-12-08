@@ -8,6 +8,9 @@ website: https://www.portsideshoes.com/?srsltid=AY6E960ILn3s6qnMs1iQV-0BVFxCo9ro
 category: calcado
 production:
   scope: total
+media:
+  logo: logo.jpg
+  photos: [foto-1.jpg, foto-2.jpg, foto-3.jpg]
 verification:
   verified: false
 meta:
