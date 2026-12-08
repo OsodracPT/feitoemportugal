@@ -1,0 +1,24 @@
+slug: alfabrent
+status: draft
+name: Alfabrent
+description:
+  pt: >-
+    -
+website: https://alfabrent.pt
+category: tecnologia
+production:
+  scope: parcial
+  notes:
+    pt: >-
+      Refinação e entrega de combustível, também a exploração
+location:
+  district: braga
+  municipality: guimaraes
+social:
+  instagram: Alfabrent
+verification:
+  verified: false
+meta:
+  added: 2026-12-08
+  updated: 2026-12-08
+  source: web-form
