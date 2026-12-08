@@ -309,6 +309,16 @@ a.pill:hover {
 [data-tile='ceramica'] { --tile: var(--fep-tile-ceramica); }
 [data-tile='cosmetica'] { --tile: var(--fep-tile-cosmetica); }
 [data-tile='vestuario'] { --tile: var(--fep-tile-vestuario); }
+[data-tile='acessorios'] { --tile: var(--fep-tile-acessorios); }
+[data-tile='animais'] { --tile: var(--fep-tile-animais); }
+[data-tile='bebidas'] { --tile: var(--fep-tile-bebidas); }
+[data-tile='crianca'] { --tile: var(--fep-tile-crianca); }
+[data-tile='desporto'] { --tile: var(--fep-tile-desporto); }
+[data-tile='joalharia'] { --tile: var(--fep-tile-joalharia); }
+[data-tile='mobiliario'] { --tile: var(--fep-tile-mobiliario); }
+[data-tile='papelaria'] { --tile: var(--fep-tile-papelaria); }
+[data-tile='tecnologia'] { --tile: var(--fep-tile-tecnologia); }
+[data-tile='texteis'] { --tile: var(--fep-tile-texteis); }
 [data-trust='1'] { --trust: var(--fep-trust-1); }
 [data-trust='2'] { --trust: var(--fep-trust-2); }
 [data-trust='3'] { --trust: var(--fep-trust-3); }

@@ -8,7 +8,7 @@ This folder is the source of truth for the redesign of feitoemportugal.org. It c
 |---|---|---|
 | `tokens.css` | Colour (light + dark), type, space, radius, focus, reduced-motion | Map onto the site's existing custom properties (§6). Don't add a second token system. |
 | `assets/calcada/` | Calçada "mar largo" tile, light and dark (168×60, ≈3 KB gzipped each) | CSS `background` on bands only (§4) |
-| `assets/tiles/` | 6 azulejo category tiles × light/dark (≈0.5 KB each) | Brand placeholders and the category panel |
+| `assets/tiles/` | 16 azulejo category tiles (one object each) × light/dark (≈0.5 KB each) | Brand placeholders and the category panel |
 | `assets/logo/` | Hand-stitched shield (cobalt / light-blue / white) + solid favicon | Header, footer, favicon (solid version below 32px) |
 | `assets/trust/` | Shield stitched ⅓, ⅔ and fully, light/dark | The trust level on cards and brand pages |
 | `assets/map/districts.json` | 18 mainland districts as SVG paths (viewBox `-3 -3 106 209.6`), label points, and an outline offset for the stitched border | District map (§5). If the site's current map data is better, keep it and restyle it instead. |

@@ -5,30 +5,47 @@
  */
 import type { Brand } from '@fep/schema';
 
-export const TILES = ['alimentacao', 'calcado', 'casa', 'ceramica', 'cosmetica', 'vestuario'] as const;
+export const TILES = [
+  'acessorios',
+  'alimentacao',
+  'animais',
+  'bebidas',
+  'calcado',
+  'casa',
+  'ceramica',
+  'cosmetica',
+  'crianca',
+  'desporto',
+  'joalharia',
+  'mobiliario',
+  'papelaria',
+  'tecnologia',
+  'texteis',
+  'vestuario',
+] as const;
 export type Tile = (typeof TILES)[number];
 
 /**
- * Six tiles for sixteen categories: each category borrows the nearest one.
- * A presentation choice, so it lives here and not in the CC BY taxonomy.
+ * One tile per category, each repeating an object of its own. A presentation
+ * choice, so it lives here and not in the CC BY taxonomy.
  */
 export const CATEGORY_TILES: Record<string, Tile> = {
   'moda-e-vestuario': 'vestuario',
   calcado: 'calcado',
-  acessorios: 'vestuario',
-  joalharia: 'ceramica',
+  acessorios: 'acessorios',
+  joalharia: 'joalharia',
   'casa-e-decoracao': 'casa',
-  'texteis-lar': 'casa',
-  mobiliario: 'casa',
+  'texteis-lar': 'texteis',
+  mobiliario: 'mobiliario',
   'ceramica-e-vidro': 'ceramica',
   alimentacao: 'alimentacao',
-  bebidas: 'alimentacao',
+  bebidas: 'bebidas',
   'cosmetica-e-higiene': 'cosmetica',
-  'bebe-e-crianca': 'vestuario',
-  'desporto-e-outdoor': 'calcado',
-  'papelaria-e-livros': 'ceramica',
-  tecnologia: 'ceramica',
-  animais: 'casa',
+  'bebe-e-crianca': 'crianca',
+  'desporto-e-outdoor': 'desporto',
+  'papelaria-e-livros': 'papelaria',
+  tecnologia: 'tecnologia',
+  animais: 'animais',
 };
 
 export const categoryTile = (category: string): Tile => CATEGORY_TILES[category] ?? 'ceramica';

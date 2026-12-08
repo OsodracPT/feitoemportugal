@@ -14,7 +14,7 @@ import {
   recentBrands,
   regions,
 } from '~/lib/data.ts';
-import { categoryTile, TILES } from '~/lib/card-art.ts';
+import { categoryTile } from '~/lib/card-art.ts';
 import { inRegion, localized, paths, t, type Lang } from '~/lib/i18n.ts';
 import { itemListJsonLd, websiteJsonLd } from '~/lib/seo.ts';
 
@@ -26,15 +26,14 @@ const { lang } = Astro.props;
 const alternates = { pt: paths.home('pt'), en: paths.home('en') };
 const recent = recentBrands(8);
 
-// The panel: one category per azulejo tile, the largest that wears it, so the
-// six tiles all differ. Only categories with their own page can be a link.
-const counted = categories
+// The panel: the six largest categories. Only categories with their own page
+// can be a link.
+const PANEL_SIZE = 6;
+const panel = categories
   .map((category) => ({ category, count: brandsInCategory(category.id).length }))
   .filter(({ category }) => hasLandingPage(category))
-  .sort((a, b) => b.count - a.count);
-const panel = TILES.flatMap((tile) => counted.find(({ category }) => categoryTile(category.id) === tile) ?? []).sort(
-  (a, b) => b.count - a.count,
-);
+  .sort((a, b) => b.count - a.count)
+  .slice(0, PANEL_SIZE);
 
 // What people search for is a product ("botas", "azeite"), so the home page
 // links the product pages with the most brands directly.
