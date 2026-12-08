@@ -16,6 +16,8 @@ location:
   municipality: funchal
 social:
   instagram: moodbags_pt
+media:
+  logo: logo.jpg
 verification:
   verified: false
 meta:
