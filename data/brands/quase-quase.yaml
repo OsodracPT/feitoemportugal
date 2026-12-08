@@ -1,0 +1,22 @@
+slug: quase-quase
+status: draft
+name: Quase Quase
+description:
+  pt: >-
+    Produção e venda a cliente final de caldos de ossos e refeições saudáveis
+    ultracongelados.
+website: https://www.quasequase.pt
+category: alimentacao
+production:
+  scope: total
+location:
+  district: lisboa
+  municipality: lisboa
+social:
+  instagram: quasequase.pt
+verification:
+  verified: false
+meta:
+  added: 2026-12-08
+  updated: 2026-12-08
+  source: web-form
