@@ -52,3 +52,4 @@ against the page before merging. Quotes live here, never in the brand file.
   maintainer after speaking directly with the owners of the brand in November
   2026. No new documentary source came out of the conversation; the two existing
   sources above stay as the written record.
+| `retrosaria-rosa-pomar` | web form | https://retrosaria.rosapomar.com | "Retrosaria Rosa Pomar dedica-se à produção e comercialização de fios de lã para tricot a partir de lã de ovelhas de raças autóctones portuguesas." | a member of the public |
