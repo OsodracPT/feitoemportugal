@@ -16,18 +16,27 @@ ficha diz qual.
 
 ### Sugerir uma marca
 
-Abre uma issue com o formulário
-[Sugerir uma marca](../../issues/new?template=nova-marca.yml). Pedimos:
+Usa o formulário em [feitoemportugal.org/submeter](https://feitoemportugal.org/submeter).
+Pedimos:
 
-- o site da marca e a página onde ela diz que fabrica em Portugal, com a frase;
+- o nome e o site da marca, e a categoria (ou «Outra / não sei»);
 - duas ou três frases **tuas** sobre o que a marca faz. Não copies o texto da marca:
   os dados são publicados sob CC BY 4.0 e têm de ser nossos para os licenciar;
-- o distrito e o concelho onde fabrica, só se a marca o disser. A morada do
-  escritório ou da loja não conta.
+- se souberes, como sabes que é feito em Portugal: conheces a oficina, ou o site diz
+  onde fabricam. Só quem mantém o projeto lê esta resposta;
+- o distrito e o concelho onde fabrica, se souberes. A morada do escritório ou da
+  loja não conta;
+- um email, se quiseres que te avisemos quando a marca for publicada. Nunca é
+  publicado.
 
-Um responsável pelo projeto confirma a frase no site da marca e põe a etiqueta
-`aprovado`. A partir daí um robô cria a ficha como rascunho e abre um pull request;
-a marca aparece no site quando esse pull request for revisto e publicado.
+Antes de publicar, um responsável pelo projeto confirma que a produção é mesmo em
+Portugal. A ficha começa como rascunho e a marca aparece no site quando for revista.
+
+Também podes usar a issue
+[Sugerir uma marca](../../issues/new?template=nova-marca.yml) no GitHub. Aí pedimos
+a página onde a marca diz que fabrica em Portugal, com a frase; um responsável
+confirma-a e põe a etiqueta `aprovado`, e um robô cria a ficha como rascunho num
+pull request.
 
 Se trabalhas na marca ou és dono, diz-o no formulário. Podes sugerir a tua própria
 marca; só pedimos que o digas.
@@ -89,20 +98,28 @@ Portugal, the brand page says which part.
 
 ### Suggest a brand
 
-Open an issue with the
-[Suggest a brand](../../issues/new?template=nova-marca.yml) form. It asks for:
+Use the form at [feitoemportugal.org/en/submit](https://feitoemportugal.org/en/submit).
+It asks for:
 
-- the brand's website and the page where it says it makes its products in
-  Portugal, with the sentence;
+- the brand's name, website and category (or "Other / not sure");
 - two or three sentences **of your own** about what the brand makes. Do not copy
   the brand's text: the data is published under CC BY 4.0 and has to be ours to
   license;
-- the district and municipality where it makes things, only if the brand says so.
-  An office or shop address does not count.
+- if you can, how you know it is made in Portugal: you know the workshop, or the
+  site says where they make it. Only the maintainers read this answer;
+- the district and municipality where it makes things, if you know. An office or
+  shop address does not count;
+- an email, if you want us to tell you when the brand goes live. It is never
+  published.
 
-A maintainer checks the sentence on the brand's site and adds the `aprovado`
-label. A bot then writes the brand file as a draft and opens a pull request; the
-brand goes live once that pull request is reviewed and published.
+Before publishing, a maintainer confirms that production really is in Portugal.
+The brand starts as a draft and goes live once it has been reviewed.
+
+You can also open a
+[Suggest a brand](../../issues/new?template=nova-marca.yml) issue on GitHub. That
+form asks for the page where the brand says it makes its products in Portugal,
+with the sentence; a maintainer checks it and adds the `aprovado` label, and a bot
+writes the brand file as a draft in a pull request.
 
 If you work for or own the brand, say so in the form. You can suggest your own
 brand; we only ask that you say it is yours.
@@ -169,7 +186,13 @@ schema and the taxonomy, and notes anything a maintainer should look at, such as
 description that repeats the brand's own words. The workflow header lists the
 repository settings it needs.
 
-Before merging such a pull request: open the evidence page and find the sentence,
-add subcategory, tags, products and a logo, and set `status: published`. A draft
+The web form goes through the same conversion (`submissionFromForm()`), via
+`submit-api/`. Its evidence is optional: what the submitter wrote under "how do you
+know", and their email if they left one, reach the maintainer by email only, never
+the public pull request. A category of `outra` means the submitter did not know
+it; `pnpm validate` fails until a maintainer picks one.
+
+Before merging such a pull request: confirm production on the brand's own site and
+corroborate it (see `.claude/agents/brand-researcher.md`), add subcategory, tags, products and a logo, and set `status: published`. A draft
 merges without error but never reaches the site, so the validate workflow puts a
 warning on every brand the pull request adds that is still a draft.
