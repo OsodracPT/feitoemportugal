@@ -14,9 +14,12 @@ location:
   district: porto
 social:
   instagram: estelitamendonca
+media:
+  logo: logo.webp
+  photos: [foto-1.jpg, foto-2.jpg, foto-3.jpg]
 verification:
   verified: false
 meta:
   added: 2026-12-07
-  updated: 2026-12-07
+  updated: 2026-12-08
   source: web-form
