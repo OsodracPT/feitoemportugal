@@ -1,0 +1,26 @@
+slug: animalzan
+status: draft
+name: Animalzan
+description:
+  pt: >-
+    Animalzan é uma marca portuguesa de acessórios para animais de estimação,
+    especializada em artigos licenciados, assim como artigos personalizados para humanos
+    como lenços e cachecóis.
+  en: >-
+    Animalzsn is a Portuguese brand of pet accessories that specializes in licensed
+    merchandise, as well as personalized items for people, such as scarves and shawls.
+website: https://www.animalzan.com
+category: animais
+production:
+  scope: total
+location:
+  district: aveiro
+  municipality: espinho
+social:
+  instagram: animalzan
+verification:
+  verified: false
+meta:
+  added: 2026-12-08
+  updated: 2026-12-08
+  source: web-form
