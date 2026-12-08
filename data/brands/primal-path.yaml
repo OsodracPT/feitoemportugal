@@ -15,6 +15,9 @@ location:
   municipality: lisboa
 social:
   instagram: primalpath.pt
+media:
+  logo: logo.webp
+  photos: [foto-1.webp, foto-2.webp, foto-3.webp]
 verification:
   verified: false
 meta:
