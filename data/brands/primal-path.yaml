@@ -1,0 +1,23 @@
+slug: primal-path
+status: draft
+name: Primal Path
+description:
+  pt: >-
+    Caldos de ossos esterilizados sem necessidade de refrigeração, beef tallow e também
+    produtos para a pele baseados em beef tallow, granola carnívora, pemmican,
+    suplementos, tallow soap. Tudo produzido em Portugal.
+website: https://www.primalpath.pt
+category: cosmetica-e-higiene
+production:
+  scope: total
+location:
+  district: lisboa
+  municipality: lisboa
+social:
+  instagram: primalpath.pt
+verification:
+  verified: false
+meta:
+  added: 2026-12-08
+  updated: 2026-12-08
+  source: web-form
