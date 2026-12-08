@@ -286,8 +286,10 @@ Choosing the three shop photos (a maintainer approves each pick):
 4. No text or promo overlays, watermarks or collages; at least 800 px on the
    short side.
 5. `--source` is the product page the image is on, on the brand's own domain.
-6. If the same images turn up on AliExpress or another marketplace, stop: that
-   is a dropshipping red flag (see `.claude/agents/brand-researcher.md`). Note it
+6. Check every candidate against marketplaces before proposing it (the method is
+   the marketplace check in `.claude/agents/brand-researcher.md` §7: reverse image,
+   filename, product titles). If the same images turn up on AliExpress or another
+   marketplace, stop: that is a dropshipping red flag. Note it
    in `docs/leads/` and raise it with a maintainer instead of adding the photos.
 
 How to add them, always through the scripts, so each file gets a row in

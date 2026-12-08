@@ -13,6 +13,7 @@ PRODUCTION: <total|parcial|none> — <quote of made-in-PT evidence> (<url>)
 LOCATION: <municipality>, <district> — <url>   OR   UNKNOWN
 PRICES: <comma € values> (<product type>) — <url>
 REDFLAGS: <none | describe>
+MARKETPLACE: <checks run and hits, per brand-researcher.md §7 — "not run" if a check could not be done>
 PHOTOS:                       # only if media.photos is empty; else "already has photos"
 <imageURL> | <own-domain product page> | <WxH or ?>
 ```
@@ -21,12 +22,17 @@ Rules:
 - Read `data/brands/<slug>.yaml` first; only fill LOCATION if missing/unverified.
 - Corroborate production beyond the homepage (about/FAQ/legal, PT press, Portugal Sou
   Eu). "Portuguese brand" / "designed in Portugal" do NOT qualify. Flag faked-origin
-  signs per `.claude/agents/brand-researcher.md`.
+  signs per `.claude/agents/brand-researcher.md`, and always run its marketplace
+  check (§7): a brand is not "strong" until it has been run.
 - PRICES: 3–6 real product prices for `pnpm price-suggest`.
 - Shops: list the brand's own public shops as `ask` (addresses, no hours = maintainer
   decides); never a workshop/office address.
 
 ## Photos (docs §3.8)
+
+Every proposed photo goes through the marketplace check (reverse image + filename,
+brand-researcher.md §7); list the result next to it. A photo also sold by another
+seller is dropped and the brand flagged.
 
 Brand's OWN domain only — never a marketplace, Instagram, reseller or press. Packshot
 preferred, NO identifiable faces, aim for ≥800px short side, spread the range.

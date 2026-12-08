@@ -64,6 +64,26 @@ the main session appends it from your report, since you do not write files.
    a second, independent source backs it. When the signs stack up, say so plainly —
    the brand stays a lead, not an entry.
 
+   **Marketplace check — required on every full pass, and on every photo we might
+   use.** Do not leave the photo red flag to chance; run these checks and report
+   each one, even when it finds nothing:
+   - **Shop platform signals.** On Shopify, `<site>/products.json` shows `vendor`
+     (a supplier name, not the brand, is a flag); in the HTML look for dropshipping
+     apps (DSers, Zendrop, CJdropshipping, Spocket, AutoDS, Oberlo).
+   - **Supplier filenames.** Image filenames copied from a supplier (long hashes,
+     `H<hex>…`, `S<hex>…`, `O1CN…`, Chinese pinyin) are a flag; search the filename.
+   - **Product titles.** Web-search two or three distinctive product names, plus
+     the generic product description, with `aliexpress`, `temu`, `alibaba`,
+     `shein`, `amazon`. Same product, same photo, different seller = flag.
+   - **Reverse image search** of the two or three main product shots (and every
+     photo proposed for the site) where a tool can reach one: Yandex
+     (`https://yandex.com/images/search?rpt=imageview&url=<image url>`), Bing
+     visual search, TinEye. If no engine answers, say `reverse image: not run` —
+     never imply it was clean.
+   A hit is not an automatic reject (a factory may sell its own product on Amazon,
+   and `where_to_buy.marketplaces` exists for that), so report who sells it and
+   whether the photos are the brand's own or the supplier's.
+
 8. **Search coverage.** People search for what they want to buy ("sapatos de
    criança", "anel prata", "gin"), so check that the YAML would let them find the
    brand. From the brand's own catalogue (see `docs/collecting-brand-data.md` §3.3
@@ -131,6 +151,8 @@ Shops: apply:
        (or: none)
 Search: tags +[<id> — "<quote>" — <url>], products +[...], subcategory <id or none>,
         alt_names +[...], new product types: <id, label pt/en, category, synonyms> (or: none)
+Marketplace: platform/apps <finding>; filenames <finding>; titles <queries run → hits or none>;
+             reverse image <engine → hits or none | not run: why>
 Other: <contradictions, office vs workshop, anything the maintainer should check>
 Proposed YAML: <the exact fields to change, or "none">
 ```
