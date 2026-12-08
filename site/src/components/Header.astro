@@ -18,6 +18,7 @@ const links = [
   { href: paths.regions(lang), label: t(lang, 'nav.regions') },
   { href: paths.about(lang), label: t(lang, 'nav.howWeKnow') },
 ];
+const submit = { href: paths.submit(lang), label: t(lang, 'nav.submit') };
 const isCurrent = (href: string) => current === href || current.startsWith(`${href}/`);
 ---
 
@@ -42,6 +43,8 @@ const isCurrent = (href: string) => current === href || current.startsWith(`${hr
         }
       </ul>
     </nav>
+
+    <a class="button button--quiet suggest" href={submit.href}>{submit.label}</a>
 
     <LanguagePicker lang={lang} alternates={alternates} />
 
@@ -74,6 +77,11 @@ const isCurrent = (href: string) => current === href || current.startsWith(`${hr
               </li>
             ))
           }
+          <li>
+            <a href={submit.href} aria-current={isCurrent(submit.href) ? 'page' : undefined}>
+              {submit.label}
+            </a>
+          </li>
         </ul>
       </nav>
     </details>
@@ -180,7 +188,8 @@ const isCurrent = (href: string) => current === href || current.startsWith(`${hr
     text-underline-offset: 0.35em;
   }
 
-  .nav--wide {
+  .nav--wide,
+  .suggest {
     display: none;
   }
 
@@ -243,6 +252,11 @@ const isCurrent = (href: string) => current === href || current.startsWith(`${hr
 
     .nav--wide {
       display: block;
+    }
+
+    .suggest {
+      display: inline-flex;
+      white-space: nowrap;
     }
 
     .nav--wide ul {
