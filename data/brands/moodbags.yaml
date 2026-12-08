@@ -1,0 +1,24 @@
+slug: moodbags
+status: draft
+name: Moodbags
+description:
+  pt: >-
+    Moodbags: os sacos portugueses super práticos onde cabe tudo o que precisa para a
+    praia Todas as peças da Moodbags são feitas à mão. Lá dentro cabem toalhas, bolsas
+    com protetores solares e até alguns brinquedos.
+    https://www.nit.pt/compras/lojas-e-marcas/os-sacos-nacionais-muito-praticos-onde-cabe-tudo-o-que-precisa-levar-para-a-praia
+website: https://www.instagram.com/moodbags_pt
+category: moda-e-vestuario
+production:
+  scope: total
+location:
+  district: madeira
+  municipality: funchal
+social:
+  instagram: moodbags_pt
+verification:
+  verified: false
+meta:
+  added: 2026-12-08
+  updated: 2026-12-08
+  source: web-form
