@@ -345,7 +345,7 @@
       },
       "contribute": {
         "title": "How to help",
-        "body": "You can suggest a brand, fix a brand page or ask for your own brand to be verified — with a form here on the site, no account needed. If you prefer GitHub, the issue templates are still there, where the work stays in public view."
+        "body": "You can suggest a brand, fix a brand page or ask for your own brand to be verified with the form here on the site. If you prefer GitHub, the issue templates are still there, with the work in public view."
       },
       "data": {
         "title": "Data and licences",
@@ -431,7 +431,7 @@
   },
   "submitForm": {
     "title": "Contribute",
-    "intro": "Fill in the form right here — no GitHub account needed. Your submission reaches the project maintainer by email, who reviews it before publishing.",
+    "intro": "A maintainer reviews every submission before it goes live.",
     "chooser": {
       "brand": "Suggest a brand",
       "correction": "Correct a brand",
@@ -461,10 +461,6 @@
       "intro": "A brand is listed only when its own website says it makes its products in Portugal. \"Portuguese brand\" or \"designed in Portugal\" is not enough. A foreign brand qualifies when most of what it sells is made here.",
       "name": "Brand name",
       "website": "Official website",
-      "evidenceUrl": "Page where the brand says it makes its products in Portugal",
-      "evidenceUrlHelp": "On the brand's own site, not a shop or an article.",
-      "evidenceQuote": "Sentence from that page",
-      "evidenceQuoteHelp": "Copy the sentence as it is. It goes into the source notes, not the brand page.",
       "scope": "Production",
       "scopeTotal": "Everything is made in Portugal",
       "scopePartial": "Part of it is made elsewhere",
@@ -479,8 +475,11 @@
       "descriptionEn": "Description in English",
       "instagram": "Instagram",
       "relationship": "I work for or own the brand",
-      "confirmDescription": "The description is my own text and may be published under CC BY 4.0.",
-      "confirmNoPersonal": "I included no personal data (home addresses, personal phones or emails)."
+      "evidence": "How do you know it is made in Portugal?",
+      "evidenceHelp": "For example: you know the workshop, or the site says where they make it (paste the link). Only the maintainers read this.",
+      "categoryOther": "Other / not sure",
+      "emailHelp": "So we can tell you when the brand goes live. Never published.",
+      "license": "By sending, you agree the description can be published under CC BY 4.0."
     },
     "correction": {
       "title": "Correct a brand",

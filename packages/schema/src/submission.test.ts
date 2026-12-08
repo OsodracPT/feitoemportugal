@@ -193,6 +193,19 @@ describe('submissionFromForm', () => {
     expect(brand.meta.source).toBe('web-form');
   });
 
+  it('takes a submission with no evidence, and "outra" as a category left for the maintainer', () => {
+    const result = submissionFromForm(
+      formFields({ evidence_url: '', evidence_quote: '', category: 'outra' }),
+      taxonomy,
+      existing,
+      '2026-10-08',
+    );
+    if (!result.ok) throw new Error(result.errors.join('; '));
+    expect(result.submission.evidence).toEqual({});
+    expect(result.submission.brand.category).toBe('outra');
+    expect(result.submission.notes.join(' ')).toMatch(/pick one/);
+  });
+
   it('refuses partial production without notes, and a brand already listed', () => {
     expect(submissionFromForm(formFields({ scope: 'parcial' }), taxonomy, existing, '2026-10-08').ok).toBe(false);
     const [first] = existing;

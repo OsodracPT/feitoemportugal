@@ -17,6 +17,7 @@ import type { Store } from './db.ts';
 import type { Mailer } from './mailer.ts';
 import { fetchExistingBrands, getTaxonomy } from './brand-source.ts';
 import { openBrandPr } from './github.ts';
+import { checkEmail } from './validate.ts';
 
 export interface BrandDeps {
   config: Config;
@@ -74,12 +75,18 @@ export async function processBrand(fields: Record<string, string>, deps: BrandDe
   }
 
   const result = submissionFromForm(toFieldMap(fields), getTaxonomy(config.dataDir), existing, today);
-  if (!result.ok) return { status: 400, ok: false, errors: result.errors };
+  const emailErrors: string[] = [];
+  const email = checkEmail(fields.email, emailErrors);
+  if (!result.ok || emailErrors.length > 0) {
+    return { status: 400, ok: false, errors: [...(result.ok ? [] : result.errors), ...emailErrors] };
+  }
+  // "How do you know": free text that may name people, so it goes to the maintainer only, never the public PR.
+  const howKnown = (fields.evidence ?? '').trim();
 
   const { brand, evidence, fromBrand, notes } = result.submission;
   const yaml = brandToYaml(brand);
   const evidenceRow =
-    `| \`${brand.slug}\` | web form | ${cell(evidence.url)} | "${cell(evidence.quote)}" | ` +
+    `| \`${brand.slug}\` | web form | ${cell(evidence.url ?? '—')} | "${cell(evidence.quote ?? '')}" | ` +
     `${fromBrand ? 'the brand' : 'a member of the public'} |\n`;
 
   store.record({
@@ -87,8 +94,8 @@ export async function processBrand(fields: Record<string, string>, deps: BrandDe
     type: 'brand',
     createdAt: new Date().toISOString(),
     ipHash,
-    email: null,
-    payload: JSON.stringify({ slug: brand.slug, website: brand.website, evidence }),
+    email,
+    payload: JSON.stringify({ slug: brand.slug, website: brand.website, evidence, howKnown }),
   });
 
   let prLine = 'Nenhum PR aberto (sem token do GitHub). / No PR opened (no GitHub token).';
@@ -103,7 +110,9 @@ export async function processBrand(fields: Record<string, string>, deps: BrandDe
         yaml,
         evidenceRow,
         title: `Nova marca: ${brand.slug}`,
-        body: draftPrBody('Draft brand suggested through the site form.', result.submission, brand.slug),
+        body: draftPrBody('Draft brand suggested through the site form.', result.submission, brand.slug, [
+          'How the submitter knows the brand, and their email if they left one, are in the submission email.',
+        ]),
       });
       prLine = `PR aberto: ${pr.url}`;
     } catch (error) {
@@ -118,13 +127,16 @@ export async function processBrand(fields: Record<string, string>, deps: BrandDe
       text: [
         prLine,
         '',
-        `Evidence: ${evidence.url}`,
-        `Quote: "${cell(evidence.quote)}"`,
+        `Como sabe / How they know: ${howKnown || '—'}`,
+        ...(evidence.url ? [`Evidence: ${evidence.url}`] : []),
+        ...(evidence.quote ? [`Quote: "${cell(evidence.quote)}"`] : []),
+        email ? `Email (avisar quando publicada / tell them when live): ${email}` : '',
         notes.length ? `\nNotes:\n${notes.map((note) => `- ${note}`).join('\n')}` : '',
         '',
         '--- data/brands/' + brand.slug + '.yaml ---',
         yaml,
       ].join('\n'),
+      ...(email ? { replyTo: email } : {}),
     });
   } catch (error) {
     console.error('mail send failed', error);

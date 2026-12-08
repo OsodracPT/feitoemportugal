@@ -25,7 +25,7 @@ const EMAIL = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 const clean = (value: string | undefined): string => (value ?? '').replace(/\s+/g, ' ').trim();
 const text = (value: string | undefined): string => (value ?? '').trim();
 
-function checkEmail(raw: string | undefined, errors: string[]): string | null {
+export function checkEmail(raw: string | undefined, errors: string[]): string | null {
   const value = clean(raw);
   if (!value) return null;
   if (!EMAIL.test(value) || value.length > 254) {

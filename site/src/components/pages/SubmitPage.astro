@@ -13,6 +13,7 @@
  */
 import Layout from '~/layouts/Layout.astro';
 import Breadcrumbs from '~/components/Breadcrumbs.astro';
+import { OTHER_CATEGORY } from '@fep/schema';
 import { categories, regions } from '~/lib/data.ts';
 import { issueForm } from '~/lib/config.ts';
 import { paths, t, type Lang } from '~/lib/i18n.ts';
@@ -90,14 +91,9 @@ const categoryOptions = categories.map((category) => ({ id: category.id, label: 
           <input name="website" type="url" required placeholder="https://" />
         </label>
         <label class="field">
-          <span>{t(lang, 'submitForm.brand.evidenceUrl')}</span>
-          <input name="evidence_url" type="url" required placeholder="https://" />
-          <small>{t(lang, 'submitForm.brand.evidenceUrlHelp')}</small>
-        </label>
-        <label class="field">
-          <span>{t(lang, 'submitForm.brand.evidenceQuote')}</span>
-          <textarea name="evidence_quote" required rows="2"></textarea>
-          <small>{t(lang, 'submitForm.brand.evidenceQuoteHelp')}</small>
+          <span>{t(lang, 'submitForm.brand.evidence')} <em>({t(lang, 'submitForm.common.optional')})</em></span>
+          <textarea name="evidence" rows="2" maxlength="2000"></textarea>
+          <small>{t(lang, 'submitForm.brand.evidenceHelp')}</small>
         </label>
         <label class="field">
           <span>{t(lang, 'submitForm.brand.scope')}</span>
@@ -114,6 +110,7 @@ const categoryOptions = categories.map((category) => ({ id: category.id, label: 
           <span>{t(lang, 'submitForm.brand.category')}</span>
           <select name="category" required>
             {categoryOptions.map((option) => <option value={option.id}>{option.label}</option>)}
+            <option value={OTHER_CATEGORY}>{t(lang, 'submitForm.brand.categoryOther')}</option>
           </select>
         </label>
         <label class="field">
@@ -145,16 +142,14 @@ const categoryOptions = categories.map((category) => ({ id: category.id, label: 
           <input type="checkbox" name="relationship" value="owner" />
           <span>{t(lang, 'submitForm.brand.relationship')}</span>
         </label>
-        <label class="check">
-          <input type="checkbox" required />
-          <span>{t(lang, 'submitForm.brand.confirmDescription')}</span>
-        </label>
-        <label class="check">
-          <input type="checkbox" required />
-          <span>{t(lang, 'submitForm.brand.confirmNoPersonal')}</span>
+        <label class="field">
+          <span>{t(lang, 'submitForm.common.email')}</span>
+          <input name="email" type="email" />
+          <small>{t(lang, 'submitForm.brand.emailHelp')}</small>
         </label>
 
         <p class="submit__status" data-submit-status hidden></p>
+        <p class="submit__license">{t(lang, 'submitForm.brand.license')}</p>
         <button class="button" type="submit">{t(lang, 'submitForm.common.send')}</button>
         <a class="submit__gh" href={issueForm(ghTemplate.brand)} rel="noopener">
           {t(lang, 'submitForm.github.lead')} {t(lang, 'submitForm.github.brand')}
@@ -432,6 +427,12 @@ const categoryOptions = categories.map((category) => ({ id: category.id, label: 
     background: var(--fep-surface);
     font-weight: 650;
     color: var(--fep-heading);
+  }
+
+  .submit__license {
+    margin: 0;
+    font-size: var(--fep-text-sm);
+    color: var(--fep-ink-2);
   }
 
   .submit__gh {

@@ -68,7 +68,7 @@ if (!result.ok) {
   if (!existsSync(evidenceFile)) writeFileSync(evidenceFile, EVIDENCE_HEADER);
   appendFileSync(
     evidenceFile,
-    `| \`${brand.slug}\` | [#${number}](${cell(issueUrl)}) | ${cell(evidence.url)} | "${cell(evidence.quote)}" | ${
+    `| \`${brand.slug}\` | [#${number}](${cell(issueUrl)}) | ${cell(evidence.url ?? '—')} | "${cell(evidence.quote ?? '')}" | ${
       fromBrand ? 'the brand' : 'a member of the public'
     } |\n`,
   );

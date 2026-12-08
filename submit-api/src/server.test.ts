@@ -103,11 +103,11 @@ describe('submit-api server', () => {
     const res = await postJson('/api/submit/brand', {
       name: 'Marca Teste Única',
       website: 'https://marca-teste-unica.example.pt',
-      evidence_url: 'https://marca-teste-unica.example.pt/sobre',
-      evidence_quote: 'Fabricamos tudo na nossa oficina em Guimarães.',
+      evidence: 'Conheço a oficina em Guimarães.',
       scope: 'total',
       category: 'calcado',
       description_pt: 'Pequena marca de calçado cosido à mão.',
+      email: 'quem@example.pt',
       lang: 'pt',
     });
     expect(res.status).toBe(200);
@@ -117,10 +117,18 @@ describe('submit-api server', () => {
     expect(mail?.subject).toContain('marca-teste-unica');
     expect(mail?.text).toContain('status: draft');
     expect(mail?.text).toMatch(/No PR opened/);
+    expect(mail?.text).toContain('Conheço a oficina');
+    expect(mail?.replyTo).toBe('quem@example.pt');
   });
 
-  it('rejects a new-brand submission with no evidence', async () => {
-    const res = await postJson('/api/submit/brand', { name: 'Sem Prova', website: 'https://sem-prova.example.pt' });
+  it('rejects a new-brand submission with a bad email', async () => {
+    const res = await postJson('/api/submit/brand', {
+      name: 'Email Errado',
+      website: 'https://email-errado.example.pt',
+      category: 'calcado',
+      description_pt: 'Pequena marca de calçado cosido à mão.',
+      email: 'nao-e-email',
+    });
     expect(res.status).toBe(400);
     expect((await res.json()).ok).toBe(false);
   });

@@ -404,7 +404,7 @@
       },
       "contribute": {
         "title": "Como ajudar",
-        "body": "Podes sugerir uma marca, corrigir uma ficha ou pedir a verificação da tua marca — por um formulário aqui no site, sem precisares de conta. Quem prefere o GitHub continua a poder usar os modelos de issue, onde o trabalho fica à vista de todos."
+        "body": "Podes sugerir uma marca, corrigir uma ficha ou pedir a verificação da tua marca pelo formulário aqui no site. Se preferires o GitHub, os modelos de issue continuam lá, com o trabalho à vista de todos."
       },
       "data": {
         "title": "Dados e licenças",
@@ -490,7 +490,7 @@
   },
   "submitForm": {
     "title": "Contribuir",
-    "intro": "Preenche o formulário aqui mesmo — não é preciso conta no GitHub. A tua submissão chega por email a quem mantém o projeto, que a revê antes de a publicar.",
+    "intro": "Quem mantém o projeto revê cada submissão antes de a publicar.",
     "chooser": {
       "brand": "Sugerir uma marca",
       "correction": "Corrigir uma marca",
@@ -520,10 +520,6 @@
       "intro": "Só entram marcas cujo próprio site diga que fabricam em Portugal. «Marca portuguesa» ou «desenhado em Portugal» não chega. Uma marca estrangeira entra quando a maior parte do que vende é feita cá.",
       "name": "Nome da marca",
       "website": "Site oficial",
-      "evidenceUrl": "Página onde a marca diz que fabrica em Portugal",
-      "evidenceUrlHelp": "Do site da própria marca, não de uma loja ou artigo.",
-      "evidenceQuote": "Frase dessa página",
-      "evidenceQuoteHelp": "Copia a frase tal como está. Fica no registo de fontes, não na ficha.",
       "scope": "Produção",
       "scopeTotal": "Tudo é feito em Portugal",
       "scopePartial": "Uma parte é feita fora",
@@ -538,8 +534,11 @@
       "descriptionEn": "Descrição em inglês",
       "instagram": "Instagram",
       "relationship": "Trabalho na marca ou sou dono",
-      "confirmDescription": "A descrição é texto meu e pode ser publicada sob CC BY 4.0.",
-      "confirmNoPersonal": "Não incluí dados pessoais (moradas, telefones ou emails pessoais)."
+      "evidence": "Como sabes que é feito em Portugal?",
+      "evidenceHelp": "Por exemplo: conheces a oficina, ou o site diz onde fabricam (cola o link). Só quem mantém o projeto lê isto.",
+      "categoryOther": "Outra / não sei",
+      "emailHelp": "Para te avisarmos quando a marca for publicada. Nunca é publicado.",
+      "license": "Ao enviar, aceitas que a descrição seja publicada sob CC BY 4.0."
     },
     "correction": {
       "title": "Corrigir uma marca",

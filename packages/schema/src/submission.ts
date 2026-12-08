@@ -12,13 +12,17 @@ import { brandSchema, type BrandInput } from './brand.ts';
 import { checkBrandReferences } from './dataset.ts';
 import type { Taxonomy } from './taxonomy.ts';
 
+/** The web form's "Outra / não sei" category: the maintainer picks the real one. */
+export const OTHER_CATEGORY = 'outra';
+
 /** GitHub renders an empty optional field as this. */
 const NO_RESPONSE = '_No response_';
 
 export interface Submission {
   /** Validated, and without the schema's defaults, so the file stays short. */
   brand: BrandInput;
-  evidence: { url: string; quote: string };
+  /** Optional: most submitters know the brand rather than quote its site, and a maintainer checks production anyway. */
+  evidence: { url?: string; quote?: string };
   /** The submitter said they work for or own the brand. */
   fromBrand: boolean;
   /** Things a maintainer should look at before merging. */
@@ -153,11 +157,6 @@ export function submissionFromFields(
   const evidenceUrl = answers.get('evidence_url')?.trim();
   const quote = prose(answers.get('evidence_quote'));
   if (!name) errors.push('Falta o nome da marca. / The brand name is missing.');
-  if (!evidenceUrl || !quote) {
-    errors.push(
-      'Falta a página ou a frase em que a marca diz que fabrica em Portugal. / The page or sentence where the brand says it makes its products in Portugal is missing.',
-    );
-  }
 
   const slug = name ? slugify(name) : '';
   if (name && !slug) errors.push('O nome não dá um identificador válido. / The name does not give a valid id.');
@@ -202,6 +201,11 @@ export function submissionFromFields(
     }
   }
 
+  const category = optionId(answers.get('category')) ?? '';
+  // "outra" passes the id schema but no category has it, so CI keeps the PR red until a maintainer picks one.
+  const otherCategory = category === OTHER_CATEGORY;
+  if (otherCategory) notes.push('The submitter did not know the category: pick one before merging.');
+
   const instagramAnswer = answers.get('instagram');
   const instagram = instagramAnswer ? instagramHandle(instagramAnswer) : undefined;
   if (instagramAnswer && !instagram) notes.push(`The Instagram answer "${instagramAnswer}" is not a handle, so it was left out.`);
@@ -231,7 +235,7 @@ export function submissionFromFields(
     name: name!,
     description: { pt: descriptionPt ?? '', ...(descriptionEn ? { en: descriptionEn } : {}) },
     website: website ?? '',
-    category: optionId(answers.get('category')) ?? '',
+    category,
     production: {
       scope: scope === 'parcial' ? 'parcial' : 'total',
       ...(scope === 'parcial' ? { notes: { pt: scopeNotes } } : {}),
@@ -250,13 +254,18 @@ export function submissionFromFields(
     };
   }
   const referenceErrors = checkBrandReferences(parsed.data, taxonomy, `data/brands/${slug}.yaml`)
-    .filter((issue) => issue.level === 'error')
+    .filter((issue) => issue.level === 'error' && !(otherCategory && issue.path === 'category'))
     .map((issue) => `\`${issue.path}\`: ${issue.message}`);
   if (referenceErrors.length > 0) return { ok: false, errors: referenceErrors };
 
   return {
     ok: true,
-    submission: { brand: input, evidence: { url: evidenceUrl!, quote: quote! }, fromBrand, notes },
+    submission: {
+      brand: input,
+      evidence: { ...(evidenceUrl ? { url: evidenceUrl } : {}), ...(quote ? { quote } : {}) },
+      fromBrand,
+      notes,
+    },
   };
 }
 
@@ -331,13 +340,13 @@ export function draftPrBody(intro: string, submission: Submission, slug: string,
     intro,
     '',
     `- File: \`data/brands/${slug}.yaml\` (\`status: draft\`)`,
-    `- Evidence: ${evidence.url}`,
-    `- Quote: "${evidence.quote.replace(/\s+/g, ' ').trim()}"`,
+    `- Evidence: ${evidence.url ?? 'none given'}`,
+    ...(evidence.quote ? [`- Quote: "${evidence.quote.replace(/\s+/g, ' ').trim()}"`] : []),
     fromBrand ? '- Submitted by someone who works for or owns the brand.' : '',
     '',
     '### Before merging',
     '',
-    '- [ ] The quote is on the page, and it says the products are made in Portugal (not only designed).',
+    "- [ ] The brand's own site says the products are made in Portugal (not only designed), and something independent backs it.",
     '- [ ] The description is original text, in both languages.',
     '- [ ] Subcategory, tags and products added.',
     '- [ ] Logo added, if the brand has a usable one (`scripts/fetch-logos.ts`, then `scripts/apply-media.ts`).',
