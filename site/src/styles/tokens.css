@@ -19,6 +19,7 @@
   --fep-map-fill: #d6e0f1; /* unselected district */
   --fep-focus: #1a4c9c;
   --fep-scrim: rgba(5, 7, 12, 0.55);
+  --fep-scrim-photo: rgba(5, 7, 12, 0.9); /* the photo viewer: the page behind should drop away */
   --fep-danger: #b3261e; /* form errors only; 5.9:1 on --fep-bg */
   /* Brand logos are drawn for light backgrounds; they sit on this in both themes. */
   --fep-logo-plate: #ffffff;

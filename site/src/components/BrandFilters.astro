@@ -470,6 +470,12 @@ const titleId = `${id}-title`;
       font-weight: 600;
     }
 
+    /* Nothing to clear: the outline goes quiet, as the header's clear button hides. */
+    .facets__reset:disabled {
+      border-color: var(--fep-line);
+      color: var(--fep-ink-2);
+    }
+
     .facets__done {
       border: 0;
       background: var(--fep-accent);

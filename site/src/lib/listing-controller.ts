@@ -172,6 +172,7 @@ export function initListing(): void {
     toggleBadge.textContent = String(active);
     toggleBadge.hidden = active === 0;
     if (clearAll) clearAll.hidden = active === 0;
+    if (resetButton) resetButton.disabled = active === 0;
   }
 
   /** Same faceted counts as the region checkboxes, shown as shades. */
@@ -207,15 +208,19 @@ export function initListing(): void {
     }
   }
 
-  /** What a chip calls an active value: the option's own label. */
-  function labelOf(key: FilterKey, value: string): string {
+  /**
+   * What a chip calls an active value: the option's own label. Spoken, an option
+   * whose label is symbols ("€€") uses its hint ("Nível de preço 2 de 4") instead.
+   */
+  function labelOf(key: FilterKey, value: string, spoken = false): string {
     if (key === 'dist') {
       return districtOptions.find((option) => option.value === value)?.dataset.name ?? value;
     }
     const option = panel?.querySelector<HTMLElement>(
       `[data-group="${key}"] .facet__option[data-value="${CSS.escape(value)}"]`,
     );
-    return option?.querySelector('.facet__label')?.textContent?.trim() ?? value;
+    const hint = spoken ? option?.querySelector('label > span.visually-hidden')?.textContent?.trim() : undefined;
+    return hint || (option?.querySelector('.facet__label')?.textContent?.trim() ?? value);
   }
 
   function updateChips() {
@@ -230,7 +235,7 @@ export function initListing(): void {
         const chip = document.createElement('button');
         chip.type = 'button';
         chip.className = 'chip';
-        chip.setAttribute('aria-label', fill(strings.clearOne, { label }));
+        chip.setAttribute('aria-label', fill(strings.clearOne, { label: labelOf(key, value, true) }));
         chip.append(document.createTextNode(label));
         const cross = document.createElement('span');
         cross.className = 'chip__x';

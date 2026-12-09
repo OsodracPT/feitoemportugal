@@ -251,7 +251,7 @@ it does not lift. Shadows appear only where something floats above the page:
 - **Menu drop** (`box-shadow: 0 12px 24px -16px var(--fep-scrim)`): the open mobile header menu.
 - **Dialog** (`box-shadow: 0 20px 48px rgb(14 22 28 / 0.28)`): the modal on the submit page.
 
-A bottom sheet sits over a scrim (`--fep-scrim`, 55% near-black), not on a shadow.
+A bottom sheet sits over a scrim (`--fep-scrim`, 55% near-black), not on a shadow. The photo viewer uses a deeper one (`--fep-scrim-photo`, 90%) so the page behind drops away.
 
 ### Named Rules
 **The Flat Plate Rule.** Nothing at rest has a shadow. If something needs to stand out, give it a border, a tint or a plate, not elevation.
