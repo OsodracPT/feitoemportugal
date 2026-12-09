@@ -45,6 +45,7 @@ social:
   facebook: bareoshoes
 media:
   logo: logo.png
+  photos: [foto-1.webp, foto-2.webp, foto-3.webp]
 verification:
   verified: false
   sources:
@@ -60,5 +61,5 @@ verification:
       date: null
 meta:
   added: 2026-11-27
-  updated: 2026-11-27
+  updated: 2026-12-09
   source: maintainer

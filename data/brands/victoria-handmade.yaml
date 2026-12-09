@@ -29,9 +29,10 @@ social:
   instagram: victoriahandmade.portugal
 media:
   logo: logo.jpg
+  photos: [foto-1.jpg]
 verification:
   verified: false
 meta:
   added: 2026-10-08
-  updated: 2026-10-24
+  updated: 2026-12-09
   source: import
