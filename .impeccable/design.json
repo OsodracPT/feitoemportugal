@@ -1,0 +1,436 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-09T20:28:59.383257+00:00",
+  "title": "Design System: Feito em Portugal",
+  "extensions": {
+    "colorMeta": {
+      "cobalt": {
+        "role": "primary",
+        "displayName": "Cobalt",
+        "canonical": "#1a4c9c",
+        "note": "Dark: #8eb0ea",
+        "tonalRamp": [
+          "#162336",
+          "#203860",
+          "#254d8e",
+          "#2565ca",
+          "#598ad9",
+          "#92afdd",
+          "#c5d2e7",
+          "#eef1f6"
+        ]
+      },
+      "plate-cobalt": {
+        "role": "primary",
+        "displayName": "Plate Cobalt",
+        "canonical": "#1a4c9c",
+        "note": "Dark: #2456ae",
+        "tonalRamp": [
+          "#162336",
+          "#203860",
+          "#254d8e",
+          "#2565ca",
+          "#598ad9",
+          "#92afdd",
+          "#c5d2e7",
+          "#eef1f6"
+        ]
+      },
+      "on-cobalt": {
+        "role": "primary",
+        "displayName": "On Cobalt",
+        "canonical": "#ffffff",
+        "note": "Dark: #0e1320 (on the light dark-mode accent); plates keep white",
+        "tonalRamp": [
+          "#262626",
+          "#404040",
+          "#595959",
+          "#787878",
+          "#999999",
+          "#b8b8b8",
+          "#d6d6d6",
+          "#f2f2f2"
+        ]
+      },
+      "heading-navy": {
+        "role": "primary",
+        "displayName": "Heading Navy",
+        "canonical": "#0e2f66",
+        "note": "Dark: #dce6f8",
+        "tonalRamp": [
+          "#152237",
+          "#1e3762",
+          "#224b91",
+          "#2062cf",
+          "#5588dd",
+          "#90aedf",
+          "#c4d2e9",
+          "#eef1f7"
+        ]
+      },
+      "limestone": {
+        "role": "neutral",
+        "displayName": "Limestone",
+        "canonical": "#f6f4ee",
+        "note": "Dark: #0e1320",
+        "tonalRamp": [
+          "#2d2a1f",
+          "#4d4732",
+          "#706543",
+          "#9b8a54",
+          "#b5a77d",
+          "#c8c0a7",
+          "#dedacf",
+          "#f4f3f0"
+        ]
+      },
+      "surface-white": {
+        "role": "neutral",
+        "displayName": "Surface White",
+        "canonical": "#ffffff",
+        "note": "Dark: #161d2e",
+        "tonalRamp": [
+          "#262626",
+          "#404040",
+          "#595959",
+          "#787878",
+          "#999999",
+          "#b8b8b8",
+          "#d6d6d6",
+          "#f2f2f2"
+        ]
+      },
+      "azulejo-tint": {
+        "role": "neutral",
+        "displayName": "Azulejo Tint",
+        "canonical": "#e9eef7",
+        "note": "Dark: #1e2a47",
+        "tonalRamp": [
+          "#1c2331",
+          "#2b3a55",
+          "#374f7b",
+          "#4268ae",
+          "#6f8dc3",
+          "#9fb1d0",
+          "#cbd3e1",
+          "#f0f1f5"
+        ]
+      },
+      "basalt": {
+        "role": "neutral",
+        "displayName": "Basalt",
+        "canonical": "#14161c",
+        "note": "Dark: #eceff5",
+        "tonalRamp": [
+          "#23242a",
+          "#383c47",
+          "#4d5365",
+          "#656e8b",
+          "#8a92a8",
+          "#afb3c0",
+          "#d2d4da",
+          "#f1f2f3"
+        ]
+      },
+      "basalt-soft": {
+        "role": "neutral",
+        "displayName": "Basalt Soft",
+        "canonical": "#3e4456",
+        "note": "Dark: #a9b3c8",
+        "tonalRamp": [
+          "#23242a",
+          "#393c47",
+          "#4d5365",
+          "#656e8b",
+          "#8a92a8",
+          "#afb3c0",
+          "#d2d4da",
+          "#f1f2f3"
+        ]
+      },
+      "basalt-dim": {
+        "role": "neutral",
+        "displayName": "Basalt Dim",
+        "canonical": "#727786",
+        "note": "Dark: #7f8aa8",
+        "tonalRamp": [
+          "#242528",
+          "#3c3e43",
+          "#53565f",
+          "#6f7381",
+          "#9295a0",
+          "#b3b5bc",
+          "#d4d5d8",
+          "#f2f2f3"
+        ]
+      },
+      "grout": {
+        "role": "neutral",
+        "displayName": "Grout",
+        "canonical": "#dcd8cd",
+        "note": "Dark: #2a3550",
+        "tonalRamp": [
+          "#2a2822",
+          "#484338",
+          "#665f4c",
+          "#8c8163",
+          "#a9a089",
+          "#c1bcae",
+          "#dad8d2",
+          "#f3f3f1"
+        ]
+      },
+      "map-fill": {
+        "role": "neutral",
+        "displayName": "Map Fill",
+        "canonical": "#d6e0f1",
+        "note": "Dark: #24324f",
+        "tonalRamp": [
+          "#1b2331",
+          "#2a3a56",
+          "#35507d",
+          "#3f69b1",
+          "#6d8ec5",
+          "#9eb1d1",
+          "#cad3e2",
+          "#eff2f5"
+        ]
+      },
+      "logo-plate": {
+        "role": "neutral",
+        "displayName": "Logo Plate",
+        "canonical": "#ffffff",
+        "note": "Dark: #f4f3ee",
+        "tonalRamp": [
+          "#262626",
+          "#404040",
+          "#595959",
+          "#787878",
+          "#999999",
+          "#b8b8b8",
+          "#d6d6d6",
+          "#f2f2f2"
+        ]
+      },
+      "danger": {
+        "role": "status",
+        "displayName": "Danger",
+        "canonical": "#b3261e",
+        "note": "Dark: #ffb4a9. Form errors only.",
+        "tonalRamp": [
+          "#3a0b08",
+          "#5e130e",
+          "#821a14",
+          "#b3261e",
+          "#d9534a",
+          "#e88a83",
+          "#f3bdb8",
+          "#fbe7e5"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Home hero h1."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Page h1, section h2, plates."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Sub-sections; brand names at 19–20px."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Default text and inputs."
+      },
+      "body-long": {
+        "displayName": "Body long",
+        "purpose": "Long-form text."
+      },
+      "meta": {
+        "displayName": "Meta",
+        "purpose": "Card meta lines."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Uppercase eyebrows."
+      }
+    },
+    "shadows": [
+      {
+        "name": "menu-drop",
+        "value": "0 12px 24px -16px var(--fep-scrim)",
+        "purpose": "Open mobile header menu."
+      },
+      {
+        "name": "dialog",
+        "value": "0 20px 48px rgb(14 22 28 / 0.28)",
+        "purpose": "Modal on the submit page."
+      }
+    ],
+    "motion": [
+      {
+        "name": "map-fill",
+        "value": "fill 120ms ease",
+        "purpose": "District re-shade on filter."
+      },
+      {
+        "name": "nudge",
+        "value": "transform 150ms ease",
+        "purpose": "Small hover nudge on the brand page; off under reduced motion."
+      },
+      {
+        "name": "reduced-motion",
+        "value": "animation/transition: none",
+        "purpose": "Global under prefers-reduced-motion."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "gutter",
+        "value": "48rem"
+      },
+      {
+        "name": "desktop",
+        "value": "60rem"
+      },
+      {
+        "name": "card-tile (container)",
+        "value": "36rem"
+      }
+    ],
+    "stitch": {
+      "value": "2px dashed var(--fep-accent)",
+      "purpose": "Trust content borders, echoing the stitched shield."
+    }
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Main action; underlines on hover instead of changing colour.",
+      "html": "<button class=\"ds-btn\">Ver 42 marcas</button>",
+      "css": ".ds-btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:8px 20px;border-radius:8px;border:1.5px solid var(--fep-accent,#1a4c9c);background:var(--fep-accent,#1a4c9c);color:var(--fep-on-accent,#fff);font:650 0.9375rem/1.2 system-ui,sans-serif;cursor:pointer}.ds-btn:hover{text-decoration:underline;text-underline-offset:.2em}.ds-btn:focus-visible{outline:3px solid var(--fep-focus,#1a4c9c);outline-offset:2px}"
+    },
+    {
+      "name": "Quiet Button",
+      "kind": "button",
+      "refersTo": "button-quiet",
+      "description": "Secondary action on a white surface.",
+      "html": "<button class=\"ds-btn-quiet\">Limpar</button>",
+      "css": ".ds-btn-quiet{display:inline-flex;align-items:center;min-height:44px;padding:8px 20px;border-radius:8px;border:1.5px solid var(--fep-accent,#1a4c9c);background:var(--fep-surface,#fff);color:var(--fep-accent,#1a4c9c);font:650 0.9375rem/1.2 system-ui,sans-serif;cursor:pointer}.ds-btn-quiet:hover{background:var(--fep-surface-2,#e9eef7);text-decoration:underline}.ds-btn-quiet:focus-visible{outline:3px solid var(--fep-focus,#1a4c9c);outline-offset:2px}"
+    },
+    {
+      "name": "Enamel Street Plate",
+      "kind": "custom",
+      "refersTo": "plate",
+      "description": "Page title on listing and landing pages; never changes with theme.",
+      "html": "<h1 class=\"ds-plate\">Cerâmica</h1>",
+      "css": ".ds-plate{display:inline-block;margin:0;padding:8px 18px 10px;border-radius:8px;outline:1.5px solid #fff;outline-offset:-5px;background:var(--fep-plate,#1a4c9c);color:#fff;font:400 1.75rem/1.1 Gloock,Georgia,serif}"
+    },
+    {
+      "name": "Filter Option",
+      "kind": "chip",
+      "refersTo": "filter-option",
+      "description": "Checkbox pill in a filter fieldset; selected is filled cobalt, empty is dashed.",
+      "html": "<span class=\"ds-opt\">Vestuário <b>48</b></span> <span class=\"ds-opt ds-opt--on\">Porto <b>31</b></span> <span class=\"ds-opt ds-opt--empty\">Beja <b>0</b></span>",
+      "css": ".ds-opt{display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:0 14px;border:1.5px solid var(--fep-line,#dcd8cd);border-radius:999px;background:var(--fep-surface,#fff);color:var(--fep-ink,#14161c);font:0.875rem system-ui,sans-serif;cursor:pointer}.ds-opt b{font-weight:400;color:var(--fep-ink-2,#3e4456);font-variant-numeric:tabular-nums}.ds-opt:hover{border-color:var(--fep-ink-dim,#727786)}.ds-opt--on{border-color:var(--fep-accent,#1a4c9c);background:var(--fep-accent,#1a4c9c);color:var(--fep-on-accent,#fff)}.ds-opt--on b{color:inherit}.ds-opt--empty{border-style:dashed;color:var(--fep-ink-2,#3e4456)}"
+    },
+    {
+      "name": "Pill Link",
+      "kind": "chip",
+      "refersTo": "pill-link",
+      "description": "Link to a landing page with its count; dashed when the page does not exist yet.",
+      "html": "<a class=\"ds-pill\" href=\"#\">Braga <span>24</span></a> <span class=\"ds-pill ds-pill--quiet\">Bragança <span>1</span></span>",
+      "css": ".ds-pill{display:inline-flex;align-items:center;gap:6px;min-height:40px;padding:0 12px;border:1px solid var(--fep-line,#dcd8cd);border-radius:6px;background:var(--fep-surface,#fff);color:var(--fep-heading,#0e2f66);font:0.875rem system-ui,sans-serif;text-decoration:none}.ds-pill span{color:var(--fep-ink-2,#3e4456);font-variant-numeric:tabular-nums}a.ds-pill:hover{border-color:var(--fep-accent,#1a4c9c);background:var(--fep-surface-2,#e9eef7)}a.ds-pill:focus-visible{outline:3px solid var(--fep-focus,#1a4c9c);outline-offset:2px}.ds-pill--quiet{border-style:dashed;background:transparent;color:var(--fep-ink-2,#3e4456)}"
+    },
+    {
+      "name": "Search Input",
+      "kind": "input",
+      "refersTo": null,
+      "description": "Text field; 16px so iOS does not zoom, 3:1 outline.",
+      "html": "<input class=\"ds-input\" type=\"search\" placeholder=\"Procurar marcas\">",
+      "css": ".ds-input{min-height:44px;padding:0 12px;border:1.5px solid var(--fep-ink-dim,#727786);border-radius:8px;background:var(--fep-surface,#fff);color:var(--fep-ink,#14161c);font:1rem system-ui,sans-serif;width:16rem}.ds-input:focus-visible{outline:3px solid var(--fep-focus,#1a4c9c);outline-offset:2px}"
+    },
+    {
+      "name": "Brand Card (list)",
+      "kind": "card",
+      "refersTo": "brand-card",
+      "description": "Whole card is one link; tile + medallion, Gloock name, meta, two-line description.",
+      "html": "<a class=\"ds-card\" href=\"#\"><span class=\"ds-card__tile\"><span class=\"ds-card__med\">BC</span></span><span class=\"ds-card__body\"><span class=\"ds-card__name\">Barro &amp; Cal</span><span class=\"ds-card__meta\">Cerâmica · Leiria</span><span class=\"ds-card__desc\">Loiça vidrada à mão, feita em pequenas séries numa oficina das Caldas.</span><span class=\"ds-card__price\" aria-label=\"Preço 2 de 4\">€€<i>€€</i></span></span></a>",
+      "css": ".ds-card{display:flex;gap:12px;padding:10px;max-width:26rem;background:var(--fep-surface,#fff);border:1px solid var(--fep-line,#dcd8cd);border-radius:12px;color:inherit;text-decoration:none;font-family:system-ui,sans-serif}.ds-card:hover{border-color:var(--fep-ink-dim,#727786)}.ds-card:hover .ds-card__name{text-decoration:underline;text-underline-offset:.15em}.ds-card:focus-visible{outline:3px solid var(--fep-focus,#1a4c9c);outline-offset:2px}.ds-card__tile{display:flex;flex:none;align-items:center;justify-content:center;width:76px;height:76px;border-radius:6px;background:var(--fep-surface-2,#e9eef7)}.ds-card__med{display:flex;align-items:center;justify-content:center;width:40px;height:40px;background:var(--fep-surface,#fff);border:2px solid var(--fep-accent,#1a4c9c);border-radius:6px;color:var(--fep-heading,#0e2f66);font:400 1.0625rem/1 Gloock,Georgia,serif}.ds-card__body{display:flex;flex-direction:column;gap:3px;min-width:0}.ds-card__name{font:400 1.1875rem/1.15 Gloock,Georgia,serif;color:var(--fep-heading,#0e2f66)}.ds-card__meta{font-size:.8125rem;color:var(--fep-ink-2,#3e4456)}.ds-card__desc{font-size:.875rem;line-height:1.4;color:var(--fep-ink,#14161c)}.ds-card__price{font-size:.875rem;color:var(--fep-ink,#14161c)}.ds-card__price i{font-style:normal;color:var(--fep-ink-dim,#727786)}"
+    },
+    {
+      "name": "Segmented View Switch",
+      "kind": "nav",
+      "refersTo": null,
+      "description": "Lista / Painel / Mapa with aria-pressed and a cobalt fill.",
+      "html": "<div class=\"ds-seg\"><button aria-pressed=\"true\">Lista</button><button aria-pressed=\"false\">Painel</button><button aria-pressed=\"false\">Mapa</button></div>",
+      "css": ".ds-seg{display:inline-flex;border:1.5px solid var(--fep-ink-dim,#727786);border-radius:8px;overflow:hidden}.ds-seg button{min-height:44px;padding:0 16px;border:0;background:var(--fep-surface,#fff);color:var(--fep-ink,#14161c);font:0.9375rem system-ui,sans-serif;cursor:pointer}.ds-seg button+button{border-left:1px solid var(--fep-line,#dcd8cd)}.ds-seg button:hover{background:var(--fep-surface-2,#e9eef7)}.ds-seg button[aria-pressed=true]{background:var(--fep-accent,#1a4c9c);color:var(--fep-on-accent,#fff);font-weight:700}.ds-seg button:focus-visible{outline:3px solid var(--fep-focus,#1a4c9c);outline-offset:-5px}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Street Plate",
+    "overview": "The site reads like Portuguese public signage. The enamel street plate (white Gloock on\ncobalt, with an inset white rule) names every listing and landing page, and the rest of\nthe street supplies the ornament: azulejo tiles stand for categories, and calçada bands\nopen and close the page. Everything else stays civic and plain. Surfaces are flat and\nbordered, state shows as fill and border, and the text is set in the system font. The\nornament is cultural, never decorative noise, and it never carries text.\n\nThe density is that of a well-kept directory. Lists come first on a phone, then tiles\nonce the grid has room. There is one accent, and the trust content has its own mark: a\ndashed \"stitch\" border that echoes the hand-stitched shield in the logo. Light mode is\ncobalt on limestone with basalt text. Dark mode is a deep night-blue in which the plates\nstay cobalt and everything else lightens.",
+    "keyCharacteristics": [
+      "One accent colour (cobalt). Every interactive or selected thing uses it.",
+      "One display face (Gloock, a single weight), used only for headings, brand names, plates and district labels.",
+      "Flat, bordered surfaces with no resting shadows.",
+      "Cultural ornament (tiles, calçada, stitches) confined to bands, tiles and trust content.",
+      "Light and dark are equal citizens. The system theme wins unless the toggle sets `data-theme`."
+    ],
+    "rules": [
+      {
+        "name": "The One Accent Rule",
+        "body": "Cobalt is the only hue that means \"you can act on this\" or \"this is chosen\". There is no secondary accent and there are no semantic greens or reds for trust; danger red is reserved for form errors. The trust level is a shield, not a colour.",
+        "section": "colors"
+      },
+      {
+        "name": "The Plate Stays Blue Rule",
+        "body": "In both themes, plates and logo grounds keep their light-mode colours. They are physical objects and do not invert.",
+        "section": "colors"
+      },
+      {
+        "name": "The Not By Colour Alone Rule",
+        "body": "A selected item is also filled and also carries `aria-pressed` or `aria-current`. An empty filter option switches to a dashed border, not just a paler colour.",
+        "section": "colors"
+      },
+      {
+        "name": "The Single Weight Rule",
+        "body": "Gloock has one weight (400). Never ask it for bold: the browser would synthesise it. For emphasis, use size or the plate.",
+        "section": "typography"
+      },
+      {
+        "name": "The Serif Is For Names Rule",
+        "body": "Gloock appears only on headings, brand names, plates, medallion initials and district labels. Buttons, filters, meta and body text use the system font.",
+        "section": "typography"
+      },
+      {
+        "name": "The Flat Plate Rule",
+        "body": "Nothing at rest has a shadow. If something needs to stand out, give it a border, a tint or a plate, not elevation.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "**Do** take every colour, size, space and radius from a `--fep-*` token; the older alias names are gone.",
+      "**Do** keep every text on a solid surface (plate, medallion, card). Calçada and tiles are background only.",
+      "**Do** put a new dark value in both dark blocks of `tokens.css` (the media query and `[data-theme='dark']`), identical.",
+      "**Do** mark \"not yet\" or \"partial\" with a dashed border, and trust with the cobalt stitch.",
+      "**Do** keep touch targets at 44px or more, inputs at 16px or more, and the focus ring visible (3px cobalt, offset 2px).",
+      "**Do** use basalt soft for secondary text. Basalt dim is only for outlines and unfilled euros."
+    ],
+    "donts": [
+      "**Don't** add a second accent colour, or green/red for trust states.",
+      "**Don't** set Gloock in bold, or use it for buttons, body or UI text.",
+      "**Don't** put a small caps label directly above a heading as a kicker. Facts that would go there belong in the lede or a meta line.",
+      "**Don't** give resting cards or panels a shadow.",
+      "**Don't** use calçada as a page background or put text over it.",
+      "**Don't** theme with a bare `prefers-color-scheme` query or a `<picture>` media source inside a component: it ignores the theme toggle. Swap art through tokens.",
+      "**Don't** invert plates or logo grounds in dark mode."
+    ]
+  }
+}
