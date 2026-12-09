@@ -385,6 +385,16 @@
   synonyms:
     pt: [facas de cozinha, cutelos, faca]
     en: [kitchen knives, chef knife, knife]
+- id: tesouras
+  category: casa-e-decoracao
+  label: { pt: Tesouras, en: Scissors }
+  slug: { pt: tesouras, en: scissors }
+  price_bands:
+    item: { pt: "uma tesoura de cozinha", en: "a pair of kitchen scissors" }
+    max: [15, 35, 80]
+  synonyms:
+    pt: [tesoura, tesouras de cozinha, tesouras de costura, tesouras de alfaiate, tesouras de unhas]
+    en: [scissors, shears, kitchen shears, sewing scissors, tailor's shears]
 - id: panelas
   category: casa-e-decoracao
   label: { pt: Panelas e tachos, en: Cookware }
