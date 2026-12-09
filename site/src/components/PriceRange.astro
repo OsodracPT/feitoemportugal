@@ -42,7 +42,10 @@ const label =
     gap: var(--fep-space-1);
   }
 
+  /* The filled and dim euros read as one value: never split them across lines. */
   .price__symbols {
+    flex: none;
+    white-space: nowrap;
     font-weight: 700;
     letter-spacing: 0.05em;
     color: var(--fep-ink);

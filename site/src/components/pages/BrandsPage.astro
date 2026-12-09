@@ -57,7 +57,7 @@ const filtersId = 'brand-filters';
         <BrandBrowser lang={lang} filtersId={filtersId} />
         <div class="band band--narrow" aria-hidden="true"></div>
 
-        <BrandGrid lang={lang} brands={brands} />
+        <BrandGrid lang={lang} brands={brands} heading />
 
         <!-- Filled in by listing-controller.ts when nothing matches; the chips stay above. -->
         <EmptyState lang={lang} title={t(lang, 'empty.title')} text="" hidden data-no-results>
@@ -151,7 +151,7 @@ const filtersId = 'brand-filters';
     .band--wide {
       display: block;
       height: 24px;
-      margin: calc(-1 * var(--space-6)) 0 var(--fep-space-5);
+      margin: calc(-1 * var(--fep-space-8)) 0 var(--fep-space-5);
     }
 
     .band--narrow {

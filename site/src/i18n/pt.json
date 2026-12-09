@@ -33,7 +33,7 @@
     "recentBrands": "Marcas recentes",
     "allBrands": "Ver todas as marcas",
     "searchButton": "Pesquisar",
-    "eyebrow": "{count} marcas · diretório aberto · sem cookies",
+    "facts": "{count} marcas · diretório aberto · sem cookies",
     "lookFor": "Procuro",
     "lookForPlaceholder": "sapatos, loiça, sabão…",
     "madeIn": "feito",
@@ -55,6 +55,7 @@
   },
   "brands": {
     "title": "Marcas",
+    "listHeading": "Lista de marcas",
     "intro": "Todas as marcas publicadas. Pesquisa, filtra e ordena como quiseres.",
     "count": "{count} marcas",
     "countOne": "1 marca",

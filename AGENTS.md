@@ -96,7 +96,8 @@ CONTRIBUTING.md           how to suggest, correct and verify brands (PT/EN)
   an absolute path injected by `astro.config.mjs` so it survives bundling.
 - **Share images are drawn at build time.** `site/src/lib/og.ts` (Satori, then
   sharp) renders `/og/<lang>/<slug>.png` for every published brand; Satori reads
-  woff, not woff2, so its Inter comes from `@fontsource/inter`, not `public/fonts`.
+  woff, not woff2, so its Inter comes from `@fontsource/inter` and its Gloock from a
+  woff copy of the subset in `site/src/lib/fonts/` (regenerate it when the woff2 changes).
   SVG logos reach the JSON-LD as they are: Astro will not rasterise SVG unless
   `dangerouslyProcessSVG` is on, and it stays off.
 - **`site/src/lib/media.ts` is server-only too.** Its eager glob pulls every image

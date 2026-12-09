@@ -152,23 +152,23 @@ const radius = (count: number): number => Math.round((2 + Math.sqrt(count) * 1.6
 
   .dmap__inset {
     fill: none;
-    stroke: var(--line);
+    stroke: var(--fep-line);
     stroke-dasharray: 3 3;
   }
 
   /* Shades are mixed from the accent, so they follow the dark theme too. */
   .dmap__district {
-    stroke: var(--bg-raised);
+    stroke: var(--fep-surface);
     stroke-width: 0.8;
     stroke-linejoin: round;
     transition: fill 120ms ease;
   }
 
-  .s0 { fill: var(--line); }
-  .s1 { fill: color-mix(in srgb, var(--accent) 22%, var(--bg-raised)); }
-  .s2 { fill: color-mix(in srgb, var(--accent) 42%, var(--bg-raised)); }
-  .s3 { fill: color-mix(in srgb, var(--accent) 64%, var(--bg-raised)); }
-  .s4 { fill: color-mix(in srgb, var(--accent) 88%, var(--bg-raised)); }
+  .s0 { fill: var(--fep-line); }
+  .s1 { fill: color-mix(in srgb, var(--fep-accent) 22%, var(--fep-surface)); }
+  .s2 { fill: color-mix(in srgb, var(--fep-accent) 42%, var(--fep-surface)); }
+  .s3 { fill: color-mix(in srgb, var(--fep-accent) 64%, var(--fep-surface)); }
+  .s4 { fill: color-mix(in srgb, var(--fep-accent) 88%, var(--fep-surface)); }
 
   /*
    * As a filter (design/README.md §5.4) the map shows the selection, not the
@@ -212,32 +212,32 @@ const radius = (count: number): number => Math.round((2 + Math.sqrt(count) * 1.6
   [data-district-map] .dmap__district:not([aria-disabled='true']):hover,
   a:hover .dmap__district,
   a:focus-visible .dmap__district {
-    stroke: var(--text);
+    stroke: var(--fep-ink);
     stroke-width: 1.2;
   }
 
   .dmap__district:focus-visible {
     outline: none;
-    stroke: var(--text);
+    stroke: var(--fep-ink);
     stroke-width: 1.6;
   }
 
   .dmap__district[aria-pressed='true'],
   .dmap__district[data-current] {
-    stroke: var(--text);
+    stroke: var(--fep-ink);
     stroke-width: 1.6;
   }
 
   .dmap__dot {
-    fill: var(--text);
+    fill: var(--fep-ink);
     fill-opacity: 0.75;
-    stroke: var(--bg-raised);
+    stroke: var(--fep-surface);
     stroke-width: 0.8;
   }
 
   .dmap__caption {
-    font-size: var(--text-xs);
-    margin-top: var(--space-2);
+    font-size: var(--fep-label);
+    margin-top: var(--fep-space-2);
     text-align: center;
   }
 </style>

@@ -7,9 +7,11 @@ import { t, type Lang } from '~/lib/i18n.ts';
 interface Props {
   lang: Lang;
   brands: Brand[];
+  /** On pages where the grid follows the h1 directly, so card h3s do not skip a level. */
+  heading?: boolean;
 }
 
-const { lang, brands } = Astro.props;
+const { lang, brands, heading = false } = Astro.props;
 ---
 
 {
@@ -19,6 +21,7 @@ const { lang, brands } = Astro.props;
     // The wrapper is the query container: a card is a list row in a narrow
     // column and a tile once there is room for a grid, wherever it is placed.
     <div class="brands" data-brand-view>
+      {heading && <h2 class="visually-hidden">{t(lang, 'brands.listHeading')}</h2>}
       <div class="brands__grid" data-brand-grid>
         {brands.map((brand) => (
           <BrandCard lang={lang} brand={brand} />

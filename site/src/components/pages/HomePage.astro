@@ -62,7 +62,6 @@ const byName = [...withBrands].sort((a, b) =>
 >
   <div class="container hero">
     <div class="hero__text">
-      <p class="eyebrow">{t(lang, 'home.eyebrow', { count: brands.length })}</p>
       <h1>{t(lang, 'home.title')}</h1>
       <p class="hero__intro">{t(lang, 'home.intro')}</p>
 
@@ -90,6 +89,7 @@ const byName = [...withBrands].sort((a, b) =>
         </select>
         <button class="button" type="submit">{t(lang, 'home.find')}</button>
       </form>
+      <p class="hero__facts">{t(lang, 'home.facts', { count: brands.length })}</p>
     </div>
 
     <nav class="tiles" aria-labelledby="panel-title">
@@ -214,8 +214,10 @@ const byName = [...withBrands].sort((a, b) =>
     gap: 14px;
   }
 
-  .hero .eyebrow {
+  .hero__facts {
     margin: 0;
+    font-size: var(--fep-text-meta);
+    color: var(--fep-ink-2);
   }
 
   .hero h1 {
@@ -322,7 +324,7 @@ const byName = [...withBrands].sort((a, b) =>
     gap: 3px;
     margin: 0;
     padding: 3px;
-    border-radius: 10px;
+    border-radius: var(--fep-radius-lg);
     background: var(--fep-line);
     list-style: none;
     overflow: hidden;
@@ -345,7 +347,7 @@ const byName = [...withBrands].sort((a, b) =>
     background: var(--fep-plate);
     color: #fff;
     font-family: var(--fep-font-display);
-    font-size: 1.125rem;
+    font-size: var(--fep-text-lg);
     line-height: 1.1;
   }
 
@@ -445,7 +447,7 @@ const byName = [...withBrands].sort((a, b) =>
     gap: var(--fep-space-4);
     padding: var(--fep-space-5) 18px;
     border: var(--fep-stitch);
-    border-radius: 14px;
+    border-radius: var(--fep-radius-xl);
   }
 
   .trust h2 {

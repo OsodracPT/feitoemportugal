@@ -86,7 +86,7 @@ const partial = brand.production.scope === 'parcial';
     padding: 10px;
     background: var(--fep-surface);
     border: 1px solid var(--fep-line);
-    border-radius: 10px;
+    border-radius: var(--fep-radius-lg);
   }
 
   .brand-card:hover {
@@ -160,7 +160,7 @@ const partial = brand.production.scope === 'parcial';
 
   .brand-card__name {
     margin: 0;
-    font-size: 1.1875rem;
+    font-size: var(--fep-text-lg);
     line-height: 1.15;
     overflow-wrap: anywhere;
   }
@@ -276,7 +276,7 @@ const partial = brand.production.scope === 'parcial';
     :global(.brands:not([data-view='list'])) .brand-card__medallion {
       min-width: 64px;
       height: 64px;
-      border-radius: 10px;
+      border-radius: var(--fep-radius-lg);
       font-size: 1.625rem;
     }
 
@@ -336,7 +336,7 @@ const partial = brand.production.scope === 'parcial';
   :global(.brands[data-view='panel']) .brand-card__medallion {
     min-width: 64px;
     height: 64px;
-    border-radius: 10px;
+    border-radius: var(--fep-radius-lg);
     font-size: 1.625rem;
   }
 

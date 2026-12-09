@@ -15,7 +15,8 @@ import { localized, t, type Lang } from './i18n.ts';
 import { initials } from './brand-initials.ts';
 
 const repoRoot = join(import.meta.env.DATA_DIR, '..');
-// Satori reads woff, not woff2, so the font comes from @fontsource rather than public/fonts.
+// Satori reads woff, not woff2: Inter comes from @fontsource, and Gloock from a woff copy
+// of the site's subset (lib/fonts/README.md). Inter also covers any glyph Gloock lacks.
 const fontFile = (weight: number) =>
   readFileSync(
     createRequire(join(repoRoot, 'site/package.json')).resolve(
@@ -25,6 +26,12 @@ const fontFile = (weight: number) =>
 const fonts = [
   { name: 'Inter', data: fontFile(400), weight: 400 as const, style: 'normal' as const },
   { name: 'Inter', data: fontFile(600), weight: 600 as const, style: 'normal' as const },
+  {
+    name: 'Gloock',
+    data: readFileSync(join(repoRoot, 'site/src/lib/fonts/Gloock-Latin.woff')),
+    weight: 400 as const,
+    style: 'normal' as const,
+  },
 ];
 
 // The site's light palette (--fep-* in site/src/styles/tokens.css); a shared image has no dark mode.
@@ -104,8 +111,8 @@ export async function brandOgImage(brand: Brand, lang: Lang): Promise<Buffer> {
           borderRadius: 24,
           background: COLOR.sunken,
           color: COLOR.muted,
+          fontFamily: 'Gloock',
           fontSize: 60,
-          fontWeight: 600,
         },
         initials(brand.name),
       );
@@ -127,12 +134,12 @@ export async function brandOgImage(brand: Brand, lang: Lang): Promise<Buffer> {
       el('div', { display: 'flex', flexDirection: 'column', gap: 36 }, [
         mark,
         el('div', { display: 'flex', flexDirection: 'column', gap: 14 }, [
-          el('div', { fontSize: brand.name.length > 22 ? 64 : 80, fontWeight: 600, letterSpacing: -2, lineHeight: 1.05 }, brand.name),
+          el('div', { fontFamily: 'Gloock', fontSize: brand.name.length > 22 ? 64 : 80, lineHeight: 1.05 }, brand.name),
           subtitle ? el('div', { fontSize: 32, color: COLOR.muted }, subtitle) : null,
         ].filter(Boolean)),
       ]),
       el('div', { display: 'flex', alignItems: 'center', justifyContent: 'space-between' }, [
-        el('div', { display: 'flex', alignItems: 'center', gap: 16, fontSize: 30, fontWeight: 600 }, [
+        el('div', { display: 'flex', alignItems: 'center', gap: 16, fontFamily: 'Gloock', fontSize: 30 }, [
           el('img', { width: 36, height: 36 }, undefined, { src: SHIELD, width: 36, height: 36 }),
           t(lang, 'site.name'),
         ]),

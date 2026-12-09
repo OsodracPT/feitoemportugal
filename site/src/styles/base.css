@@ -37,11 +37,11 @@ html {
 
 body {
   margin: 0;
-  background: var(--bg);
-  color: var(--text);
-  font-family: var(--font-sans);
-  font-size: var(--text-base);
-  line-height: var(--leading-normal);
+  background: var(--fep-bg);
+  color: var(--fep-ink);
+  font-family: var(--fep-font-body);
+  font-size: var(--fep-text);
+  line-height: var(--fep-body-lh);
   -webkit-font-smoothing: antialiased;
   display: flex;
   flex-direction: column;
@@ -52,8 +52,8 @@ h1,
 h2,
 h3,
 h4 {
-  margin: 0 0 var(--space-3);
-  line-height: var(--leading-tight);
+  margin: 0 0 var(--fep-space-3);
+  line-height: var(--fep-display-lh);
   text-wrap: balance;
 }
 
@@ -68,33 +68,33 @@ h3 {
 
 h4 {
   font-weight: 650;
-  line-height: var(--leading-snug);
+  line-height: var(--fep-leading-snug);
 }
 
 h1 {
-  font-size: var(--text-3xl);
+  font-size: var(--fep-display-2);
 }
 h2 {
-  font-size: var(--text-2xl);
+  font-size: var(--fep-display-3);
 }
 h3 {
-  font-size: var(--text-xl);
+  font-size: var(--fep-display-card);
 }
 
 p,
 ul,
 ol,
 dl {
-  margin: 0 0 var(--space-4);
+  margin: 0 0 var(--fep-space-4);
 }
 
 p {
-  max-width: var(--measure);
+  max-width: var(--fep-measure);
   text-wrap: pretty;
 }
 
 a {
-  color: var(--accent-text);
+  color: var(--fep-accent);
   text-decoration-thickness: 1px;
   text-underline-offset: 0.18em;
 }
@@ -106,7 +106,7 @@ a:hover {
 :focus-visible {
   outline: 3px solid var(--fep-focus);
   outline-offset: 2px;
-  border-radius: var(--radius-sm);
+  border-radius: var(--fep-radius-xs);
 }
 
 [hidden] {
@@ -121,14 +121,14 @@ svg {
 
 hr {
   border: 0;
-  border-top: 1px solid var(--line);
-  margin: var(--space-6) 0;
+  border-top: 1px solid var(--fep-line);
+  margin: var(--fep-space-8) 0;
 }
 
 /* --- Layout helpers --- */
 .container {
   width: 100%;
-  max-width: var(--container);
+  max-width: var(--fep-container);
   margin-inline: auto;
   padding-inline: var(--fep-gutter);
 }
@@ -141,35 +141,35 @@ hr {
 
 main {
   flex: 1;
-  padding-block: var(--space-6) var(--space-9);
+  padding-block: var(--fep-space-8) var(--fep-space-24);
 }
 
 .stack > * + * {
-  margin-top: var(--space-5);
+  margin-top: var(--fep-space-6);
 }
 
 .section + .section {
-  margin-top: var(--space-8);
+  margin-top: var(--fep-space-16);
 }
 
 .eyebrow {
-  margin: 0 0 var(--space-2);
+  margin: 0 0 var(--fep-space-2);
   font-family: var(--fep-font-body);
   font-size: var(--fep-label);
   font-weight: 700;
-  letter-spacing: var(--tracking-wide);
+  letter-spacing: var(--fep-label-tracking);
   text-transform: uppercase;
-  color: var(--text-muted);
+  color: var(--fep-ink-2);
 }
 
 .lede {
-  font-size: var(--text-lg);
-  color: var(--text-muted);
-  max-width: var(--measure);
+  font-size: var(--fep-text-lg);
+  color: var(--fep-ink-2);
+  max-width: var(--fep-measure);
 }
 
 .muted {
-  color: var(--text-muted);
+  color: var(--fep-ink-2);
 }
 
 .visually-hidden {
@@ -205,7 +205,7 @@ main {
 @media (min-width: 60rem) {
   .plate {
     padding: 10px 24px 12px;
-    border-radius: 10px;
+    border-radius: var(--fep-radius-lg);
     outline-width: 2px;
     outline-offset: -6px;
     font-size: 2.5rem;
@@ -214,9 +214,9 @@ main {
 }
 
 .card {
-  background: var(--bg-raised);
-  border: 1px solid var(--line);
-  border-radius: var(--radius-lg);
+  background: var(--fep-surface);
+  border: 1px solid var(--fep-line);
+  border-radius: var(--fep-radius-lg);
 }
 
 /* Links between landing pages: a quiet tile edge, the count in ink-2. */
@@ -264,7 +264,7 @@ a.pill:hover {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  gap: var(--space-2);
+  gap: var(--fep-space-2);
   min-height: var(--fep-touch);
   padding: var(--fep-space-2) var(--fep-space-5);
   border-radius: var(--fep-radius);
@@ -292,7 +292,7 @@ a.pill:hover {
 
 .grid {
   display: grid;
-  gap: var(--space-4);
+  gap: var(--fep-space-4);
   grid-template-columns: repeat(auto-fill, minmax(min(100%, 16rem), 1fr));
 }
 

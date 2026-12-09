@@ -316,7 +316,7 @@ const categoryOptions = categories.map((category) => ({ id: category.id, label: 
 
 <style>
   .narrow {
-    max-width: var(--container-narrow);
+    max-width: var(--fep-container-narrow);
   }
 
   .submit__chooser {
@@ -375,11 +375,18 @@ const categoryOptions = categories.map((category) => ({ id: category.id, label: 
   .field textarea {
     width: 100%;
     padding: var(--fep-space-2) var(--fep-space-3);
-    border: 1px solid var(--fep-line);
-    border-radius: var(--fep-radius-md);
-    background: var(--fep-bg);
+    /* A control's edge needs 3:1 (WCAG 1.4.11); --fep-line does not reach it. */
+    border: 1.5px solid var(--fep-ink-dim);
+    border-radius: var(--fep-radius);
+    background: var(--fep-surface);
     color: var(--fep-ink);
     font: inherit;
+  }
+
+  .field input::placeholder,
+  .field textarea::placeholder {
+    color: var(--fep-ink-2);
+    opacity: 1;
   }
 
   .field textarea {
@@ -417,7 +424,7 @@ const categoryOptions = categories.map((category) => ({ id: category.id, label: 
   }
 
   .submit__status[data-kind='error'] {
-    color: var(--fep-danger, #b3261e);
+    color: var(--fep-danger);
   }
 
   .submit__success {
@@ -453,7 +460,7 @@ const categoryOptions = categories.map((category) => ({ id: category.id, label: 
   }
 
   .submit__done::backdrop {
-    background: rgb(14 22 28 / 0.5);
+    background: var(--fep-scrim);
   }
 
   .submit__done-card {

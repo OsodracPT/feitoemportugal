@@ -529,7 +529,7 @@ const locationLabel = [municipality?.name, region && !sameAsDistrict ? localized
     height: 150px;
     background: var(--fep-surface-2) var(--tile) 0 0 / 60px 60px repeat;
     /* <main> pads its top; the band sits straight under the header. */
-    margin-top: calc(-1 * var(--space-6));
+    margin-top: calc(-1 * var(--fep-space-8));
   }
 
   .brand__top {
@@ -601,7 +601,7 @@ const locationLabel = [municipality?.name, region && !sameAsDistrict ? localized
 
   .brand__header h1 {
     margin: 0;
-    font-size: clamp(2.625rem, 1.8rem + 3.2vw, 4.5rem);
+    font-size: var(--fep-display-1);
     line-height: 0.98;
     overflow-wrap: anywhere;
   }
@@ -871,7 +871,7 @@ const locationLabel = [municipality?.name, region && !sameAsDistrict ? localized
     margin-inline: calc(-1 * var(--fep-space-1));
     padding: var(--fep-space-5) var(--fep-space-4);
     border: var(--fep-stitch);
-    border-radius: 14px;
+    border-radius: var(--fep-radius-xl);
     background: var(--fep-surface);
   }
 
@@ -997,7 +997,7 @@ const locationLabel = [municipality?.name, region && !sameAsDistrict ? localized
   }
 
   .proof__kind {
-    font-size: 0.6875rem;
+    font-size: var(--fep-label);
     font-weight: 700;
     letter-spacing: var(--fep-label-tracking);
     text-transform: uppercase;
@@ -1042,7 +1042,7 @@ const locationLabel = [municipality?.name, region && !sameAsDistrict ? localized
 
   .panel {
     padding: var(--fep-space-5);
-    border-radius: 14px;
+    border-radius: var(--fep-radius-lg);
     background: var(--fep-surface-2);
   }
 
@@ -1113,7 +1113,7 @@ const locationLabel = [municipality?.name, region && !sameAsDistrict ? localized
 
   .row__arrow {
     color: var(--fep-accent);
-    font-size: 1.125rem;
+    font-size: var(--fep-text-lg);
   }
 
   .plain {
@@ -1142,7 +1142,7 @@ const locationLabel = [municipality?.name, region && !sameAsDistrict ? localized
     .medallion {
       min-width: 128px;
       height: 128px;
-      border-radius: 16px;
+      border-radius: var(--fep-radius-xl);
       font-size: 3.125rem;
     }
 

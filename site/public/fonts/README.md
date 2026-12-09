@@ -16,5 +16,6 @@ pyftsubset Gloock-Regular.ttf \
 Latin-1 covers every Portuguese letter (ã õ ç á é í ó ú â ê ô à); the rest is
 dashes, curly quotes, the ellipsis and €.
 
-Share images (`site/src/lib/og.ts`) are drawn with `@fontsource/inter`, because
-Satori reads woff, not woff2.
+Share images (`site/src/lib/og.ts`) set brand names in Gloock from a woff copy of
+this subset (`site/src/lib/fonts/`), because Satori reads woff, not woff2; the
+rest of the card uses `@fontsource/inter`.

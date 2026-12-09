@@ -119,12 +119,12 @@ const withCode = (text: string): string[] => text.split('`');
 
 <style>
   .narrow {
-    max-width: var(--container-narrow);
+    max-width: var(--fep-container-narrow);
   }
 
   h2 {
-    margin-block: var(--space-6) var(--space-3);
-    font-size: var(--text-xl);
+    margin-block: var(--fep-space-8) var(--fep-space-3);
+    font-size: var(--fep-display-card);
   }
 
   .table-wrap {
@@ -134,19 +134,19 @@ const withCode = (text: string): string[] => text.split('`');
   .endpoints {
     width: 100%;
     border-collapse: collapse;
-    font-size: var(--text-sm);
+    font-size: var(--fep-text-xs);
   }
 
   .endpoints th,
   .endpoints td {
     text-align: start;
-    padding: var(--space-2) var(--space-3);
-    border-bottom: 1px solid var(--line);
+    padding: var(--fep-space-2) var(--fep-space-3);
+    border-bottom: 1px solid var(--fep-line);
     vertical-align: top;
   }
 
   .endpoints th {
-    color: var(--text-muted);
+    color: var(--fep-ink-2);
     font-weight: 560;
     white-space: nowrap;
   }
@@ -157,12 +157,12 @@ const withCode = (text: string): string[] => text.split('`');
 
   .code {
     overflow-x: auto;
-    padding: var(--space-4);
-    border: 1px solid var(--line);
-    border-radius: var(--radius-lg);
-    background: var(--bg-sunken);
-    font-size: var(--text-sm);
-    line-height: var(--leading-snug);
+    padding: var(--fep-space-4);
+    border: 1px solid var(--fep-line);
+    border-radius: var(--fep-radius-lg);
+    background: var(--fep-surface-2);
+    font-size: var(--fep-text-xs);
+    line-height: var(--fep-leading-snug);
   }
 
   .code code {

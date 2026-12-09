@@ -33,7 +33,7 @@
     "recentBrands": "Recently added",
     "allBrands": "See all brands",
     "searchButton": "Search",
-    "eyebrow": "{count} brands · open directory · no cookies",
+    "facts": "{count} brands · open directory · no cookies",
     "lookFor": "I'm looking for",
     "lookForPlaceholder": "shoes, tableware, soap…",
     "madeIn": "made",
@@ -55,6 +55,7 @@
   },
   "brands": {
     "title": "Brands",
+    "listHeading": "Brand list",
     "intro": "Every published brand. Search, filter and sort as you like.",
     "count": "{count} brands",
     "countOne": "1 brand",
