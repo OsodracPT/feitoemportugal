@@ -3,20 +3,49 @@ status: draft
 name: Batil
 description:
   pt: >-
-    Marca portuguesa, propriedade da empresa Serafim Fertuzinhos, única produtora
-    portuguesa de tesouras e referência na cutelaria e ferramentas manuais.
+    Tesouras para costura, cozinha, hotelaria e cuidado das unhas: tesouras de
+    alfaiate e de modista, tesouras de peixe, de aves e de cozinha desmontáveis,
+    tesouras para canhotos e alicates de cutículas. A marca é da Serafim Fertuzinhos,
+    empresa familiar de São Clemente de Sande, Guimarães, que faz tesouras desde os
+    anos 60.
+  en: >-
+    Scissors for sewing, the kitchen, catering and nail care: tailors' and
+    dressmakers' shears, fish, poultry and detachable kitchen shears, left-handed
+    scissors and cuticle nippers. The brand belongs to Serafim Fertuzinhos, a family
+    company in São Clemente de Sande, Guimarães, that has made scissors since the
+    1960s.
 website: https://batiltesouras.com
-category: acessorios
+category: casa-e-decoracao
+subcategory: cutelaria-e-mesa
+tags: [metal, tradicional, empresa-familiar]
+products: [tesouras]
+# Quem fabrica: Serafim Fertuzinhos, S.A., Rua de Pinheiro 437, S. Clemente de Sande,
+# Guimarães; o registo dá cutelaria e "fabrico de tesouras de poda e alicates".
+# `founded` fica de fora: "desde 1964" só aparece no site da marca. Fontes e preços
+# em docs/leads/research-2026-12-09.md.
 production:
   scope: total
+  notes:
+    pt: >-
+      A própria marca diz que produz tesouras desde 1964 e que o grupo Serafim
+      Fertuzinhos trouxe novos métodos de fabrico; a empresa está em São Clemente de
+      Sande, Guimarães, e consta do registo como fabricante de tesouras. Nenhuma fonte
+      chama "fábrica" à morada publicada.
+    en: >-
+      The brand says it has produced scissors since 1964 and that the Serafim
+      Fertuzinhos group brought new manufacturing methods; the company is in São
+      Clemente de Sande, Guimarães, and is registered as a scissors manufacturer. No
+      source calls the published address a factory.
 location:
   district: braga
   municipality: guimaraes
+where_to_buy:
+  online_store: https://www.lojadatesoura.com
 social:
   instagram: batiltesouras
 verification:
   verified: false
 meta:
   added: 2026-12-08
-  updated: 2026-12-08
+  updated: 2026-12-09
   source: web-form
