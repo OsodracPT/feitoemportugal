@@ -40,7 +40,7 @@ const titleId = `${id}-title`;
   <div class="facets__sheet">
     <div class="facets__head">
       <h2 class="facets__title" id={titleId}>{t(lang, 'filters.title')}</h2>
-      <button class="facets__clear" type="button" data-filters-clear hidden>
+      <button class="facets__clear" type="button" data-filters-clear aria-label={t(lang, 'filters.clear')} hidden>
         {t(lang, 'filters.clearAll')}
       </button>
       <button class="facets__close" type="button" data-filters-close aria-label={t(lang, 'filters.close')}>
@@ -124,7 +124,7 @@ const titleId = `${id}-title`;
     </div>
 
     <div class="facets__foot">
-      <button class="facets__reset" type="button" data-filters-reset>{t(lang, 'filters.reset')}</button>
+      <button class="facets__reset" type="button" data-filters-reset aria-label={t(lang, 'filters.clear')}>{t(lang, 'filters.reset')}</button>
       <button
         class="facets__done"
         type="button"

@@ -111,7 +111,6 @@
     "lightboxNext": "Next photo",
     "lightboxCounter": "{n} of {total}",
     "trustStep": "{label} · {level} of 3",
-    "originCard": "Origin record",
     "howWeKnowShort": "How we know",
     "ladder": "Level of proof",
     "madeHere": "Made here",
@@ -249,7 +248,7 @@
     "optionCountOne": "1 brand",
     "close": "Close filters",
     "reset": "Clear",
-    "clearAll": "Clear all",
+    "clearAll": "Clear",
     "show": "Show {count} brands",
     "showOne": "Show 1 brand",
     "showNone": "No brands",
@@ -425,7 +424,7 @@
   "empty": {
     "title": "No brands found",
     "removeLast": "Remove “{label}”",
-    "startOver": "Start over",
+    "startOver": "Clear search and filters",
     "suggestLead": "Know a brand made in Portugal that should be here?",
     "suggest": "Suggest a brand",
     "listTitle": "No brands yet"
@@ -449,12 +448,12 @@
       "optional": "optional",
       "send": "Send",
       "sending": "Sending…",
-      "email": "Your email (optional)",
+      "email": "Your email",
       "emailHelp": "Only so we can reply. Stored, never published.",
       "success": "Thank you! Your submission arrived. We will review it before publishing.",
       "successTitle": "Submitted!",
       "close": "Close",
-      "error": "Could not send. Please try again in a moment.",
+      "error": "Could not send. What you wrote is still in the form: try again in a moment.",
       "required": "Please fill in the required fields."
     },
     "brand": {
@@ -472,7 +471,7 @@
       "districtHelp": "Only if the brand says so. An office or a shop does not count.",
       "municipality": "Municipality where it makes its products",
       "descriptionPt": "Description in Portuguese",
-      "descriptionPtHelp": "Two or three sentences of your own. Do not copy the brand's text; the data ships under CC BY 4.0.",
+      "descriptionPtHelp": "Two or three sentences in your own words, not copied from the brand's site: everything we publish is under an open license (CC BY 4.0).",
       "descriptionEn": "Description in English",
       "instagram": "Instagram",
       "relationship": "I work for or own the brand",
@@ -486,7 +485,7 @@
       "title": "Correct a brand",
       "intro": "Something wrong or out of date on a brand page? Tell us what.",
       "brand": "Brand",
-      "brandHelp": "The page address or the id (for example vista-alegre).",
+      "brandHelp": "The brand's name, or the address of its page here.",
       "details": "What should change",
       "source": "Source",
       "sourceHelp": "A link that confirms it, preferably on the brand's own site."

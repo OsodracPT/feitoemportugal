@@ -184,11 +184,11 @@ const locationLabel = [municipality?.name, region && !sameAsDistrict ? localized
             {locationLabel && <> · {locationLabel}</>}
             {brand.founded && <> · {t(lang, 'brand.since', { year: brand.founded })}</>}
             {
+              // Its own line: inline, the price box wrapped whole and left a lone "·" behind.
               brand.price_range && (
-                <>
-                  {' · '}
+                <span class="brand__price">
                   <PriceRange lang={lang} value={brand.price_range} category={category} typical={brand.typical_price} />
-                </>
+                </span>
               )
             }
           </p>
@@ -291,10 +291,7 @@ const locationLabel = [municipality?.name, region && !sameAsDistrict ? localized
           <div class="origin__intro">
             <div class="origin__head">
               <span class="origin__shield" data-trust={trust} aria-hidden="true"></span>
-              <div>
-                <p class="eyebrow origin__eyebrow">{t(lang, 'brand.originCard')}</p>
-                <h2 id="origin-title">{t(lang, 'brand.howWeKnowShort')}</h2>
-              </div>
+              <h2 id="origin-title">{t(lang, 'brand.howWeKnowShort')}</h2>
             </div>
 
             <ol class="ladder" aria-label={t(lang, 'brand.ladder')}>
@@ -612,6 +609,10 @@ const locationLabel = [municipality?.name, region && !sameAsDistrict ? localized
     color: var(--fep-ink-2);
   }
 
+  .brand__price {
+    display: block;
+  }
+
   .brand__pills {
     display: flex;
     flex-wrap: wrap;
@@ -894,10 +895,6 @@ const locationLabel = [municipality?.name, region && !sameAsDistrict ? localized
     width: 56px;
     height: 65px;
     background: var(--trust) center / contain no-repeat;
-  }
-
-  .origin__eyebrow {
-    margin: 0 0 2px;
   }
 
   .origin h2 {

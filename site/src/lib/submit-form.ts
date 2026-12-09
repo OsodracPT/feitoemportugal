@@ -50,7 +50,6 @@ function setStatus(form: HTMLFormElement, message: string, kind: 'error' | 'succ
   if (!status) return;
   status.textContent = message;
   status.dataset.kind = kind;
-  status.hidden = false;
 }
 
 /**

@@ -135,7 +135,7 @@ const categoryOptions = categories.map((category) => ({ id: category.id, label: 
           <textarea name="description_en" rows="3"></textarea>
         </label>
         <label class="field">
-          <span>Instagram <em>({t(lang, 'submitForm.common.optional')})</em></span>
+          <span>{t(lang, 'submitForm.brand.instagram')} <em>({t(lang, 'submitForm.common.optional')})</em></span>
           <input name="instagram" placeholder="nomedamarca" />
         </label>
         <label class="check">
@@ -143,12 +143,12 @@ const categoryOptions = categories.map((category) => ({ id: category.id, label: 
           <span>{t(lang, 'submitForm.brand.relationship')}</span>
         </label>
         <label class="field">
-          <span>{t(lang, 'submitForm.common.email')}</span>
+          <span>{t(lang, 'submitForm.common.email')} <em>({t(lang, 'submitForm.common.optional')})</em></span>
           <input name="email" type="email" />
           <small>{t(lang, 'submitForm.brand.emailHelp')}</small>
         </label>
 
-        <p class="submit__status" data-submit-status hidden></p>
+        <p class="submit__status" data-submit-status role="status"></p>
         <p class="submit__license">{t(lang, 'submitForm.brand.license')}</p>
         <button class="button" type="submit">{t(lang, 'submitForm.common.send')}</button>
         <a class="submit__gh" href={issueForm(ghTemplate.brand)} rel="noopener">
@@ -193,12 +193,12 @@ const categoryOptions = categories.map((category) => ({ id: category.id, label: 
           <small>{t(lang, 'submitForm.correction.sourceHelp')}</small>
         </label>
         <label class="field">
-          <span>{t(lang, 'submitForm.common.email')}</span>
+          <span>{t(lang, 'submitForm.common.email')} <em>({t(lang, 'submitForm.common.optional')})</em></span>
           <input name="email" type="email" />
           <small>{t(lang, 'submitForm.common.emailHelp')}</small>
         </label>
 
-        <p class="submit__status" data-submit-status hidden></p>
+        <p class="submit__status" data-submit-status role="status"></p>
         <button class="button" type="submit">{t(lang, 'submitForm.common.send')}</button>
         <a class="submit__gh" href={issueForm(ghTemplate.correction)} rel="noopener">
           {t(lang, 'submitForm.github.lead')} {t(lang, 'submitForm.github.correction')}
@@ -238,7 +238,7 @@ const categoryOptions = categories.map((category) => ({ id: category.id, label: 
           <small>{t(lang, 'submitForm.verification.detailsHelp')}</small>
         </label>
         <label class="field">
-          <span>{t(lang, 'submitForm.common.email')}</span>
+          <span>{t(lang, 'submitForm.common.email')} <em>({t(lang, 'submitForm.common.optional')})</em></span>
           <input name="email" type="email" />
           <small>{t(lang, 'submitForm.common.emailHelp')}</small>
         </label>
@@ -247,7 +247,7 @@ const categoryOptions = categories.map((category) => ({ id: category.id, label: 
           <span>{t(lang, 'submitForm.verification.confirm')}</span>
         </label>
 
-        <p class="submit__status" data-submit-status hidden></p>
+        <p class="submit__status" data-submit-status role="status"></p>
         <button class="button" type="submit">{t(lang, 'submitForm.common.send')}</button>
         <a class="submit__gh" href={issueForm(ghTemplate.verification)} rel="noopener">
           {t(lang, 'submitForm.github.lead')} {t(lang, 'submitForm.github.verification')}
@@ -281,12 +281,12 @@ const categoryOptions = categories.map((category) => ({ id: category.id, label: 
           <textarea name="message" required rows="4"></textarea>
         </label>
         <label class="field">
-          <span>{t(lang, 'submitForm.common.email')}</span>
+          <span>{t(lang, 'submitForm.common.email')} <em>({t(lang, 'submitForm.common.optional')})</em></span>
           <input name="email" type="email" />
           <small>{t(lang, 'submitForm.common.emailHelp')}</small>
         </label>
 
-        <p class="submit__status" data-submit-status hidden></p>
+        <p class="submit__status" data-submit-status role="status"></p>
         <button class="button" type="submit">{t(lang, 'submitForm.common.send')}</button>
       </form>
     </section>
@@ -421,6 +421,16 @@ const categoryOptions = categories.map((category) => ({ id: category.id, label: 
   .submit__status {
     margin: 0;
     font-weight: 650;
+  }
+
+  /* A live region is announced only if it is in the page before its text
+     changes, so an empty one is shrunk out of the grid rather than hidden. */
+  .submit__status:empty {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
   }
 
   .submit__status[data-kind='error'] {

@@ -111,7 +111,6 @@
     "lightboxNext": "Fotografia seguinte",
     "lightboxCounter": "{n} de {total}",
     "trustStep": "{label} · {level} de 3",
-    "originCard": "Ficha de origem",
     "howWeKnowShort": "Como sabemos",
     "ladder": "Nível de prova",
     "madeHere": "Feito cá",
@@ -249,7 +248,7 @@
     "optionCountOne": "1 marca",
     "close": "Fechar filtros",
     "reset": "Limpar",
-    "clearAll": "Limpar tudo",
+    "clearAll": "Limpar",
     "show": "Ver {count} marcas",
     "showOne": "Ver 1 marca",
     "showNone": "Nenhuma marca",
@@ -484,7 +483,7 @@
   "empty": {
     "title": "Nenhuma marca encontrada",
     "removeLast": "Remover «{label}»",
-    "startOver": "Começar de novo",
+    "startOver": "Limpar pesquisa e filtros",
     "suggestLead": "Conheces uma marca feita em Portugal que devia estar aqui?",
     "suggest": "Sugerir uma marca",
     "listTitle": "Ainda sem marcas"
@@ -508,12 +507,12 @@
       "optional": "opcional",
       "send": "Enviar",
       "sending": "A enviar…",
-      "email": "O teu email (opcional)",
+      "email": "O teu email",
       "emailHelp": "Só para te respondermos. Fica guardado, nunca é publicado.",
       "success": "Obrigado! A submissão chegou. Vamos revê-la antes de publicar.",
       "successTitle": "Submetido!",
       "close": "Fechar",
-      "error": "Não foi possível enviar. Tenta de novo dentro de momentos.",
+      "error": "Não foi possível enviar. O que escreveste continua no formulário: tenta de novo dentro de momentos.",
       "required": "Preenche os campos obrigatórios."
     },
     "brand": {
@@ -531,10 +530,10 @@
       "districtHelp": "Só se a marca o disser. Escritório e loja não contam.",
       "municipality": "Concelho onde fabrica",
       "descriptionPt": "Descrição em português",
-      "descriptionPtHelp": "Duas ou três frases tuas. Não copies o texto da marca; os dados saem sob CC BY 4.0.",
+      "descriptionPtHelp": "Duas ou três frases escritas por ti, sem copiar o site da marca: tudo o que publicamos tem licença livre (CC BY 4.0).",
       "descriptionEn": "Descrição em inglês",
       "instagram": "Instagram",
-      "relationship": "Trabalho na marca ou sou dono",
+      "relationship": "A marca é minha ou trabalho nela",
       "evidence": "Como sabes que é feito em Portugal?",
       "evidenceHelp": "Por exemplo: conheces quem faz, ou o site diz onde fabricam (cola o link).",
       "categoryOther": "Outra / não sei",
@@ -545,7 +544,7 @@
       "title": "Corrigir uma marca",
       "intro": "Algo errado ou desatualizado numa ficha? Diz-nos o quê.",
       "brand": "Marca",
-      "brandHelp": "O endereço da ficha ou o identificador (por exemplo vista-alegre).",
+      "brandHelp": "O nome da marca, ou o endereço da página dela aqui.",
       "details": "O que deve mudar",
       "source": "Fonte",
       "sourceHelp": "Um link que o confirme, de preferência do site da marca."
@@ -557,7 +556,7 @@
       "brandHelp": "O endereço da ficha, se a marca já estiver listada.",
       "details": "Como podemos confirmar?",
       "detailsHelp": "Não publiques aqui documentos com dados pessoais; diz-nos que os tens e combinamos outra via.",
-      "confirm": "Trabalho na marca ou sou dono."
+      "confirm": "A marca é minha ou trabalho nela."
     },
     "contact": {
       "title": "Contactar",

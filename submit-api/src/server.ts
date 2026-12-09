@@ -162,6 +162,13 @@ export async function createApp(config: Config, overrides: Overrides = {}): Prom
   return { handler, store, purgeExpired, close: () => store.close() };
 }
 
+// Messages are written once as "PT / EN" (validate.ts, submission.ts); a form shows its own half.
+export function inLanguage(message: string, lang: string): string {
+  const halves = message.split(' / ');
+  if (halves.length !== 2) return message;
+  return (lang === 'en' ? halves[1] : halves[0])!;
+}
+
 function finish(
   res: ServerResponse,
   json: boolean,
@@ -170,7 +177,10 @@ function finish(
   lang: string,
   body: { ok: boolean; errors?: string[] },
 ): void {
-  if (json) return sendJson(res, status, body);
+  if (json) {
+    const errors = body.errors?.map((message) => inLanguage(message, lang));
+    return sendJson(res, status, errors ? { ...body, errors } : body);
+  }
   return sendRedirect(res, body.ok ? thankYou(config.siteOrigin, lang) : backWithError(config.siteOrigin, lang));
 }
 

@@ -87,6 +87,13 @@ describe('submit-api server', () => {
     expect((await res.json()).ok).toBe(false);
   });
 
+  it('answers in the language of the form', async () => {
+    const pt = await (await postJson('/api/submit/contact', { message: 'x', lang: 'pt' })).json();
+    const en = await (await postJson('/api/submit/contact', { message: 'x', lang: 'en' })).json();
+    expect(pt.errors).toEqual(['Escreve a tua mensagem.']);
+    expect(en.errors).toEqual(['Please write your message.']);
+  });
+
   it('redirects a plain form POST to the thank-you page', async () => {
     const res = await fetch(`${base}/api/submit/correction`, {
       method: 'POST',
