@@ -146,15 +146,24 @@ jobs:
         if: steps.target.outputs.enabled == 'true'
         run: ssh deploy "activate ${GITHUB_SHA}"
 
+      # CrowdSec at the edge often answers 403 to the runner's cloud address
+      # (community blocklists), so a 403 says nothing about the release; the
+      # activate step already confirmed the switch. Only a served wrong build,
+      # or the site being unreachable, fails the job.
       - name: Smoke test
         if: steps.target.outputs.enabled == 'true'
         run: |
           expected=$(node -p "require('./site/dist/api/v1/brands.json').generated_at")
           for attempt in 1 2 3; do
-            live=$(curl -fsS "$SITE_URL/api/v1/brands.json" \
-              | node -p "JSON.parse(require('fs').readFileSync(0)).generated_at") || live=
+            rm -f brands.json
+            code=$(curl -sS -o brands.json -w '%{http_code}' "$SITE_URL/api/v1/brands.json") || code=000
+            if [ "$code" = 403 ]; then
+              echo "::warning::edge returned 403 to this runner; smoke test skipped, check $SITE_URL by hand"
+              exit 0
+            fi
+            live=$(node -p "JSON.parse(require('fs').readFileSync('brands.json')).generated_at" 2>/dev/null) || live=
             [ "$live" = "$expected" ] && { echo "live: $live"; exit 0; }
-            echo "live '$live' != expected '$expected' (attempt $attempt)"; sleep 10
+            echo "HTTP $code, live '$live' != expected '$expected' (attempt $attempt)"; sleep 10
           done
           exit 1
 
