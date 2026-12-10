@@ -1,0 +1,29 @@
+slug: batil
+status: draft
+name: Batil
+description:
+  pt: >-
+    Tesouras de costura, cozinha e beleza fabricadas desde 1964 em São Clemente de Sande,
+    Guimarães, por uma empresa familiar que faz também a marca Carpa.
+  en: >-
+    Sewing, kitchen and beauty scissors made since 1964 in São Clemente de Sande,
+    Guimarães, by a family company that also makes the Carpa brand.
+website: https://batiltesouras.com
+category: casa-e-decoracao
+subcategory: cutelaria-e-mesa
+tags: [metal, empresa-familiar]
+founded: 1964
+production:
+  scope: total
+location:
+  district: braga
+  municipality: guimaraes
+social:
+  instagram: batiltesouras
+  facebook: batiltesouras
+verification:
+  verified: false
+meta:
+  added: 2026-12-10
+  updated: 2026-12-10
+  source: web-form

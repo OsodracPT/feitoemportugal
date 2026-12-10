@@ -11,8 +11,9 @@ Método: URL citado por quem submeteu, páginas institucionais (sobre, FAQ, term
 contactos), `sitemap.xml`, `products.json`/`pages.json` quando o site é Shopify, e
 grep de frases de produção (`feito em Portugal`, `made in Portugal`, `produção
 nacional`, `fabricado em`, etc.). Sites só de JavaScript devolvem pouco por `curl`;
-onde isso aconteceu está dito no texto. Nenhuma prova externa foi aceite ainda — só o
-que o próprio site diz.
+onde isso aconteceu está dito no texto. Na primeira passagem só contou o que o
+próprio site diz; a revisão de Batil e Moodbags (§9, §12) aceitou avisos de financiamento
+da empresa e imprensa.
 
 ## Tabela-resumo
 
@@ -26,15 +27,16 @@ que o próprio site diz.
 | 6 | Animalzan | animalzan.com | **forte** | parcial | animais |
 | 7 | Seajure | seajure.com | **forte** (fraca qualidade de página) | por amostrar | calçado |
 | 8 | A Fábrica dos Chapéus | afabricadoschapeus.com | **fraco** | — | lead |
-| 9 | Batil | batiltesouras.com | **fraco** | — | lead |
+| 9 | Batil | batiltesouras.com | **forte** | total | casa-e-decoracao / cutelaria-e-mesa |
 | 10 | Primal Path | primalpath.pt | **fraco** | — | lead |
 | 11 | Quase Quase | quasequase.pt | **fraco** | — | lead |
-| 12 | Moodbags | Instagram `@moodbags_pt` | **fraco** | — | lead (sem site) |
+| 12 | Moodbags | Instagram `@moodbags_pt` | **forte** (imprensa) | total | acessorios (sem site próprio) |
 | 13 | Celeris | celerisworld.com | **fraco** (revisita) | parcial | falta a terra |
 | 14 | Alfabrent | alfabrent.pt | **fora de âmbito** | — | combustível, não produto |
 | 15 | BananaSplit | bananasplit.net | **fora de âmbito** | — | aplicação, não produto |
 
-Sete entram como candidato a rascunho; cinco ficam em *lead*; duas ficam de fora.
+Nove entram como candidato a rascunho (Batil e Moodbags após revisão, ver §9 e §12); três
+ficam em *lead*; duas ficam de fora.
 
 ---
 
@@ -144,22 +146,41 @@ FAQ nem a home têm uma frase de produção. Falta prova.
 Passo seguinte: ler o site no navegador (é estático mas com páginas fora do sitemap) ou
 perguntar por mensagem onde produzem, com a categoria `acessorios` / `chapeus` reservada.
 
-## 9. Batil — fraco, fica em lead
+## 9. Batil — forte, total (revisto)
 
-Tesouras, marca de uma empresa familiar dos anos 60; a empresa é **Serafim Fertuzinhos,
-S.A.** (também Carpatools), Rua de Pinheiro 437, S. Clemente de Sande, Guimarães
-(https://batiltesouras.com/contactos). Identidade portuguesa forte:
+Tesouras, marca da **Serafim Fertuzinhos, S.A.** (irmã da marca Carpa), Rua de Pinheiro
+437, S. Clemente de Sande, Guimarães (https://batiltesouras.com/contactos). Rascunho em
+`data/brands/batil.yaml`.
 
-- https://batiltesouras.com/ — "A marca BATIL tem origem numa empresa familiar fundada nos
-  anos 60 do século XX. As tesouras Batil tornaram-se num **produto de referência
-  português**. A 'Tesoura Portuguesa' está atualmente presente em vários pontos do globo";
-  hashtag `#atesouraportuguesa`.
+O veredicto anterior, **fraco**, assentava num 404 em `/a-marca` e não tinha lido a página
+certa, `/amarca/`, nem os avisos de financiamento europeu publicadas pela empresa. Com elas
+a produção fica estabelecida:
 
-Nada disto diz onde são **fabricadas** — "produto de referência português" não é prova de
-produção. `/a-marca` não devolve texto por `curl`; o `carpatools.com` tem o mesmo discurso
-de marca e a mesma hashtag, também sem frase de fabrico. Passo seguinte: navegador na
-`/a-marca` e nos catálogos PDF, ou mensagem à empresa. Categoria `casa-e-decoracao` /
-`cutelaria-e-mesa` (a discussão de tesouras de penteado/têxtil fica para o maintainer).
+- https://www.batiltesouras.com/amarca/ — "Desde 1964 que a Batil é garantia de qualidade
+  na **produção de tesouras**. […] O método tradicional de manufatura é uma preocupação
+  constante […] permitiu a aplicação de **novos métodos de fabrico**, maximizando tanto o
+  processo, como a capacidade de produção."
+- https://serafimfertuzinhos.com/projeto-si-inovacao/ (avisos Portugal 2020/FEDER da
+  empresa) — "A Serafim Fertuzinhos, S.A. é a **única empresa portuguesa produtora de
+  tesouras**"; "Localização: Sande, S. Clemente – Guimarães". Projeto
+  POCI-02-0752-FEDER-021216 «Internacionalização das Tesouras Batil»: produtos
+  "comercializados sob duas marcas registadas: «Carpa» e «Batil»" e "nova linha de
+  produção de tesouras de costura, cozinha e beleza". Projeto POCI-02-0853-FEDER-070571:
+  "internalizar os **tratamentos térmicos** das peças em aço inoxidável".
+- Catálogo https://batiltesouras.com/wp-content/uploads/2025/05/catalogo_batil_24.pdf —
+  repete "Desde 1964 que a batil é garantia de qualidade na produção de tesouras".
+
+"Produto de referência português" e `#atesouraportuguesa` continuam a não contar como
+prova; a prova é a das frases acima.
+
+Campos: `location` = Braga / `guimaraes` (local de produção nos avisos FEDER), `founded`
+1964 (dito pela marca em `/amarca/` e no catálogo; a página inicial diz "anos 60"; falta
+uma fonte independente), redes `batiltesouras` (Instagram e Facebook, ligadas no rodapé).
+Ficam de fora: `products` (não há tipo `tesouras` em `products.yaml`; propor em PR
+próprio), `where_to_buy` (a loja é `lojadatesoura.com`, só em http) e `media` (logótipo
+candidato em `https://www.batiltesouras.com/fonthost/batil-logo.svg`, por aprovar por um
+maintainer). Os avisos FEDER e o catálogo são da própria empresa, não fontes
+independentes para `verification`.
 
 ## 10. Primal Path — fraco, fica em lead
 
@@ -175,13 +196,32 @@ Cozinha/produção alimentar com entregas. O site não tem nenhuma frase de prod
 Portugal; as ocorrências de "Portugal" são de envios e de histórias da equipa. Sem prova
 no site, não entra.
 
-## 12. Moodbags — fraco, sem site próprio
+## 12. Moodbags — forte pela imprensa, total, sem site próprio
 
-Só Instagram (`@moodbags_pt`), bio: "Bolsas feitas à mão na Ilha da Madeira. Peças criadas
-devagar, em pequenas quantidades. Site em construção • disponíveis por mensagem". A
-alegação é boa (feitas à mão na Madeira) mas vive numa bio de rede social, e as regras
-pedem um site oficial ou, no mínimo, prova confirmável. Fica em lead; a Madeira seria a
-primeira marca da região — vale o contacto.
+Bolsas de ombro de algodão. Rascunho em `data/brands/moodbags.yaml`.
+
+- https://www.moodbags.pt/ está ativo, mas é a página de palavra-passe da Shopify: "Loja
+  em manutenção. Prometemos ser breves. Encomendas e mensagens pela página do Instagram
+  @moodbags_pt". Não tem frase de produção; fica registado como `website`.
+- Instagram `@moodbags_pt`, bio: "Bolsas feitas à mão na Ilha da Madeira. Peças criadas
+  devagar, em pequenas quantidades."
+- NiT, Daniel Bento, 2023-06-12,
+  https://www.nit.pt/compras/lojas-e-marcas/os-sacos-nacionais-muito-praticos-onde-cabe-tudo-o-que-precisa-levar-para-a-praia
+  — "A nova marca portuguesa, chamada Moodbags", "Lançada no dia 15 de maio", "Todas as
+  peças da Moodbags são feitas à mão"; nomeia a fundadora (Carla, 51 anos, "A
+  madeirense"), algodão como matéria-prima, personalização por encomenda, preços entre
+  25 € e 59 € e venda só pelo Instagram à data.
+
+A imprensa independente confirma a marca, o fabrico à mão pela fundadora e a ligação à
+Madeira, o que satisfaz a regra de prova por imprensa (§3.4). Ressalva para o maintainer:
+a NiT diz que a fundadora é madeirense mas não escreve onde as peças são feitas; "Ilha da
+Madeira" como local de produção vem da bio do Instagram.
+
+Campos: `location` = `madeira` sem concelho (a marca só diz "Ilha da Madeira"); primeira
+marca da região. `founded` 2023 a partir da data de lançamento na NiT. Sem `media`: as
+imagens do Instagram e da imprensa não são permitidas e o site não tem produtos.
+`price_range` fica por pôr até haver loja com preços. Atenção à homonímia: `moodbags.pl`
+(pele, Polónia) e a Moodbags do Brasil são outras marcas e não servem de fonte.
 
 ## 13. Celeris — revisita, continua fraco por causa da terra
 
@@ -215,9 +255,10 @@ software. Fora do âmbito de marcas de produto.
 
 1. Rascunhos a criar já: **Estelita Mendonça**, **SMTHNG**, **Portside**,
    **Marshmellow Fabrics** (com o âmbito por amostrar), **Animalzan** (parcial) e
-   **Seajure** (depois de confirmar numa ficha de produto).
+   **Seajure** (depois de confirmar numa ficha de produto). Já criados como rascunho:
+   **Batil** (`batil.yaml`) e **Moodbags** (`moodbags.yaml`).
 2. Decisão do maintainer: **categoria para lãs e materiais de tricô** (Retrosaria Rosa
    Pomar está parada à espera dela).
-3. Contactos a fazer (uma mensagem cada): A Fábrica dos Chapéus, Batil/Serafim
-   Fertuzinhos, Moodbags, Celeris (terra de produção) e Primal Path.
+3. Contactos a fazer (uma mensagem cada): A Fábrica dos Chapéus, Celeris (terra de
+   produção) e Primal Path.
 4. Respostas automáticas possíveis: Alfabrent e BananaSplit — fora de âmbito.

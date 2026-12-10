@@ -1,0 +1,28 @@
+slug: moodbags
+status: draft
+name: Moodbags
+description:
+  pt: >-
+    Bolsas de ombro de algodão feitas à mão na Madeira, em pequenas quantidades, com
+    divisórias, fechos e alças que se podem ajustar por encomenda.
+  en: >-
+    Cotton shoulder bags handmade on Madeira in small batches, with dividers, zips and
+    handles that can be adjusted to order.
+website: https://www.moodbags.pt
+category: acessorios
+subcategory: malas-e-mochilas
+tags: [algodao, feito-a-mao, pequena-serie, personalizavel]
+products: [malas, malas-de-praia]
+founded: 2023
+production:
+  scope: total
+location:
+  district: madeira
+social:
+  instagram: moodbags_pt
+verification:
+  verified: false
+meta:
+  added: 2026-12-10
+  updated: 2026-12-10
+  source: web-form
