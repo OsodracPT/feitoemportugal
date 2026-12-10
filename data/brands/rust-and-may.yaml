@@ -1,0 +1,46 @@
+slug: rust-and-may
+status: draft
+name: Rust & May
+alt_names: [Rust and May]
+description:
+  pt: >-
+    T-shirts, sweatshirts, meias e bonés com expressões portuguesas bordadas, para
+    mulher, homem e criança. As peças podem ser personalizadas com nomes ou iniciais,
+    e a marca foi criada no Porto por Joana Dias.
+  en: >-
+    T-shirts, sweatshirts, socks and caps embroidered with Portuguese expressions, for
+    women, men and children. Pieces can be personalised with names or initials, and
+    the brand was started in Porto by Joana Dias.
+website: https://rustandmay.com
+category: moda-e-vestuario
+tags: [algodao]
+products: [t-shirts, camisolas, meias, bones, roupa-de-crianca]
+# Portugal Têxtil (2016-06-28) says the brand started at the end of 2015; Sapo / The
+# Glitter Dream (2026-11-07) says it was born in Porto in 2016. 2015 is the earlier,
+# closer-to-the-event source.
+founded: 2015
+# The factory location is not disclosed. The claim rests on the brand's own product
+# pages plus Time Out Lisboa (2021) and E-konomista (2020); it still needs the brand
+# to confirm production by email. Evidence in docs/leads/research-2026-12-10b.md §16.
+production:
+  scope: total
+# Registered office of Joana Dias Oliveira – Design, Unipessoal, Lda (Terms page),
+# not the place of production.
+location:
+  district: porto
+  municipality: porto
+# T-shirt 28 €, sweatshirt 59.90 €, socks 15 €: level 2 against the t-shirts bands.
+price_range: 2
+where_to_buy:
+  online_store: https://rustandmay.com
+  # Online only. NiT reported a small Porto showroom in 2017; it is historical and not
+  # listed as a shop.
+social:
+  instagram: rustandmay
+  facebook: rustandmay
+verification:
+  verified: false
+meta:
+  added: 2026-12-10
+  updated: 2026-12-10
+  source: maintainer

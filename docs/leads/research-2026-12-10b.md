@@ -270,6 +270,36 @@ software. Fora do âmbito de marcas de produto.
 
 ---
 
+## 16. Rust & May — forte, total (pedido do maintainer, fora das submissões)
+
+Peças bordadas com expressões portuguesas (t-shirts, sweatshirts, meias, bonés, linha de
+criança), personalização no site. Loja Shopify em rustandmay.com, também grossista no Faire.
+Empresa (página de termos): Joana Dias Oliveira – Design, Unipessoal, Lda, NIF PT513821333,
+sede no Porto. A fábrica não é indicada. Fundadora Joana Dias. Fontes consultadas a
+2026-12-10:
+
+- https://rustandmay.com/products/allergic-to-people-socks — "Made in Portugal". O
+  catálogo `/products.json` tem 28 ocorrências de "Made in Portugal"; a ficha da t-shirt
+  Many Years não indica origem.
+- Time Out Lisboa, 2021-01-11,
+  https://www.timeout.pt/lisboa/pt/compras/do-sofa-para-a-rua-marcas-portuguesas-com-loungewear
+  — "As colecções são desenhadas por Joana e 100% fabricadas em Portugal, a partir de
+  materiais naturais como o algodão e o linho"
+- E-konomista, 2020-03-30, https://www.e-konomista.pt/moda-lojas-online-portuguesas/ —
+  "Igualmente portuguesa e com fabrico nacional, a Rust & May ficou conhecida pelas
+  t-shirts em algodão com frases bordadas"
+- Sapo / The Glitter Dream, 2026-11-07,
+  https://sapo.pt/artigo/glitter-brands-7-marcas-portuguesas-que-estao-no-nosso-radar-6aef1726ecae781d7384bf81
+  — "A marca portuguesa nasceu no Porto, em 2016, pelas mãos de Joana Dias"
+- Portugal Têxtil, 2016-06-28 — "A Rust and May nasceu no final de 2015" (`founded: 2015`).
+- Time Out Porto, 2024-02-23, lista-a entre as lojas online; a NiT referia um showroom no
+  Porto em 2017, que não entra como loja.
+
+Rascunho criado: `rust-and-may.yaml`. Falta confirmar a produção por email com a marca
+(e a terra da fábrica).
+
+---
+
 ## Próximos passos sugeridos
 
 1. Rascunhos a criar já: **Estelita Mendonça**, **SMTHNG**, **Portside**,
