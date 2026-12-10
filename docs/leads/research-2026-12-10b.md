@@ -65,7 +65,7 @@ Marca de autor do Porto, upcycling e peças de design. Prova na página About:
 
 Categoria `moda-e-vestuario`, região Porto. Rascunho direto.
 
-## 3. Retrosaria Rosa Pomar — forte, total, mas falta categoria
+## 3. Retrosaria Rosa Pomar — forte, total
 
 Loja física em Lisboa e loja online de fios, lãs e retrosaria; empresa Rosa Pomar, Lda
 (NIPC 515342203). Prova na própria página "About us":
@@ -78,6 +78,25 @@ Trabalha lã de raças autóctones — forte candidato a destaque. **Bloqueio de
 não há categoria nem subcategoria para lãs, fios e materiais de tricô; a decisão é do
 maintainer (categoria nova, por exemplo `materiais-para-artesanato`, ou subir para
 `acessorios`).
+
+**Atualização (2026-12-10):** o maintainer aprovou a categoria `las-e-fios` ("Lãs e fios",
+sem subcategorias) e o rascunho `retrosaria-rosa-pomar.yaml` foi criado nela. A citação
+acima foi reconfirmada na página "About us" (https://retrosaria.rosapomar.com/pages/about-us-1).
+Campos deixados de fora:
+
+- `location`: o site não diz onde a lã é lavada e fiada. Só a página do Cardigan 01 fala
+  em lã "scoured and spun in Beira Alta", o que é uma região e não um concelho. A loja em
+  Lisboa (Rua Maria Andrade, 50A) entra em `physical_stores`, não em `location`.
+- `founded`: o site dá duas datas, "desde 2010" no cabeçalho e uma loja online aberta em
+  janeiro de 2008 na página "About us". Fica por pôr até uma fonte independente decidir.
+- `products`: não há tipo de produto para fios ou meadas em `products.yaml`; um tipo novo
+  pede um PR próprio.
+- `media`: as páginas de produto devolveram HTTP 429 e não foi possível obter logótipo nem
+  fotografias.
+
+Ressalva para o maintainer: a loja revende também fios de outras marcas; os fios e artigos
+Rosa Pomar são os que o site diz produzidos em Portugal. Fica `total` porque a marca é a
+linha própria, não a revenda.
 
 ## 4. Marshmellow Fabrics — forte, total por amostrar
 
@@ -257,8 +276,8 @@ software. Fora do âmbito de marcas de produto.
    **Marshmellow Fabrics** (com o âmbito por amostrar), **Animalzan** (parcial) e
    **Seajure** (depois de confirmar numa ficha de produto). Já criados como rascunho:
    **Batil** (`batil.yaml`) e **Moodbags** (`moodbags.yaml`).
-2. Decisão do maintainer: **categoria para lãs e materiais de tricô** (Retrosaria Rosa
-   Pomar está parada à espera dela).
+2. ~~Decisão do maintainer: **categoria para lãs e materiais de tricô**~~ Feito: categoria
+   `las-e-fios` criada e rascunho `retrosaria-rosa-pomar.yaml` criado nela.
 3. Contactos a fazer (uma mensagem cada): A Fábrica dos Chapéus, Celeris (terra de
    produção) e Primal Path.
 4. Respostas automáticas possíveis: Alfabrent e BananaSplit — fora de âmbito.

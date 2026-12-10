@@ -1,0 +1,35 @@
+slug: retrosaria-rosa-pomar
+status: draft
+name: Retrosaria Rosa Pomar
+alt_names: [Rosa Pomar]
+description:
+  pt: >-
+    Fios e meadas de lã de raças portuguesas, kits de tricô e peças de lã vendidos
+    numa retrosaria em Lisboa. Em 2025 a marca comprou e transformou mais de 20
+    toneladas de lã nacional, e diz que os seus fios são produzidos inteiramente em
+    Portugal.
+  en: >-
+    Yarns and skeins from Portuguese sheep breeds, knitting kits and wool goods sold
+    from a haberdashery in Lisbon. In 2025 the brand bought and processed more than
+    20 tonnes of Portuguese wool, and it says its yarns are produced entirely in
+    Portugal.
+website: https://retrosaria.rosapomar.com
+category: las-e-fios
+tags: [la]
+production:
+  scope: total
+where_to_buy:
+  online_store: https://retrosaria.rosapomar.com
+  physical_stores:
+    - name: Retrosaria Rosa Pomar
+      city: Lisboa
+      address: Rua Maria Andrade, 50A
+social:
+  instagram: retrosariarosapomar
+  facebook: Retrosaria
+verification:
+  verified: false
+meta:
+  added: 2026-12-10
+  updated: 2026-12-10
+  source: web-form
