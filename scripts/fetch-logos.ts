@@ -321,5 +321,14 @@ for (const brand of brands) {
   writeFileSync(candidatesFile, `${JSON.stringify(results, null, 2)}\n`);
 }
 
-writeFileSync(join(cacheDir, 'review.html'), reviewSheet(results));
+// candidates.json keeps every past run, so the sheet shows only brands that
+// exist and still lack a logo: leads and settled brands would be re-approved.
+const needLogo = new Set(
+  loadBrands(join(repoRoot, 'data'))
+    .map(({ data }) => data)
+    .filter((brand) => !brand.media?.logo)
+    .map((brand) => brand.slug),
+);
+const pending = Object.fromEntries(Object.entries(results).filter(([slug]) => needLogo.has(slug)));
+writeFileSync(join(cacheDir, 'review.html'), reviewSheet(pending));
 console.log(`\nReview: ${join(cacheDir, 'review.html')}`);
