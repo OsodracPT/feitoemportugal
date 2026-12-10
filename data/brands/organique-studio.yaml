@@ -20,6 +20,8 @@ where_to_buy:
   online_store: https://www.organiquestudio.com
 social:
   instagram: organiquestudio
+media:
+  logo: logo.jpg
 verification:
   verified: false
 meta:

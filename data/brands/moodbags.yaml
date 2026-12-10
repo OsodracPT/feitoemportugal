@@ -20,6 +20,8 @@ location:
   district: madeira
 social:
   instagram: moodbags_pt
+media:
+  logo: logo.png
 verification:
   verified: false
 meta:

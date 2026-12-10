@@ -34,6 +34,8 @@ where_to_buy:
   online_store: https://edmmond.com
 social:
   instagram: edmmond
+media:
+  logo: logo.png
 verification:
   verified: false
 meta:

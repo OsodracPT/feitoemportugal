@@ -21,6 +21,8 @@ location:
 social:
   instagram: batiltesouras
   facebook: batiltesouras
+media:
+  logo: logo.svg
 verification:
   verified: false
 meta:

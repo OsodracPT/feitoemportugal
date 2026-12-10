@@ -51,6 +51,8 @@ where_to_buy:
 social:
   instagram: rustandmay
   facebook: rustandmay
+media:
+  logo: logo.png
 verification:
   verified: false
   # Independentes da marca; duas ou mais elevam a ficha para o nível Com fontes.
