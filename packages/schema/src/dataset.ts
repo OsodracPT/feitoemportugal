@@ -33,6 +33,13 @@ const PT_BR_WORDS: Array<[RegExp, string]> = [
   [/\boficinas?\b/i, 'use "fábrica", "confeção" or "atelier"'],
 ];
 
+// Stock phrases the maintainer hears as machine prose (docs/collecting-brand-data.md
+// §3.2). Whole-word and case-insensitive, both languages; a warning, never an error.
+const AI_PHRASES: RegExp[] = [
+  /\b(delve|leverag|seamless|robust|testament|vibrant|meticulous|showcas|boasts?\b|elevat|curated|timeless|passion|commitment to|dedicated to|not (just|only)|more than just)\w*/i,
+  /\b(paixão|apaixonad|compromisso com|dedicad[ao]s? a|não (só|apenas)|mais do que|meticulos|atemporal|excelência|vibrante|autêntic|sem igual|de excelência)\w*/i,
+];
+
 /**
  * Cross-file checks that a per-entry schema cannot express: every id a brand
  * points at has to exist in the taxonomy, and a municipality has to belong to
@@ -162,6 +169,19 @@ export function checkBrandReferences(brand: Brand, taxonomy: Taxonomy, file: str
             `description.${lang}`,
             `${file} description.${lang} uses "${found[0]}" which reads as Brazilian; ${fix}, ` +
               'see docs/collecting-brand-data.md §3.2',
+          ),
+        );
+      }
+    }
+    for (const phrase of AI_PHRASES) {
+      const found = text.match(phrase);
+      if (found) {
+        issues.push(
+          warning(
+            file,
+            `description.${lang}`,
+            `${file} description.${lang} uses "${found[0]}", which reads as machine prose; ` +
+              'state the fact plainly, see docs/collecting-brand-data.md §3.2',
           ),
         );
       }

@@ -175,6 +175,24 @@ describe('checkBrandReferences', () => {
         + '"confeção" or "atelier", see docs/collecting-brand-data.md §3.2',
     ]);
   });
+
+  it('warns on stock phrases that read as machine prose', () => {
+    const issues = checkBrandReferences(
+      brand({
+        description: {
+          pt: 'Uma marca apaixonada por calçado, feito em Felgueiras.',
+          en: 'Not just shoes: a testament to Portuguese craft.',
+        },
+      }),
+      taxonomy,
+      'f.yaml',
+    );
+    expect(errors(issues)).toEqual([]);
+    expect(issues.filter((i) => i.message.includes('machine prose')).map((i) => i.path)).toEqual([
+      'description.pt',
+      'description.en',
+    ]);
+  });
 });
 
 describe('validateDataset', () => {

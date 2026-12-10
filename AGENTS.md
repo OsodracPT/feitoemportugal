@@ -14,7 +14,8 @@ when everything builds.
 - **Descriptions are original text.** Never copy a brand's own copy, a Reddit
   comment or a press article into `description`. The dataset ships under CC BY 4.0
   and has to be ours to license. Read the sources, then write two or three fresh
-  sentences.
+  sentences. They must not read as machine prose: one flat sentence, no dashes, no
+  stock phrases (docs/collecting-brand-data.md §3.2; `pnpm validate` warns).
 - **"Made in Portugal" is the entry criterion, and it needs evidence.** The claim
   has to come from the brand's own site (or a maintainer who knows). "Portuguese
   brand" and "designed in Portugal" are *not* the same thing and do not qualify. If

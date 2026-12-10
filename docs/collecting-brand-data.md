@@ -104,6 +104,12 @@ factories and their towns instead. Do not describe the research process in a bra
 file either (`o catálogo não foi varrido na totalidade`); that belongs in the report.
 If the maintainer reads a sentence and hears a language model, rewrite it.
 
+**No stock phrases.** Leave out the words a language model reaches for when it has
+no fact to give: `apaixonado`, `paixão`, `compromisso com`, `dedicada a`, `não só… mas`,
+`mais do que`, `excelência`, `autêntico`, `atemporal`, `meticuloso`, and in English
+`passion`, `commitment to`, `not just`, `timeless`, `curated`, `elevate`, `seamless`,
+`testament`. Say what they make, where, and with what. `pnpm validate` warns on these.
+
 **European Portuguese, never Brazilian.** The maintainer rejects `ficha` and `oficina`.
 Say `página` or `página de produto` instead of `ficha`, and `fábrica`, `confeção` or
 `atelier` instead of `oficina` — `confeções` is the word for garment workshops in the
