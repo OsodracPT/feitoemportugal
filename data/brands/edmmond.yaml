@@ -1,0 +1,45 @@
+slug: edmmond
+status: draft
+name: Edmmond
+alt_names: [EDMMOND]
+description:
+  pt: >-
+    T-shirts, camisolas de treino e calças de algodão biológico, com desenho limpo e
+    cortes largos, de uma marca de Madrid que publica origem Portugal em cada ficha.
+  en: >-
+    Organic cotton T-shirts, sweatshirts and trousers with clean drawing and roomy cuts,
+    from a Madrid label that lists a Portuguese origin on every product page.
+website: https://edmmond.com
+category: moda-e-vestuario
+subcategory: roupa-homem
+tags: [algodao, classico, contemporaneo]
+products: [t-shirts, camisolas, calcas]
+production:
+  scope: parcial
+  notes:
+    pt: >-
+      Todas as fichas consultadas indicam origem Portugal no bloco "Fabrics and origin"
+      (t-shirts, camisolas de treino, calças), algumas dizendo "made in Portugal" na
+      descrição. Não
+      há página da marca sobre onde produz nem percentagem por linha, e o catálogo não foi
+      varrido na totalidade — por isso o âmbito fica por confirmar como total.
+    en: >-
+      Every product page consulted states a Portuguese origin in its "Fabrics and origin"
+      block (T-shirts, sweatshirts, trousers), some also saying "made in Portugal" in the
+      copy. The brand publishes no page about where it produces and no share by line, and
+      the catalogue was not swept in full — so the scope still needs confirming as total.
+price_range: 2
+typical_price:
+  product: t-shirts
+  eur: 45
+  checked: 2026-12-10
+where_to_buy:
+  online_store: https://edmmond.com
+social:
+  instagram: edmmond
+verification:
+  verified: false
+meta:
+  added: 2026-12-10
+  updated: 2026-12-10
+  source: maintainer

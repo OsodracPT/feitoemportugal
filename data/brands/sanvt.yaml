@@ -1,0 +1,52 @@
+slug: sanvt
+status: draft
+name: SANVT
+alt_names: [Sanvt, SANVT Clothing]
+description:
+  pt: >-
+    Básicos de algodão de fio muito longo — t-shirts, camisolas de treino, pólos, chinos
+    e boxers — de uma marca de Munique cuja confeção está no norte de Portugal, em
+    fábricas que a própria apresenta uma a uma.
+  en: >-
+    Extra-long staple cotton basics — T-shirts, sweatshirts, polos, chinos and boxer
+    briefs — from a Munich label whose garment making sits in northern Portugal, with
+    each partner factory introduced by name.
+website: https://sanvt.com
+category: moda-e-vestuario
+subcategory: roupa-homem
+tags: [algodao, unissexo, classico]
+products: [t-shirts, camisolas, polos, calcas, jeans, cuecas]
+production:
+  scope: parcial
+  notes:
+    pt: >-
+      A marca afirma que em 2025 100% da produção de vestuário teve lugar em Portugal: a
+      malha é tricotada e a peça cosida em fábricas do norte, como detalha ficha a ficha
+      (algodão de origem única, tecido "knitted in Portugal", vestuário "made in our
+      T-Shirt Factory in Portugal"). Fora de Portugal ficam o saco de lona, feito na
+      Polónia, e o calçado, cujo país a marca não publica; o algodão é cultivado nos
+      Estados Unidos.
+    en: >-
+      The brand states that in 2025 100% of its garment production took place in
+      Portugal: fabric knitted and garment sewn in northern factories, spelled out
+      product by product (single-origin cotton, fabric "knitted in Portugal", garment
+      "made in our T-Shirt Factory in Portugal"). Outside Portugal are the canvas tote,
+      made in Poland, and the footwear, whose country the brand does not publish; the
+      cotton is grown in the United States.
+sustainability:
+  practices: [fibras-naturais, embalagem-sem-plastico]
+price_range: 2
+typical_price:
+  product: t-shirts
+  eur: 45
+  checked: 2026-12-10
+where_to_buy:
+  online_store: https://sanvt.com
+social:
+  instagram: sanvtofficial
+verification:
+  verified: false
+meta:
+  added: 2026-12-10
+  updated: 2026-12-10
+  source: maintainer

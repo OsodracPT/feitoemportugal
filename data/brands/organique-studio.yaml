@@ -1,0 +1,28 @@
+slug: organique-studio
+status: draft
+name: Organique Studio
+alt_names: [Organique]
+description:
+  pt: >-
+    Macacões de uma peça, bodies e tops em malha de algodão biológico, de uma marca
+    portuguesa que faz tudo no país e publica as fábricas onde cada parte é produzida.
+  en: >-
+    One-piece suits, bodysuits and tops in organic cotton knit, from a Portuguese brand
+    that makes everything in the country and publishes the factories behind each step.
+website: https://www.organiquestudio.com
+category: moda-e-vestuario
+subcategory: roupa-mulher
+tags: [algodao, contemporaneo, minimalista]
+products: [vestidos, tops, calcas]
+production:
+  scope: total
+where_to_buy:
+  online_store: https://www.organiquestudio.com
+social:
+  instagram: organiquestudio
+verification:
+  verified: false
+meta:
+  added: 2026-12-10
+  updated: 2026-12-10
+  source: maintainer
