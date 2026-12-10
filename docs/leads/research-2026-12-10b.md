@@ -1,0 +1,223 @@
+# Submissões do formulário — 15 marcas por investigar (2026-12-10)
+
+Fonte: a base de submissões do `submit-api` em produção tem **22 submissões de marcas**
+(2026-10-11 a 2026-12-10). **7 já estão publicadas** (`colorful-standard`,
+`delicious-diamonds`, `redex`, `copperworks`, `lacatoni` e as duas de `elite`, que são a
+mesma loja `eliteshoes.pt` e ficam como `elite`). Ficam **15 por investigar**, todas
+tratadas nesta passagem. Nenhuma tinha registo em `docs/leads/` (só `celeris`, de
+2026-10-24, ver §13).
+
+Método: URL citado por quem submeteu, páginas institucionais (sobre, FAQ, termos,
+contactos), `sitemap.xml`, `products.json`/`pages.json` quando o site é Shopify, e
+grep de frases de produção (`feito em Portugal`, `made in Portugal`, `produção
+nacional`, `fabricado em`, etc.). Sites só de JavaScript devolvem pouco por `curl`;
+onde isso aconteceu está dito no texto. Nenhuma prova externa foi aceite ainda — só o
+que o próprio site diz.
+
+## Tabela-resumo
+
+| # | Marca | Domínio | Veredicto | Abrangência | Categoria provável |
+|---|---|---|---|---|---|
+| 1 | Portside | portsideshoes.com | **forte** | total | calçado |
+| 2 | Estelita Mendonça | estelitamendonca.com | **forte** | total | moda-e-vestuário |
+| 3 | Retrosaria Rosa Pomar | retrosaria.rosapomar.com | **forte** | total | sem categoria (lãs e materiais) |
+| 4 | Marshmellow Fabrics | marshmellowfabrics.com | **forte** | total (por amostrar) | têxteis-lar |
+| 5 | SMTHNG | smthng.store | **forte** | total | casa-e-decoração / velas-e-aromas |
+| 6 | Animalzan | animalzan.com | **forte** | parcial | animais |
+| 7 | Seajure | seajure.com | **forte** (fraca qualidade de página) | por amostrar | calçado |
+| 8 | A Fábrica dos Chapéus | afabricadoschapeus.com | **fraco** | — | lead |
+| 9 | Batil | batiltesouras.com | **fraco** | — | lead |
+| 10 | Primal Path | primalpath.pt | **fraco** | — | lead |
+| 11 | Quase Quase | quasequase.pt | **fraco** | — | lead |
+| 12 | Moodbags | Instagram `@moodbags_pt` | **fraco** | — | lead (sem site) |
+| 13 | Celeris | celerisworld.com | **fraco** (revisita) | parcial | falta a terra |
+| 14 | Alfabrent | alfabrent.pt | **fora de âmbito** | — | combustível, não produto |
+| 15 | BananaSplit | bananasplit.net | **fora de âmbito** | — | aplicação, não produto |
+
+Sete entram como candidato a rascunho; cinco ficam em *lead*; duas ficam de fora.
+
+---
+
+## 1. Portside — forte, total
+
+Sapatos de vela e casual, desde 1984, venda só online, telefone fixo 255 (Santa Maria da
+Feira). Prova na própria FAQ:
+
+- https://www.portsideshoes.com/content/6-faqs — "Onde são produzidos os nossos produtos?
+  **Todas as nossas coleções são produzidas e fabricadas em Portugal.**"
+- https://www.portsideshoes.com/ — serviço "Recrafting": reparam e renovam os sapatos da
+  própria marca, o que é material de produção nacional e serve para o campo
+  *reparação/recondicionamento*.
+
+Falta para publicar: a terra e a empresa (rodapé e termos não moram nada; os termos
+`/paginas-termos` não respondem a `curl`). Categoria `calcado`, subcategoria `sapatos-homem`
+(com linha de senhora).
+
+## 2. Estelita Mendonça — forte, total
+
+Marca de autor do Porto, upcycling e peças de design. Prova na página About:
+
+- https://estelitamendonca.com/about — "**Every Estelita Mendonça piece is designed and
+  entirely manufactured in Portugal**, bringing together local craftsmanship…" e
+  "Designed in Porto. Made in Portugal."
+
+Categoria `moda-e-vestuario`, região Porto. Rascunho direto.
+
+## 3. Retrosaria Rosa Pomar — forte, total, mas falta categoria
+
+Loja física em Lisboa e loja online de fios, lãs e retrosaria; empresa Rosa Pomar, Lda
+(NIPC 515342203). Prova na própria página "About us":
+
+- https://retrosaria.rosapomar.com — "In 2025, we purchased and transformed over 20
+  tonnes of native wool, from which we create yarns and other high-quality wool products,
+  **produced entirely in Portugal** and appreciated worldwide."
+
+Trabalha lã de raças autóctones — forte candidato a destaque. **Bloqueio de taxonomia**:
+não há categoria nem subcategoria para lãs, fios e materiais de tricô; a decisão é do
+maintainer (categoria nova, por exemplo `materiais-para-artesanato`, ou subir para
+`acessorios`).
+
+## 4. Marshmellow Fabrics — forte, total por amostrar
+
+Toalhas e roupa de cama, site em inglês, morada Praça Dona Maria II 2A, 2720-012 Reboleira
+(Amadora), telefone 214 046 068. Prova em três sítios:
+
+- rodapé de todas as páginas — "Discover Authentic high quality Bedding and Bath products
+  **Made in Portugal since 1967**";
+- fichas de produto (via `products.json`) — "100% cotton **Made in Portugal**",
+  "700 GSM organic cotton terry, Oeko-Tex® Standard 100, **woven in our Portuguese mill
+  since 1967**";
+- artigo editorial — "Marshmellow's percale is **woven at the Lintexport mill in
+  Portugal**, which has run continuously since 1967".
+
+A alegação "our Portuguese mill" pede uma verificação de relação entre a marca e a
+Lintexport (moagem/fábrica) antes de escrever `location`; o site é claramente para o
+estrangeiro, por isso confirmar se a marca é de empresa portuguesa. Categoria
+`texteis-lar` (`roupa-de-cama` + `toalhas`). Colaborações nomeadas (Concha, Studio
+Astolfi) são desenho, não produção — não contam como prova.
+
+## 5. SMTHNG — forte, total
+
+Estúdio de aromas e velas do Porto, produção em pequenos lotes, vende também por
+`/stockists/`. Prova no site:
+
+- https://smthng.store/ — "Velas aromáticas **feitas à mão, em pequenos lotes**",
+  "**MADE IN PORTO**", "SMTHNG. — PORTO, PORTUGAL", "UM PEQUENO ESTÚDIO DE GRANDES
+  ATMOSFERAS".
+
+Site mínimo (2 URLs no sitemap, muito renderizado por JS): as frases acima estão no HTML
+estático da home. Categoria `casa-e-decoracao` / `velas-e-aromas`. Rascunho direto;
+Preços e sortido por ler no navegador antes de publicar.
+
+## 6. Animalzan — forte, parcial
+
+Boutique e marca de artigos para animais, com linhas personalizadas e produtos
+licenciados de clubes. Prova na página About:
+
+- https://www.animalzan.com/about — "Os nossos produtos são **fabricados em Portugal,
+  sobretudo, na zona Norte**."
+
+"**Sobretudo**" = abrangência `parcial`, e a loja tem produtos oficiais de clubes
+(FC Porto, Sporting, Braga, Vitória) e de personagens (Garfield, Snoopy) sem origem
+declarada — esses não podem entrar como produção nacional. Categoria `animais`
+(`trelas-e-coleiras`, `camas-e-casas`, `brinquedos-animais`). Escrever o âmbito no `notes`.
+
+## 7. Seajure — forte, mas a prova é uma faixa de rodapé
+
+Sapatos de vela e acessórios náuticos. A frase de produção aparece no bloco de garantias:
+
+- https://www.seajure.com/pt/pages/conceito — "**Fabricado em Portugal** — De Portugal,
+  com amor e carinho, para si. Produtos artesanais de alta qualidade."
+
+É o site próprio a dizê-lo, por isso passa o critério, mas é uma faixa de benefícios de
+loja, não uma frase sobre produção; a página de FAQ não devolve texto por `curl`. Antes de
+publicar: confirmar numa ficha de produto e decidir a abrangência. Categoria `calcado`.
+
+## 8. A Fábrica dos Chapéus — fraco, fica em lead
+
+Submetida em 2026-12-10 (a mais recente). Chapéus, boinas, bonés e panamas, com
+`/registo-de-revendedor` (o que sugere fabricação própria). Mas **todas as 11 ocorrências
+de "Portugal" no site são palavras-chave de SEO** ("fabricante de chapeus, comprar chapeus
+Portugal, chapéus portugueses…"), repetidas no `meta keywords` de todas as páginas; nem a
+FAQ nem a home têm uma frase de produção. Falta prova.
+
+Passo seguinte: ler o site no navegador (é estático mas com páginas fora do sitemap) ou
+perguntar por mensagem onde produzem, com a categoria `acessorios` / `chapeus` reservada.
+
+## 9. Batil — fraco, fica em lead
+
+Tesouras, marca de uma empresa familiar dos anos 60; a empresa é **Serafim Fertuzinhos,
+S.A.** (também Carpatools), Rua de Pinheiro 437, S. Clemente de Sande, Guimarães
+(https://batiltesouras.com/contactos). Identidade portuguesa forte:
+
+- https://batiltesouras.com/ — "A marca BATIL tem origem numa empresa familiar fundada nos
+  anos 60 do século XX. As tesouras Batil tornaram-se num **produto de referência
+  português**. A 'Tesoura Portuguesa' está atualmente presente em vários pontos do globo";
+  hashtag `#atesouraportuguesa`.
+
+Nada disto diz onde são **fabricadas** — "produto de referência português" não é prova de
+produção. `/a-marca` não devolve texto por `curl`; o `carpatools.com` tem o mesmo discurso
+de marca e a mesma hashtag, também sem frase de fabrico. Passo seguinte: navegador na
+`/a-marca` e nos catálogos PDF, ou mensagem à empresa. Categoria `casa-e-decoracao` /
+`cutelaria-e-mesa` (a discussão de tesouras de penteado/têxtil fica para o maintainer).
+
+## 10. Primal Path — fraco, fica em lead
+
+Comida e sabonetes "primal" (pemican, sebo bovino), com origem de matéria-prima
+portuguesa declarada — "Carne desidratada e gordura bovina purificada de pastagem
+**alentejana DOP**" e "Fabricado e curado em pequenos lotes" (sem país). A página "sobre"
+é narrativa e não afirma produção em Portugal. Origem de ingredientes ≠ local de fabrico, e
+é o critério que falha.
+
+## 11. Quase Quase — fraco, fica em lead
+
+Cozinha/produção alimentar com entregas. O site não tem nenhuma frase de produção em
+Portugal; as ocorrências de "Portugal" são de envios e de histórias da equipa. Sem prova
+no site, não entra.
+
+## 12. Moodbags — fraco, sem site próprio
+
+Só Instagram (`@moodbags_pt`), bio: "Bolsas feitas à mão na Ilha da Madeira. Peças criadas
+devagar, em pequenas quantidades. Site em construção • disponíveis por mensagem". A
+alegação é boa (feitas à mão na Madeira) mas vive numa bio de rede social, e as regras
+pedem um site oficial ou, no mínimo, prova confirmável. Fica em lead; a Madeira seria a
+primeira marca da região — vale o contacto.
+
+## 13. Celeris — revisita, continua fraco por causa da terra
+
+Já investigado em `research-2026-10-24.md`: catálogo com itens Celeris e Matties, carteiras
+oficiais de Benfica/Sporting/Porto sem origem e chinelos de Serra da Estrela
+"fabricado por unidades produtivas em Portugal" → abrangência `parcial`, local deixado
+vazio porque só diz "Norte de Portugal".
+
+A pesquisa de hoje acrescenta o morada da empresa no rodapé de
+https://celerisworld.com/ — "Celeris International Sales Department, Rua de Roriz, 71,
+Fareja — **Fafe** — Portugal". Fafe é uma terra de calçado e couro; se a empresa
+confirmar que a produção é lá, entra com `location` = Fafe. A morada comercial sozinha não
+prova produção.
+
+## 14. Alfabrent — fora de âmbito
+
+Postos de combustível e distribuição de combustíveis a granel (Guimarães, Moreira de
+Cónegos, Silvares, Santo Tirso, Mondim de Basto, Amareleja, Safara), inscrita no INPI. Não
+há linha de produtos fabricados em Portugal — é distribuição de combustível. Resposta
+tipo a quem submeteu: o catálogo lista produtos, não serviços.
+
+## 15. BananaSplit — fora de âmbito
+
+`bananasplit.net` é uma aplicação (páginas `/agents/`, `/ai/`, `/pt-br/`, widgets iOS,
+Apple Pay). O "BananaSplit is made in Portugal" citado por quem submeteu refere-se ao
+software. Fora do âmbito de marcas de produto.
+
+---
+
+## Próximos passos sugeridos
+
+1. Rascunhos a criar já: **Estelita Mendonça**, **SMTHNG**, **Portside**,
+   **Marshmellow Fabrics** (com o âmbito por amostrar), **Animalzan** (parcial) e
+   **Seajure** (depois de confirmar numa ficha de produto).
+2. Decisão do maintainer: **categoria para lãs e materiais de tricô** (Retrosaria Rosa
+   Pomar está parada à espera dela).
+3. Contactos a fazer (uma mensagem cada): A Fábrica dos Chapéus, Batil/Serafim
+   Fertuzinhos, Moodbags, Celeris (terra de produção) e Primal Path.
+4. Respostas automáticas possíveis: Alfabrent e BananaSplit — fora de âmbito.
