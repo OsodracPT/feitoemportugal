@@ -95,7 +95,6 @@
     "addedOn": "Adicionada em {date}",
     "updatedOn": "Atualizada em {date}",
     "logoOf": "Logótipo de {name}",
-    "details": "Ficha",
     "founded": "Fundada em",
     "products": "Produtos",
     "howWeKnow": "Como sabemos que é feito em Portugal",
@@ -392,7 +391,7 @@
       },
       "criteria": {
         "title": "Que marcas entram",
-        "body": "Uma marca entra quando o próprio site diz que os produtos são feitos em Portugal. Ser uma marca portuguesa não chega, nem ter os produtos desenhados cá. Uma marca estrangeira entra quando a maior parte do que vende é feita em Portugal. Quando só uma parte é feita cá, a ficha diz qual."
+        "body": "Uma marca entra quando o próprio site diz que os produtos são feitos em Portugal. Ser uma marca portuguesa não chega, nem ter os produtos desenhados cá. Uma marca estrangeira entra quando a maior parte do que vende é feita em Portugal. Quando só uma parte é feita cá, a página da marca diz qual."
       },
       "check": {
         "title": "Como verificamos",
@@ -404,7 +403,7 @@
       },
       "contribute": {
         "title": "Como ajudar",
-        "body": "Podes sugerir uma marca, corrigir uma ficha ou pedir a verificação da tua marca pelo formulário aqui no site. Se preferires o GitHub, os modelos de issue continuam lá, com o trabalho à vista de todos."
+        "body": "Podes sugerir uma marca, corrigir dados desatualizados ou pedir a verificação da tua marca pelo formulário aqui no site. Se preferires o GitHub, os modelos de issue continuam lá, com o trabalho à vista de todos."
       },
       "data": {
         "title": "Dados e licenças",
@@ -412,7 +411,7 @@
       },
       "images": {
         "title": "Logótipos e fotografias",
-        "body": "Os logótipos e as fotografias pertencem às marcas e não fazem parte dos dados abertos: não estão sob CC BY 4.0 e a API não os inclui. Usamos o logótipo que a marca mostra no próprio site e, de preferência, fotografias que a marca disponibiliza para a imprensa ou nos envia. Quando não as há, mostramos até três fotografias de produtos da loja online da própria marca, com o crédito à marca, para que vejas o que faz antes de saíres para o site dela; as fotografias da marca substituem-nas assim que chegam. Guardamos cada imagem no nosso servidor, por isso abrir uma ficha não envia pedidos ao site da marca. Se és da marca e queres trocar ou retirar uma imagem, diz-nos pelo formulário de correção."
+        "body": "Os logótipos e as fotografias pertencem às marcas e não fazem parte dos dados abertos: não estão sob CC BY 4.0 e a API não os inclui. Usamos o logótipo que a marca mostra no próprio site e, de preferência, fotografias que a marca disponibiliza para a imprensa ou nos envia. Quando não as há, mostramos até três fotografias de produtos da loja online da própria marca, com o crédito à marca, para que vejas o que faz antes de saíres para o site dela; as fotografias da marca substituem-nas assim que chegam. Guardamos cada imagem no nosso servidor, por isso abrir a nossa página não envia pedidos ao site da marca. Se és da marca e queres trocar ou retirar uma imagem, diz-nos pelo formulário de correção."
       },
       "privacy": {
         "title": "Privacidade",
@@ -440,7 +439,7 @@
       },
       "evidence": {
         "title": "Que provas aceitamos",
-        "body": "Uma visita à fábrica ou à oficina, um certificado ou registo oficial, fotografias da produção ou o contacto direto com o fabricante. Na ficha da marca fica a data da confirmação. Os documentos com dados pessoais nunca são publicados."
+        "body": "Uma visita à fábrica ou ao atelier, um certificado ou registo oficial, fotografias da produção ou o contacto direto com o fabricante. Na página da marca fica a data da confirmação. Os documentos com dados pessoais nunca são publicados."
       },
       "process": {
         "title": "Como pedir o selo",
@@ -542,7 +541,7 @@
     },
     "correction": {
       "title": "Corrigir uma marca",
-      "intro": "Algo errado ou desatualizado numa ficha? Diz-nos o quê.",
+      "intro": "Algo errado ou desatualizado numa marca? Diz-nos o quê.",
       "brand": "Marca",
       "brandHelp": "O nome da marca, ou o endereço da página dela aqui.",
       "details": "O que deve mudar",
@@ -553,7 +552,7 @@
       "title": "Pedir o selo de verificação",
       "intro": "O selo diz que alguém do projeto confirmou, por um meio independente do site da marca, que a produção é em Portugal. Não se paga e não se compra.",
       "brand": "Marca",
-      "brandHelp": "O endereço da ficha, se a marca já estiver listada.",
+      "brandHelp": "O endereço da página da marca, se já estiver listada.",
       "details": "Como podemos confirmar?",
       "detailsHelp": "Não publiques aqui documentos com dados pessoais; diz-nos que os tens e combinamos outra via.",
       "confirm": "A marca é minha ou trabalho nela."

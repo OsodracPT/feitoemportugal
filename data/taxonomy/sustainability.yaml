@@ -1,6 +1,6 @@
 # Práticas e certificações reconhecidas.
 # Uma prática é uma declaração da marca; uma certificação exige `proof_url`
-# na ficha da marca e é verificada pelos maintainers.
+# na página da marca e é verificada pelos maintainers.
 
 practices:
   - id: materiais-reciclados
@@ -46,7 +46,7 @@ practices:
   - id: transparencia-fornecedores
     label: { pt: Transparência na cadeia, en: Supply chain transparency }
     description:
-      pt: Publica quem são as fábricas e oficinas que produzem os seus produtos.
+      pt: Publica quem são as fábricas que produzem os seus produtos.
       en: Publishes the factories and workshops that make its products.
 
 certifications:

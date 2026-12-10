@@ -52,7 +52,7 @@ if (!result.ok) {
   writeFileSync(
     messageFile,
     [
-      'Não foi possível criar a ficha a partir desta sugestão. / This suggestion could not be turned into a brand file.',
+      'Não foi possível criar a página da marca a partir desta sugestão. / This suggestion could not be turned into a brand file.',
       '',
       ...result.errors.map((error) => `- ${error}`),
       '',

@@ -104,6 +104,14 @@ factories and their towns instead. Do not describe the research process in a bra
 file either (`o catálogo não foi varrido na totalidade`); that belongs in the report.
 If the maintainer reads a sentence and hears a language model, rewrite it.
 
+**European Portuguese, never Brazilian.** The maintainer rejects `ficha` and `oficina`.
+Say `página` or `página de produto` instead of `ficha`, and `fábrica`, `confeção` or
+`atelier` instead of `oficina` — `confeções` is the word for garment workshops in the
+north, `fábricas` for footwear and most else. `pnpm validate` warns on both words in a
+description. They are gone from the site copy, the taxonomy and every brand file, so keep
+them out of new text too; the one place they may survive is a verbatim quote of a brand's
+own page.
+
 ### 3.3 Classification
 
 | Field | Required | Source of valid values |

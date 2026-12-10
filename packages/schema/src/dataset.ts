@@ -26,6 +26,13 @@ const warning = (file: string, path: string, message: string): Issue => ({
   message,
 });
 
+// Words the maintainer reads as Brazilian rather than European Portuguese, with the
+// word to use instead. Whole-word and case-insensitive; a warning, never an error.
+const PT_BR_WORDS: Array<[RegExp, string]> = [
+  [/\bfichas?\b/i, 'use "página" or "página de produto"'],
+  [/\boficinas?\b/i, 'use "fábrica", "confeção" or "atelier"'],
+];
+
 /**
  * Cross-file checks that a per-entry schema cannot express: every id a brand
  * points at has to exist in the taxonomy, and a municipality has to belong to
@@ -135,7 +142,8 @@ export function checkBrandReferences(brand: Brand, taxonomy: Taxonomy, file: str
   // the maintainer has rejected; a dash anywhere is a cheap proxy for it.
   for (const lang of ['pt', 'en'] as const) {
     const text = brand.description[lang];
-    if (text && /[–—]/.test(text)) {
+    if (!text) continue;
+    if (/[–—]/.test(text)) {
       issues.push(
         warning(
           file,
@@ -144,6 +152,19 @@ export function checkBrandReferences(brand: Brand, taxonomy: Taxonomy, file: str
             'comma-only sentence, see docs/collecting-brand-data.md §3.2',
         ),
       );
+    }
+    for (const [word, fix] of PT_BR_WORDS) {
+      const found = text.match(word);
+      if (found) {
+        issues.push(
+          warning(
+            file,
+            `description.${lang}`,
+            `${file} description.${lang} uses "${found[0]}" which reads as Brazilian; ${fix}, ` +
+              'see docs/collecting-brand-data.md §3.2',
+          ),
+        );
+      }
     }
   }
 

@@ -68,7 +68,7 @@
 - id: feito-a-mao
   label: { pt: Feito à mão, en: Handmade }
   synonyms:
-    pt: [artesanal, à mão, feito a mao, oficina]
+    pt: [artesanal, à mão, feito a mao]
     en: [handmade, handcrafted, artisanal, workshop]
 - id: tecido-em-tear
   label: { pt: Tecido em tear, en: Loom woven }

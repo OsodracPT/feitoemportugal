@@ -155,6 +155,26 @@ describe('checkBrandReferences', () => {
     );
     expect(plain).toEqual([]);
   });
+
+  it('warns on words that read as Brazilian, and names the replacement', () => {
+    const issues = checkBrandReferences(
+      brand({
+        description: {
+          pt: 'Camisaria cosida numa oficina do norte; a ficha declara a origem.',
+          en: 'Shirting sewn in a northern workshop.',
+        },
+      }),
+      taxonomy,
+      'f.yaml',
+    );
+    expect(errors(issues)).toEqual([]);
+    expect(issues.filter((i) => i.level === 'warning').map((i) => i.message)).toEqual([
+      'f.yaml description.pt uses "ficha" which reads as Brazilian; use "página" or '
+        + '"página de produto", see docs/collecting-brand-data.md §3.2',
+      'f.yaml description.pt uses "oficina" which reads as Brazilian; use "fábrica", '
+        + '"confeção" or "atelier", see docs/collecting-brand-data.md §3.2',
+    ]);
+  });
 });
 
 describe('validateDataset', () => {
