@@ -1,5 +1,5 @@
 slug: rust-and-may
-status: draft
+status: published
 name: Rust & May
 alt_names: [Rust and May]
 description:
@@ -13,7 +13,7 @@ description:
     the brand was started in Porto by Joana Dias.
 website: https://rustandmay.com
 category: moda-e-vestuario
-tags: [algodao]
+tags: [algodao, contemporaneo, personalizavel, unissexo, crianca, presente]
 products: [t-shirts, camisolas, meias, bones, roupa-de-crianca]
 # Portugal Têxtil (2016-06-28) says the brand started at the end of 2015; Sapo / The
 # Glitter Dream (2026-11-07) says it was born in Porto in 2016. 2015 is the earlier,
@@ -24,6 +24,15 @@ founded: 2015
 # to confirm production by email. Evidence in docs/leads/research-2026-12-10b.md §16.
 production:
   scope: total
+  notes:
+    pt: >-
+      As fichas de produto dizem Made in Portugal e a imprensa descreve produção
+      totalmente portuguesa, mas a marca não indica onde fica a fábrica e falta
+      confirmação por email da própria marca.
+    en: >-
+      Product pages say Made in Portugal and press reports describe fully
+      Portuguese production, but the brand does not disclose where the factory
+      is and the brand's own confirmation by email is still pending.
 # Registered office of Joana Dias Oliveira – Design, Unipessoal, Lda (Terms page),
 # not the place of production.
 location:
@@ -31,6 +40,10 @@ location:
   municipality: porto
 # T-shirt 28 €, sweatshirt 59.90 €, socks 15 €: level 2 against the t-shirts bands.
 price_range: 2
+typical_price:
+  product: t-shirts
+  eur: 28
+  checked: 2026-12-10
 where_to_buy:
   online_store: https://rustandmay.com
   # Online only. NiT reported a small Porto showroom in 2017; it is historical and not
@@ -40,6 +53,18 @@ social:
   facebook: rustandmay
 verification:
   verified: false
+  # Independentes da marca; duas ou mais elevam a ficha para o nível Com fontes.
+  # A fábrica continua por confirmar, por isso verified fica a false.
+  sources:
+    - url: https://www.timeout.pt/lisboa/pt/compras/do-sofa-para-a-rua-marcas-portuguesas-com-loungewear
+      publisher: Time Out Lisboa
+      date: 2021-01-11
+    - url: https://www.e-konomista.pt/moda-lojas-online-portuguesas/
+      publisher: E-konomista
+      date: 2020-03-30
+    - url: https://sapo.pt/artigo/glitter-brands-7-marcas-portuguesas-que-estao-no-nosso-radar-6aef1726ecae781d7384bf81
+      publisher: Sapo, The Glitter Dream
+      date: 2026-11-07
 meta:
   added: 2026-12-10
   updated: 2026-12-10
