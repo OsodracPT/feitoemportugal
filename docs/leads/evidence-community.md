@@ -53,6 +53,15 @@ against the page before merging. Quotes live here, never in the brand file.
   2026. No new documentary source came out of the conversation; the two existing
   sources above stay as the written record.
 
+- `sanvt`, `organique-studio`, `edmmond`, `colorful-standard`, 2026-12-10: the
+  maintainer rejected the SANVT description as machine-written ("This is pure ai
+  slop") and the rule was written into `docs/collecting-brand-data.md` §3.2: one flat
+  comma-only sentence, facts a card still shows after truncating, no em-dash
+  appositions, no commentary on how a brand communicates, no research-process
+  sentences in brand files. Four descriptions rewritten to that shape; the dropped
+  Colorful Standard quotes ("from stitch to shipment", 50 km radius) are already in
+  the `colorful-standard` row above and in its `production.notes`.
+
 - `sanvt`, `organique-studio`, `edmmond`, 2026-12-10: published (`status:
   published`) on the maintainer's word after the 2026-12-10 batch report. All
   three stay at level 2 (`verification.verified: false`): the record is the

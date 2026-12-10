@@ -4,16 +4,12 @@ name: Colorful Standard
 alt_names: [CS, RTG Textiles]
 description:
   pt: >-
-    Básicos de algodão orgânico em mais de trinta cores — t-shirts, camisolas de
-    malha, calças de fato de treino, roupa interior e gorros, todos tingidos em peça e
-    sem logótipos. A marca dinamarquesa montou a própria fábrica em Manhente, Barcelos,
-    e diz controlar tudo "do ponto à expedição", com fornecedores locais num raio de
-    cinquenta quilómetros.
+    Básicos de algodão orgânico em mais de trinta cores, tingidos em peça e sem
+    logótipos, costurados na fábrica que a marca dinamarquesa montou em Manhente,
+    Barcelos.
   en: >-
-    Organic cotton basics in more than thirty colours — tees, knitted sweaters,
-    sweatpants, underwear and beanies, all garment-dyed and logo-free. The Danish brand
-    set up its own factory in Manhente, Barcelos, and says it controls everything "from
-    stitch to shipment", with local suppliers inside a fifty kilometre radius.
+    Organic cotton basics in more than thirty colours, garment-dyed and logo-free, sewn
+    at the factory the Danish brand built in Manhente, Barcelos.
 website: https://colorfulstandard.com
 category: moda-e-vestuario
 # Sem subcategoria: as opções dividem-se por mulher/homem e a linha é unissexo.
@@ -55,5 +51,5 @@ verification:
   verified: false
 meta:
   added: 2026-12-07
-  updated: 2026-12-08
+  updated: 2026-12-10
   source: web-form

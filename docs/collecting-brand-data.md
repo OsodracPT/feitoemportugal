@@ -95,6 +95,15 @@ and the meta description at 155.
 Do not open with the brand name (it is already the heading), do not use
 superlatives, and do not promise things you have not verified.
 
+**One flat sentence, no dashes.** Most published descriptions are a single sentence of
+90 to 160 characters, commas only, and the facts a card can still show after
+truncating at ~110 come first. Do not stack an apposition between em-dashes
+(`Básicos de algodão — t-shirts, chinos — de uma marca de…`). Do not comment on how
+the brand communicates (`fábricas que a própria apresenta uma a uma`); name the
+factories and their towns instead. Do not describe the research process in a brand
+file either (`o catálogo não foi varrido na totalidade`); that belongs in the report.
+If the maintainer reads a sentence and hears a language model, rewrite it.
+
 ### 3.3 Classification
 
 | Field | Required | Source of valid values |

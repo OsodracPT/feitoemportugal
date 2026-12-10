@@ -4,11 +4,11 @@ name: Edmmond
 alt_names: [EDMMOND]
 description:
   pt: >-
-    T-shirts, camisolas de treino e calças de algodão biológico, com desenho limpo e
-    cortes largos, de uma marca de Madrid que publica origem Portugal em cada ficha.
+    T-shirts, camisolas de treino e calças de algodão biológico de cortes largos, de uma
+    marca de Madrid que indica origem Portugal em cada ficha.
   en: >-
-    Organic cotton T-shirts, sweatshirts and trousers with clean drawing and roomy cuts,
-    from a Madrid label that lists a Portuguese origin on every product page.
+    Organic cotton T-shirts, sweatshirts and trousers in roomy cuts, from a Madrid label
+    that lists a Portuguese origin on every product page.
 website: https://edmmond.com
 category: moda-e-vestuario
 subcategory: roupa-homem
@@ -18,16 +18,13 @@ production:
   scope: parcial
   notes:
     pt: >-
-      Todas as fichas consultadas indicam origem Portugal no bloco "Fabrics and origin"
-      (t-shirts, camisolas de treino, calças), algumas dizendo "made in Portugal" na
-      descrição. Não
-      há página da marca sobre onde produz nem percentagem por linha, e o catálogo não foi
-      varrido na totalidade — por isso o âmbito fica por confirmar como total.
+      As fichas de t-shirts, camisolas de treino e calças indicam origem Portugal no
+      bloco "Fabrics and origin", algumas dizendo "made in Portugal". A marca não publica
+      onde produz nem percentagens por linha, e o sortido inteiro não foi confirmado.
     en: >-
       Every product page consulted states a Portuguese origin in its "Fabrics and origin"
-      block (T-shirts, sweatshirts, trousers), some also saying "made in Portugal" in the
-      copy. The brand publishes no page about where it produces and no share by line, and
-      the catalogue was not swept in full — so the scope still needs confirming as total.
+      block, some also saying "made in Portugal". The brand publishes no production site
+      and no share by line, and the full range is unconfirmed.
 price_range: 2
 typical_price:
   product: t-shirts
