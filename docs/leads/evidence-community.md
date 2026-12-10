@@ -52,3 +52,10 @@ against the page before merging. Quotes live here, never in the brand file.
   maintainer after speaking directly with the owners of the brand in November
   2026. No new documentary source came out of the conversation; the two existing
   sources above stay as the written record.
+
+- `sanvt`, `organique-studio`, `edmmond`, 2026-12-10: published (`status:
+  published`) on the maintainer's word after the 2026-12-10 batch report. All
+  three stay at level 2 (`verification.verified: false`): the record is the
+  brand's own product pages and, for SANVT, its factory-by-factory page. None
+  has a `location` — none publishes a municipality, and SANVT and Edmmond are
+  foreign labels listed on production, not origin.
