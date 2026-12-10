@@ -131,6 +131,22 @@ export function checkBrandReferences(brand: Brand, taxonomy: Taxonomy, file: str
     issues.push(warning(file, 'description.en', 'English description is recommended'));
   }
 
+  // An apposition stacked between dashes is the clearest tell of machine prose
+  // the maintainer has rejected; a dash anywhere is a cheap proxy for it.
+  for (const lang of ['pt', 'en'] as const) {
+    const text = brand.description[lang];
+    if (text && /[–—]/.test(text)) {
+      issues.push(
+        warning(
+          file,
+          `description.${lang}`,
+          `${file} description.${lang} contains an em- or en-dash; rewrite as one flat ` +
+            'comma-only sentence, see docs/collecting-brand-data.md §3.2',
+        ),
+      );
+    }
+  }
+
   if (!brand.media?.logo) {
     issues.push(warning(file, 'media.logo', 'no logo set — the brand card falls back to initials'));
   }

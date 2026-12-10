@@ -119,6 +119,42 @@ describe('checkBrandReferences', () => {
       'media.logo',
     ]);
   });
+
+  it('warns, never errors, on a dash in a description', () => {
+    const dashed = checkBrandReferences(
+      brand({
+        description: {
+          pt: 'Básicos de algodão — t-shirts, camisolas e pólos — de uma marca de Munique.',
+          en: 'Cotton basics, t-shirts and polos, from a Munich brand.',
+        },
+      }),
+      taxonomy,
+      'f.yaml',
+    );
+    expect(errors(dashed)).toEqual([]);
+    expect(dashed.filter((i) => i.level === 'warning')).toEqual([
+      {
+        level: 'warning',
+        file: 'f.yaml',
+        path: 'description.pt',
+        message:
+          'f.yaml description.pt contains an em- or en-dash; rewrite as one flat ' +
+          'comma-only sentence, see docs/collecting-brand-data.md §3.2',
+      },
+    ]);
+
+    const plain = checkBrandReferences(
+      brand({
+        description: {
+          pt: 'Básicos de algodão, t-shirts e pólos, de uma marca de Munique.',
+          en: 'Cotton basics, t-shirts and polos, from a Munich brand.',
+        },
+      }),
+      taxonomy,
+      'f.yaml',
+    );
+    expect(plain).toEqual([]);
+  });
 });
 
 describe('validateDataset', () => {
