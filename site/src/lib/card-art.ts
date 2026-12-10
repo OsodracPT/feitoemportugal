@@ -46,6 +46,8 @@ export const CATEGORY_TILES: Record<string, Tile> = {
   'papelaria-e-livros': 'papelaria',
   tecnologia: 'tecnologia',
   animais: 'animais',
+  // No yarn tile yet: borrows the woven textiles tile until one is drawn.
+  'las-e-fios': 'texteis',
 };
 
 export const categoryTile = (category: string): Tile => CATEGORY_TILES[category] ?? 'ceramica';

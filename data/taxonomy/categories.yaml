@@ -836,3 +836,30 @@
     - id: alimentacao-animal
       label: { pt: Alimentação, en: Food }
       slug: { pt: alimentacao, en: food }
+
+- id: las-e-fios
+  label: { pt: Lãs e fios, en: Wools and yarns }
+  slug: { pt: las-e-fios, en: wools-and-yarns }
+  synonyms:
+    pt: [lã, lãs, fio, fios, novelo, novelos, meadas, tricô, tricot, croché, retrosaria]
+    en: [yarn, wool, skein, skeins, knitting, crochet, haberdashery]
+  intro:
+    pt: >-
+      Meadas e fios para tricô e croché, de lã, algodão, linho ou misturas, e
+      artigos de retrosaria, fiados ou feitos em Portugal por marcas que produzem o
+      que vendem. Uma loja que revende cones de terceiros sem produção própria não
+      entra nesta categoria.
+    en: >-
+      Skeins and yarns for knitting and crochet, in wool, cotton, linen or blends,
+      and haberdashery, spun or made in Portugal by brands that produce what they
+      sell. A shop that resells third-party cones without its own production does
+      not belong here.
+  price_levels:
+    - level: 1
+      label: { pt: "até 8 €", en: "under €8" }
+    - level: 2
+      label: { pt: "8 € a 15 €", en: "€8 to €15" }
+    - level: 3
+      label: { pt: "15 € a 30 €", en: "€15 to €30" }
+    - level: 4
+      label: { pt: "acima de 30 €", en: "over €30" }

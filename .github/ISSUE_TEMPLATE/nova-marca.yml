@@ -83,6 +83,7 @@ body:
         - Papelaria e livros / Stationery and books (papelaria-e-livros)
         - Tecnologia / Technology (tecnologia)
         - Animais / Pets (animais)
+        - Lãs e fios / Wools and yarns (las-e-fios)
     validations:
       required: true
 
