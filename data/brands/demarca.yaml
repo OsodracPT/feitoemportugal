@@ -1,0 +1,26 @@
+slug: demarca
+status: draft
+name: DEMARCA
+description:
+  pt: >-
+    A DEMARCA é uma marca de joalharia portuguesa com raízes numa oficina familiar no
+    Porto. Cria brincos, colares, pulseiras e anéis em prata 925, com formas simples e
+    detalhes que se destacam no dia a dia. As joias são feitas em Portugal e exploram
+    uma linguagem contemporânea com referências intemporais.
+  en: >-
+    DEMARCA is a Portuguese jewellery brand with roots in a family goldsmith’s workshop
+    in Porto. Its collection includes 925 silver earrings, necklaces, bracelets and
+    rings, combining simple shapes with distinctive details. Made in Portugal, the
+    pieces bring a contemporary approach to timeless jewellery.
+website: https://demarca.pt
+category: joalharia
+production:
+  scope: total
+social:
+  instagram: demarca.pt
+verification:
+  verified: false
+meta:
+  added: 2026-12-14
+  updated: 2026-12-14
+  source: web-form
