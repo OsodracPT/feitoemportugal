@@ -1,0 +1,25 @@
+slug: interdesign
+status: draft
+name: Interdesign
+description:
+  pt: >-
+    A Interdesign é uma marca portuguesa de mobiliário e design de interiores. Na sua
+    fábrica em Lordelo, Paredes, produz cozinhas, roupeiros, closets e mobiliário de
+    casa de banho por medida.
+website: https://interdesign.com.pt/pt/
+category: mobiliario
+production:
+  scope: parcial
+  notes:
+    pt: >-
+      A submissão refere-se ao mobiliário por medida fabricado em Lordelo: cozinhas,
+      roupeiros, closets e mobiliário de casa de banho. Não abrange todo o catálogo.
+location:
+  district: porto
+  municipality: paredes
+verification:
+  verified: false
+meta:
+  added: 2026-12-16
+  updated: 2026-12-16
+  source: web-form

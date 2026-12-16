@@ -68,3 +68,4 @@ against the page before merging. Quotes live here, never in the brand file.
   brand's own product pages and, for SANVT, its factory-by-factory page. None
   has a `location` — none publishes a municipality, and SANVT and Edmmond are
   foreign labels listed on production, not origin.
+| `interdesign` | web form | — | "" | the brand |
