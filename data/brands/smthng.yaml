@@ -1,0 +1,28 @@
+slug: smthng
+status: published
+name: SMTHNG
+alt_names: [Something]
+description:
+  pt: >-
+    Velas aromáticas feitas à mão em pequenos lotes por um estúdio do Porto, à venda no
+    site da marca e em lojas parceiras.
+  en: >-
+    Scented candles made by hand in small batches by a Porto studio, sold on the
+    brand's site and through stockists.
+website: https://smthng.store
+category: casa-e-decoracao
+subcategory: velas-e-aromas
+tags: [feito-a-mao, pequena-serie]
+products: [velas]
+production:
+  scope: total
+location:
+  district: porto
+where_to_buy:
+  online_store: https://smthng.store
+verification:
+  verified: false
+meta:
+  added: 2026-12-17
+  updated: 2026-12-17
+  source: web-form

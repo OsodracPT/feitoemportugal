@@ -1,0 +1,30 @@
+slug: tuas-studio
+status: published
+name: TUAS Studio
+alt_names: [TUAS]
+description:
+  pt: >-
+    Sabrinas de pele de cordeiro cortadas, cosidas e acabadas à mão em pequenos lotes,
+    num atelier do norte de Portugal criado por duas fundadoras.
+  en: >-
+    Lambskin ballet flats cut, stitched and finished by hand in small batches at a
+    workshop in northern Portugal set up by two founders.
+website: https://www.tuas-studio.com
+category: calcado
+subcategory: sapatos-mulher
+tags: [pele, feito-a-mao, pequena-serie]
+products: [sabrinas]
+production:
+  scope: total
+where_to_buy:
+  online_store: https://www.tuas-studio.com
+  physical_stores:
+    - name: A Praça Concept Store
+      city: Lisboa
+      address: Rua de São Paulo 86, Lisboa
+verification:
+  verified: false
+meta:
+  added: 2026-12-17
+  updated: 2026-12-17
+  source: web-form

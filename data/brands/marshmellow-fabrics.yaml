@@ -1,0 +1,26 @@
+slug: marshmellow-fabrics
+status: published
+name: Marshmellow Fabrics
+alt_names: [Marshmellow]
+description:
+  pt: >-
+    Roupa de cama e toalhas de algodão tecidas em Portugal, com o percal da tecelagem
+    Lintexport e toalhas de felpo de algodão orgânico.
+  en: >-
+    Cotton bedding and towels woven in Portugal, with percale from the Lintexport mill
+    and organic cotton terry towels.
+website: https://marshmellowfabrics.com
+category: texteis-lar
+subcategory: roupa-de-cama
+tags: [algodao, tecido-em-tear]
+products: [toalhas]
+production:
+  scope: total
+where_to_buy:
+  online_store: https://marshmellowfabrics.com
+verification:
+  verified: false
+meta:
+  added: 2026-12-17
+  updated: 2026-12-17
+  source: web-form

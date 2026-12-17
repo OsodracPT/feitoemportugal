@@ -1,0 +1,33 @@
+slug: interdesign
+status: published
+name: Interdesign
+description:
+  pt: >-
+    Sofás e mobiliário por medida feitos pela produção própria da marca, que abriu uma
+    nova fábrica em Lordelo, Paredes, e vende em lojas próprias e online.
+  en: >-
+    Sofas and made to measure furniture built in the brand's own production, which has
+    opened a new factory in Lordelo, Paredes, and sells in its own shops and online.
+website: https://interdesign.com.pt
+category: mobiliario
+subcategory: sofas-e-estofos
+production:
+  scope: parcial
+  notes:
+    pt: >-
+      O mobiliário sai da produção própria da marca em Portugal. Os candeeiros e os
+      acessórios de decoração não indicam origem.
+    en: >-
+      The furniture comes from the brand's own production in Portugal. The lamps and
+      decorative accessories do not state where they are made.
+location:
+  district: porto
+  municipality: paredes
+where_to_buy:
+  online_store: https://interdesign.com.pt
+verification:
+  verified: false
+meta:
+  added: 2026-12-17
+  updated: 2026-12-17
+  source: web-form

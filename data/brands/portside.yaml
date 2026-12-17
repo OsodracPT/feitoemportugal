@@ -1,0 +1,26 @@
+slug: portside
+status: published
+name: Portside
+description:
+  pt: >-
+    Sapatos de vela e casuais para homem e senhora produzidos em Portugal, vendidos
+    online por uma marca que também repara e renova os seus próprios pares.
+  en: >-
+    Boat shoes and casual shoes for men and women made in Portugal, sold online by a
+    brand that also repairs and refurbishes its own pairs.
+website: https://www.portsideshoes.com
+category: calcado
+subcategory: sapatos-homem
+products: [sapatos]
+production:
+  scope: total
+where_to_buy:
+  online_store: https://www.portsideshoes.com
+sustainability:
+  practices: [reparacao]
+verification:
+  verified: false
+meta:
+  added: 2026-12-17
+  updated: 2026-12-17
+  source: web-form

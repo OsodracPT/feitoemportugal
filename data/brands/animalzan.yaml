@@ -1,0 +1,32 @@
+slug: animalzan
+status: published
+name: Animalzan
+description:
+  pt: >-
+    Coleiras, trelas, camas e brinquedos para animais fabricados sobretudo no norte de
+    Portugal, com peças personalizáveis e linhas licenciadas de clubes de futebol.
+  en: >-
+    Collars, leads, beds and toys for pets made mostly in northern Portugal, with
+    personalised pieces and licensed football club lines.
+website: https://www.animalzan.com
+category: animais
+subcategory: trelas-e-coleiras
+tags: [personalizavel]
+products: [coleiras, trelas]
+production:
+  scope: parcial
+  notes:
+    pt: >-
+      A marca diz que os seus produtos são fabricados sobretudo no norte de Portugal. Os
+      artigos licenciados de clubes e de personagens não indicam origem.
+    en: >-
+      The brand says its products are made mostly in northern Portugal. The licensed
+      club and character items do not state where they are made.
+where_to_buy:
+  online_store: https://www.animalzan.com
+verification:
+  verified: false
+meta:
+  added: 2026-12-17
+  updated: 2026-12-17
+  source: web-form

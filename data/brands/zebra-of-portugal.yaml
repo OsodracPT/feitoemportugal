@@ -1,0 +1,34 @@
+slug: zebra-of-portugal
+status: published
+name: Zebra of Portugal
+alt_names: [Zebra]
+description:
+  pt: >-
+    Fatos, blazers e calças de homem confecionados em Portugal com tecidos de lã
+    portugueses ou italianos, vendidos em duas lojas de Lisboa que também fazem fatos
+    por medida.
+  en: >-
+    Men's suits, blazers and trousers made in Portugal from Portuguese or Italian wool
+    cloth, sold in two Lisbon shops that also make suits to measure.
+website: https://www.zebraofportugal.com
+category: moda-e-vestuario
+subcategory: roupa-homem
+tags: [la, classico, producao-por-encomenda]
+products: [fatos, calcas]
+production:
+  scope: total
+where_to_buy:
+  online_store: https://www.zebraofportugal.com
+  physical_stores:
+    - name: Zebra of Portugal Artilharia Um
+      city: Lisboa
+      address: Rua Artilharia 1, 118B, 1070-015 Lisboa
+    - name: Zebra of Portugal 5 de Outubro
+      city: Lisboa
+      address: Avenida 5 de Outubro 95 A, 1050-051 Lisboa
+verification:
+  verified: false
+meta:
+  added: 2026-12-17
+  updated: 2026-12-17
+  source: maintainer

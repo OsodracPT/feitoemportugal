@@ -1,0 +1,23 @@
+slug: estelita-mendonca
+status: published
+name: Estelita Mendonça
+description:
+  pt: >-
+    Vestuário de autor desenhado no Porto e fabricado inteiramente em Portugal, com
+    peças feitas a partir de materiais reaproveitados.
+  en: >-
+    Designer clothing drawn up in Porto and made entirely in Portugal, including pieces
+    made from reused materials.
+website: https://estelitamendonca.com
+category: moda-e-vestuario
+tags: [upcycling, contemporaneo]
+production:
+  scope: total
+where_to_buy:
+  online_store: https://estelitamendonca.com
+verification:
+  verified: false
+meta:
+  added: 2026-12-17
+  updated: 2026-12-17
+  source: web-form

@@ -1,0 +1,27 @@
+slug: seajure
+status: published
+name: Seajure
+description:
+  pt: >-
+    Sapatos de vela e acessórios náuticos feitos à mão em Portugal por uma empresa com
+    sede em Lordelo, Guimarães.
+  en: >-
+    Boat shoes and nautical accessories handmade in Portugal by a company based in
+    Lordelo, Guimarães.
+website: https://www.seajure.com
+category: calcado
+tags: [feito-a-mao]
+products: [sapatos]
+production:
+  scope: total
+location:
+  district: braga
+  municipality: guimaraes
+where_to_buy:
+  online_store: https://www.seajure.com
+verification:
+  verified: false
+meta:
+  added: 2026-12-17
+  updated: 2026-12-17
+  source: web-form

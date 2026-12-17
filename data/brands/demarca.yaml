@@ -1,0 +1,25 @@
+slug: demarca
+status: published
+name: Demarca
+description:
+  pt: >-
+    Joias de prata 925, simples ou com banho de ródio ou de ouro, feitas em Portugal e
+    certificadas pela Imprensa Nacional-Casa da Moeda.
+  en: >-
+    Sterling silver jewellery, plain or plated with rhodium or gold, made in Portugal
+    and certified by the national mint and assay office (INCM).
+website: https://demarca.pt
+category: joalharia
+subcategory: prata
+tags: [metal]
+products: [joias]
+production:
+  scope: total
+where_to_buy:
+  online_store: https://demarca.pt
+verification:
+  verified: false
+meta:
+  added: 2026-12-17
+  updated: 2026-12-17
+  source: web-form

@@ -1,0 +1,55 @@
+slug: zolf
+status: published
+name: ZOLF
+description:
+  pt: >-
+    Roupa de homem feita em Portugal, de polos e malhas a ganga, camisas e fatos, de uma
+    marca do Minho com lojas próprias no norte e em Lisboa.
+  en: >-
+    Menswear made in Portugal, from polo shirts and knitwear to denim, shirts and suits,
+    by a Minho brand with its own shops in the north and in Lisbon.
+website: https://zolfshop.com
+category: moda-e-vestuario
+subcategory: roupa-homem
+tags: [malha, denim, classico]
+products: [polos, camisolas, jeans, camisas, fatos]
+production:
+  scope: parcial
+  notes:
+    pt: >-
+      O vestuário da marca, de polos e malhas a ganga, camisas e fatos, é feito em
+      Portugal. Os perfumes, cintos, colares e meias não indicam origem.
+    en: >-
+      The brand's clothing, from polo shirts and knitwear to denim, shirts and suits, is
+      made in Portugal. The perfumes, belts, necklaces and socks do not state where they
+      are made.
+where_to_buy:
+  online_store: https://zolfshop.com
+  physical_stores:
+    - name: ZOLF Guimarães
+      city: Guimarães
+      address: Rua de Santo António 84-88, Guimarães
+    - name: ZOLF Braga
+      city: Braga
+      address: Rua Dr. Justino Cruz 19, Loja 12, Braga
+    - name: ZOLF Lousada
+      city: Lousada
+      address: Avenida Dr. J. P. Freitas Silva Neto 278, Lousada
+    - name: ZOLF Porto
+      city: Porto
+      address: Rua de Sá da Bandeira 409, Porto
+    - name: ZOLF Vila do Conde
+      city: Vila do Conde
+      address: Rua 5 de Outubro 172, Vila do Conde
+    - name: ZOLF Penafiel
+      city: Penafiel
+      address: Avenida Sacadura Cabral 4, Penafiel
+    - name: ZOLF Lisboa
+      city: Lisboa
+      address: Avenida da República 48B, r/c D, Lisboa
+verification:
+  verified: false
+meta:
+  added: 2026-12-17
+  updated: 2026-12-17
+  source: maintainer

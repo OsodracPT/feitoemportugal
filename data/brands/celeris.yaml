@@ -1,0 +1,32 @@
+slug: celeris
+status: published
+name: Celeris
+description:
+  pt: >-
+    Botas de montar feitas por encomenda, à medida ou em modelos fixos, por um atelier
+    de botas de equitação fundado por um sapateiro no norte de Portugal.
+  en: >-
+    Riding boots made to order, bespoke or in set models, by an equestrian boot
+    workshop founded by a bootmaker in northern Portugal.
+website: https://celerisworld.com
+category: calcado
+subcategory: botas
+tags: [producao-por-encomenda]
+products: [botas]
+production:
+  scope: parcial
+  notes:
+    pt: >-
+      As botas de montar são feitas no atelier da marca, no norte de Portugal. As peças
+      de moda e os produtos de manutenção não indicam origem.
+    en: >-
+      The riding boots are made in the brand's workshop in northern Portugal. The fashion
+      pieces and care products do not state where they are made.
+where_to_buy:
+  online_store: https://celerisworld.com
+verification:
+  verified: false
+meta:
+  added: 2026-12-17
+  updated: 2026-12-17
+  source: web-form
