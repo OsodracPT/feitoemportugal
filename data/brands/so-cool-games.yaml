@@ -1,0 +1,25 @@
+slug: so-cool-games
+status: draft
+name: So COOL Games
+description:
+  pt: >-
+    Uma marca portuguesa de jogos educativos, brinquedos e atividades criativas para
+    crianças. Aprender e brincar é divertido!
+  en: >-
+    A Portuguese brand offering educational games, creative toys and fun activities for
+    children. Learning through play is fun!
+website: https://store.socoolgames.net/
+category: bebe-e-crianca
+production:
+  scope: total
+location:
+  district: lisboa
+  municipality: cascais
+social:
+  instagram: socoolgames
+verification:
+  verified: false
+meta:
+  added: 2026-12-17
+  updated: 2026-12-17
+  source: web-form
