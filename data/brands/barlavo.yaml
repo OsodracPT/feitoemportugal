@@ -1,0 +1,22 @@
+slug: barlavo
+status: draft
+name: BARLAVO
+description:
+  pt: >-
+    A BARLAVO faz roupa em Portugal, a começar por t-shirts de corte clássico e
+    oversized em algodão compacto de 215 g/m². As peças são produzidas com o parceiro de
+    fabrico LFG Têxteis e são confortáveis, elegantes e pensadas para durar.
+  en: >-
+    BARLAVO makes clothing in Portugal, starting with classic-fit and oversized T-shirts
+    in 215 g/m² compact cotton. The garments are produced with its manufacturing partner
+    LFG Têxteis and are comfortable, elegant and designed to last.
+website: https://barlavo.com/
+category: moda-e-vestuario
+production:
+  scope: total
+verification:
+  verified: false
+meta:
+  added: 2026-12-26
+  updated: 2026-12-26
+  source: web-form
