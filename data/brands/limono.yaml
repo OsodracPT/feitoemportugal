@@ -1,0 +1,27 @@
+slug: limono
+status: draft
+name: Limono
+description:
+  pt: >-
+    Meias ilustradas em algodão penteado, desenhadas em Aveiro e tricotadas em Portugal.
+    Os motivos são feitos em jacquard, com o desenho tecido na malha e não estampado.
+    Vendem-se em pares ou em caixas de três.
+  en: >-
+    Illustrated socks in combed cotton, designed in Aveiro and knitted in Portugal. The
+    motifs are jacquard: the drawing is knitted into the fabric, not printed on it. Sold
+    as single pairs or in boxes of three.
+website: https://www.limono.shop
+category: moda-e-vestuario
+production:
+  scope: parcial
+  notes:
+    pt: >-
+      Meias, fios
+social:
+  instagram: limono.sox
+verification:
+  verified: false
+meta:
+  added: 2026-12-26
+  updated: 2026-12-26
+  source: web-form
