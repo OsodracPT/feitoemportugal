@@ -1,0 +1,21 @@
+slug: creavia
+status: draft
+name: Creavia
+description:
+  pt: >-
+    A Creavia trabalha em Lisboa e só produz depois de receber o pedido. A partir de uma
+    fotografia faz figuras de corpo inteiro, bustos e estátuas de animais; a partir de
+    um nome, faz placas de secretária e peças para mesas de casamento. A impressão e o
+    acabamento à mão são feitos em Portugal.
+website: https://creavia.pt
+category: casa-e-decoracao
+production:
+  scope: total
+location:
+  district: lisboa
+verification:
+  verified: false
+meta:
+  added: 2026-12-27
+  updated: 2026-12-27
+  source: web-form
