@@ -1,0 +1,27 @@
+slug: glamourcountry
+status: draft
+name: Glamourcountry
+description:
+  pt: >-
+    Fábrica de calçado de São João da Madeira, a trabalhar desde 2012. Produz em private
+    label para marcas de moda: sapatos de salto alto, sneakers em pele, botas, mocassins
+    e sandálias, do protótipo à produção, a partir de 100 pares por modelo.
+  en: >-
+    Footwear factory in São João da Madeira, operating since 2012. It manufactures
+    private-label shoes for fashion brands: high heels, leather sneakers, boots, loafers
+    and sandals, from prototype to production, from 100 pairs per model.
+website: https://glamourcountry.pt/
+category: calcado
+production:
+  scope: total
+location:
+  district: aveiro
+  municipality: sao-joao-da-madeira
+social:
+  instagram: glamourcountry.pt
+verification:
+  verified: false
+meta:
+  added: 2026-12-13
+  updated: 2026-12-13
+  source: web-form
