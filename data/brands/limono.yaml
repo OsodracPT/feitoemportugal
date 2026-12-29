@@ -1,0 +1,44 @@
+slug: limono
+status: draft
+name: Limono
+description:
+  pt: >-
+    Meias ilustradas em algodão penteado orgânico, com os desenhos tricotados em
+    jacquard. A tricotagem é feita no norte de Portugal.
+  en: >-
+    Illustrated socks in organic combed cotton, with the drawings knitted in as
+    jacquard. They are knitted in northern Portugal.
+website: https://www.limono.shop
+category: moda-e-vestuario
+subcategory: roupa-interior-e-meias
+tags: [algodao, unissexo, presente]
+products: [meias]
+# The brand says its partner mill is in northern Portugal and names no town, so
+# there is no location. The Aveiro studio does design only. Evidence in
+# docs/leads/research-2026-12-29.md §1.
+production:
+  scope: total
+  notes:
+    pt: >-
+      As meias são tricotadas numa fábrica parceira no norte de Portugal, cuja
+      localidade não é pública. O estúdio de Aveiro faz apenas o desenho.
+    en: >-
+      The socks are knitted at a partner mill in northern Portugal whose town is
+      not public. The Aveiro studio does the design only.
+price_range: 2
+typical_price:
+  product: meias
+  eur: 12.99
+  checked: 2026-12-29
+where_to_buy:
+  online_store: https://www.limono.shop
+social:
+  instagram: limono.sox
+  facebook: "61558836489187"
+  tiktok: limono.shop
+verification:
+  verified: false
+meta:
+  added: 2026-12-29
+  updated: 2026-12-29
+  source: web-form
