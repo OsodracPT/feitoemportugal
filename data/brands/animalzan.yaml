@@ -3,12 +3,15 @@ status: published
 name: Animalzan
 description:
   pt: >-
-    Coleiras, trelas, camas e brinquedos para animais fabricados sobretudo no norte de
-    Portugal, com peças personalizáveis e linhas licenciadas de clubes de futebol.
+    Coleiras, trelas, camas e brinquedos para animais fabricados em Espinho, com
+    peças personalizáveis e linhas licenciadas de clubes de futebol e personagens.
   en: >-
-    Collars, leads, beds and toys for pets made mostly in northern Portugal, with
-    personalised pieces and licensed football club lines.
+    Collars, leads, beds and toys for pets made in Espinho, with personalised
+    pieces and licensed football club and character lines.
 website: https://www.animalzan.com
+location:
+  district: porto
+  municipality: espinho
 category: animais
 subcategory: trelas-e-coleiras
 tags: [personalizavel]
@@ -17,11 +20,13 @@ production:
   scope: parcial
   notes:
     pt: >-
-      A marca diz que os seus produtos são fabricados sobretudo no norte de Portugal. Os
-      artigos licenciados de clubes e de personagens não indicam origem.
+      A marca produz em Espinho e afirma que todos os seus artigos, incluindo as linhas
+      licenciadas de clubes e de personagens, são feitos em Portugal. Os artigos Snoopy
+      da marca Zooz Pets são importados por ela e não são produção própria.
     en: >-
-      The brand says its products are made mostly in northern Portugal. The licensed
-      club and character items do not state where they are made.
+      The brand produces in Espinho and says all its items, including the licensed club
+      and character lines, are made in Portugal. The Snoopy items from the Zooz Pets
+      brand are imported by it and are not its own production.
 where_to_buy:
   online_store: https://www.animalzan.com
 media:
@@ -29,6 +34,20 @@ media:
   photos: [foto-1.jpg]
 verification:
   verified: false
+  date: 2026-12-29
+  method: >-
+    Correção enviada pela própria marca a 2026-12-28, confirmada contra o site da
+    marca: produção em Espinho, incluindo as linhas licenciadas; os artigos Snoopy
+    da Zooz Pets são importados.
+  evidence_notes: >-
+    A marca contactou o projeto diretamente e pediu a atualização do perfil. Falta
+    uma segunda fonte editorial independente para além do Imagens de Marca.
+  sources:
+    - url: https://www.imagensdemarca.pt/artigo/valentes-andamp-imortais-animalzan-lanca-colecao-oficial-da-fpf-para-animais-de-estimacao/
+      publisher: Imagens de Marca
+      date: 2025-07-03
+    - url: https://www.guiadacidade.pt/pt/e/animalzan-1287910
+      publisher: oGuia
 meta:
   added: 2026-12-17
   updated: 2026-12-29
