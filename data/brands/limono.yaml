@@ -36,6 +36,9 @@ social:
   instagram: limono.sox
   facebook: "61558836489187"
   tiktok: limono.shop
+media:
+  logo: logo.png
+  photos: [foto-1.jpg, foto-2.jpg, foto-3.jpg]
 verification:
   verified: false
 meta:
