@@ -4,6 +4,7 @@ export const SITE = {
   origin: process.env.SITE_URL || 'https://feitoemportugal.org',
   /** Repository used for issue links (corrections, submissions). */
   repo: process.env.GITHUB_REPO_URL || 'https://github.com/OsodracPT/feitoemportugal',
+  instagram: 'https://www.instagram.com/feitoemportugal/',
   dataLicense: { id: 'CC-BY-4.0', url: 'https://creativecommons.org/licenses/by/4.0/' },
   codeLicense: { id: 'MIT', url: 'https://opensource.org/licenses/MIT' },
 } as const;

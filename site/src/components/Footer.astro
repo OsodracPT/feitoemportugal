@@ -22,11 +22,28 @@ const contributeUrl = `${SITE.repo}/blob/main/CONTRIBUTING.md`;
         </p>
         <p class="footer__note">{t(lang, 'footer.noTracking')}</p>
         <p class="footer__note">{t(lang, 'footer.builtBy')}</p>
+        <ul class="footer__social">
+          <li>
+            <a href={SITE.repo} rel="noopener" aria-label={t(lang, 'footer.github')} title={t(lang, 'footer.github')}>
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path>
+              </svg>
+            </a>
+          </li>
+          <li>
+            <a href={SITE.instagram} rel="noopener" aria-label={t(lang, 'footer.instagram')} title={t(lang, 'footer.instagram')}>
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="2" y="2" width="20" height="20" rx="5"></rect>
+                <circle cx="12" cy="12" r="4"></circle>
+                <path d="M17.5 6.5h.01"></path>
+              </svg>
+            </a>
+          </li>
+        </ul>
       </div>
       <ul class="footer__links">
         <li><a href={SITE.dataLicense.url} rel="license noopener">{t(lang, 'footer.openData')}</a></li>
         <li><a href={paths.api(lang)}>{t(lang, 'footer.apiJson')}</a></li>
-        <li><a href={SITE.repo} rel="noopener">{t(lang, 'footer.github')}</a></li>
         <li><a href={SITE.codeLicense.url} rel="license noopener">{t(lang, 'footer.codeLicense')}</a></li>
       </ul>
       <ul class="footer__links">
@@ -83,6 +100,30 @@ const contributeUrl = `${SITE.repo}/blob/main/CONTRIBUTING.md`;
     margin: 0;
     font-size: var(--fep-text-meta);
     color: var(--fep-ink-2);
+  }
+
+  .footer__social {
+    display: flex;
+    gap: var(--fep-space-1);
+    list-style: none;
+    margin: 0;
+    /* Line the first glyph up with the text above; the hit area stays 44px. */
+    margin-inline-start: calc((22px - var(--fep-touch)) / 2);
+    padding: 0;
+  }
+
+  .footer__social a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: var(--fep-touch);
+    height: var(--fep-touch);
+    border-radius: var(--fep-radius);
+    color: var(--fep-accent);
+  }
+
+  .footer__social a:hover {
+    background: var(--fep-surface);
   }
 
   .footer__links {
