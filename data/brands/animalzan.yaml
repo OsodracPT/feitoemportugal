@@ -24,9 +24,12 @@ production:
       club and character items do not state where they are made.
 where_to_buy:
   online_store: https://www.animalzan.com
+media:
+  logo: logo.png
+  photos: [foto-1.jpg]
 verification:
   verified: false
 meta:
   added: 2026-12-17
-  updated: 2026-12-17
+  updated: 2026-12-29
   source: web-form
