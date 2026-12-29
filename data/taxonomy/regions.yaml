@@ -26,7 +26,6 @@
     - { id: arouca, name: Arouca, centroid: [40.9288, -8.2517] }
     - { id: aveiro, name: Aveiro, centroid: [40.6422, -8.6283] }
     - { id: castelo-de-paiva, name: Castelo de Paiva, centroid: [41.0182, -8.303] }
-    - { id: espinho, name: Espinho, centroid: [40.9948, -8.6258] }
     - { id: estarreja, name: Estarreja, centroid: [40.7616, -8.5758] }
     - { id: ilhavo, name: Ílhavo, centroid: [40.6062, -8.6999] }
     - { id: mealhada, name: Mealhada, centroid: [40.3538, -8.441] }
@@ -374,6 +373,7 @@
   municipalities:
     - { id: amarante, name: Amarante, centroid: [41.2725, -8.0421] }
     - { id: baiao, name: Baião, centroid: [41.1576, -7.9893] }
+    - { id: espinho, name: Espinho, centroid: [40.9948, -8.6258] }
     - { id: felgueiras, name: Felgueiras, centroid: [41.3506, -8.2016] }
     - { id: gondomar, name: Gondomar, centroid: [41.1096, -8.483] }
     - { id: lousada, name: Lousada, centroid: [41.2855, -8.2751] }

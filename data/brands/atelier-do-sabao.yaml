@@ -16,7 +16,7 @@ products: [sabonetes, cremes, velas]
 production:
   scope: total
 location:
-  district: aveiro
+  district: porto
   municipality: espinho
 price_range: 2
 typical_price:
