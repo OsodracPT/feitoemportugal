@@ -16,11 +16,14 @@ production:
   scope: total
 where_to_buy:
   online_store: https://www.portsideshoes.com
+media:
+  logo: logo.jpg
+  photos: [foto-1.jpg]
 sustainability:
   practices: [reparacao]
 verification:
   verified: false
 meta:
   added: 2026-12-17
-  updated: 2026-12-17
+  updated: 2026-12-29
   source: web-form

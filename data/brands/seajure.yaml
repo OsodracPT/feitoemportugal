@@ -19,9 +19,11 @@ location:
   municipality: guimaraes
 where_to_buy:
   online_store: https://www.seajure.com
+media:
+  logo: logo.png
 verification:
   verified: false
 meta:
   added: 2026-12-17
-  updated: 2026-12-17
+  updated: 2026-12-29
   source: web-form
